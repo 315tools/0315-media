@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "웨어러블 후드 담요": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8486765944,
+          "name": "바렌스 후드 입는 담요 캠핑 커플 빅사이즈",
+          "price": 29800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8486765944.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8486765944",
+          "affiliate_url": "https://link.coupang.com/a/i3PGutjohU"
+        },
+        {
+          "productId": 9715488791,
+          "name": "무선 휴대용 극세사 전기담요 1인용 USB 사무실 캠핑용 플란넬 발열 망토 담요",
+          "price": 21910,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9715488791.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9715488791",
+          "affiliate_url": "https://link.coupang.com/a/i3PGAv6WRw"
+        },
+        {
+          "productId": 8528523115,
+          "name": "극세사 똑딱이 체크 망토 담요",
+          "price": 6950,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8528523115.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8528523115",
+          "affiliate_url": "https://link.coupang.com/a/i3PGEBaILs"
+        },
+        {
+          "productId": 8393363510,
+          "name": "깨비다 똑딱이 극세사 망토 담요",
+          "price": 7300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/8393363510.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8393363510",
+          "affiliate_url": "https://link.coupang.com/a/i3PGIjeefk"
+        },
+        {
+          "productId": 6925804149,
+          "name": "코멧 홈 포근 플리스 똑딱이 담요",
+          "price": 9990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6925804149.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6925804149",
+          "affiliate_url": "https://link.coupang.com/a/i3PGNrsDZs"
+        },
+        {
+          "productId": 8473753911,
+          "name": "RYNOVEX 자카드 USB 온열담요 9구역 발열 숄담요 무릎담요 사무실 캠핑용 1m 연장선 포함 150*80cm",
+          "price": 26800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8473753911.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8473753911",
+          "affiliate_url": "https://link.coupang.com/a/i3PG0nckDs"
+        },
+        {
+          "productId": 9172103639,
+          "name": "[150cm 특대형] 블레오 빅 후드 입는 담요 잠옷",
+          "price": 18900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9172103639.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9172103639",
+          "affiliate_url": "https://link.coupang.com/a/i3PG7kv81I"
+        }
+      ]
+    },
+    "신발 미끄럼방지 패드": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9818269800,
+          "name": "리빙업 잘라쓰는 신발 밑창 미끄럼방지 패드 논슬립 수선 테이프 대용량, 2개, 블랙",
+          "price": 15000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9818269800.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9818269800",
+          "affiliate_url": "https://link.coupang.com/a/i3PHxzonx6"
+        },
+        {
+          "productId": 9690584937,
+          "name": "이루림 신발 미끄럼방지 밑창 수선 보강 패드, 모던 블랙, 1개",
+          "price": 8800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9690584937.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9690584937",
+          "affiliate_url": "https://link.coupang.com/a/i3PHGMOhC8"
+        },
+        {
+          "productId": 9661657649,
+          "name": "오앤오 잘라쓰는 밑창바닥 신발 구두 미끄럼방지 패드, 2개, 투명",
+          "price": 5290,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9661657649.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9661657649",
+          "affiliate_url": "https://link.coupang.com/a/i3PHNetuLY"
+        },
+        {
+          "productId": 9574266149,
+          "name": "로로포우 구두 밑창 교체 패드 미끄럼방지, 4개, 진베이지",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9574266149.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9574266149",
+          "affiliate_url": "https://link.coupang.com/a/i3PHXLLCSG"
+        },
+        {
+          "productId": 8675886558,
+          "name": "고씨네 3M 논슬립 신발 구두 미끄럼방지 밑창 패드",
+          "price": 5100,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8675886558.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8675886558",
+          "affiliate_url": "https://link.coupang.com/a/i3PH3C6bng"
+        },
+        {
+          "productId": 9771032852,
+          "name": "신발 밑창 미끄럼 방지 패드 운동화 밑창 마모 방지 보호 스티커 접착식 논슬립 패치",
+          "price": 11880,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9771032852.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9771032852",
+          "affiliate_url": "https://link.coupang.com/a/i3PIewwm8y"
+        },
+        {
+          "productId": 8420154683,
+          "name": "피플피 구두 신발 밑창 미끄럼방지 패드 12개",
+          "price": 3890,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8420154683.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8420154683",
+          "affiliate_url": "https://link.coupang.com/a/i3PImzVPOu"
+        },
+        {
+          "productId": 9719140932,
+          "name": "알찬픽스 신발미끄럼방지패드 구두미끄럼방지패드 논슬립 소음방지 밑창보강 스티커",
+          "price": 6900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9719140932.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9719140932",
+          "affiliate_url": "https://link.coupang.com/a/i3PIw2xf1U"
+        }
+      ]
+    },
+    "방한 마스크 귀마개": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9804202536,
+          "name": "모란빛 귀편한 남성 겨울 방한 귀마개 마스크 대형 일체형 벨크로 사이즈조절, 그레이+그레이, 1세트, 2개입",
+          "price": 12600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9804202536.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9804202536",
+          "affiliate_url": "https://link.coupang.com/a/i3PIPx9uUK"
+        },
+        {
+          "productId": 9783022561,
+          "name": "방한 귀마개 일체형 방풍 마스크 방한용품, 2개, 그레이",
+          "price": 6000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9783022561.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9783022561",
+          "affiliate_url": "https://link.coupang.com/a/i3PIWKGBr2"
+        },
+        {
+          "productId": 9795075563,
+          "name": "어퓨온 귀마개 방한 마스크 일체형 겨울 블랙+그레이, 다크블랙+라이트그레이, 1세트, 2개입",
+          "price": 17900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9795075563.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9795075563",
+          "affiliate_url": "https://link.coupang.com/a/i3PI3aEdOu"
+        },
+        {
+          "productId": 9251255050,
+          "name": "1+1 플로우민 올인원 방한마스크",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9251255050.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9251255050",
+          "affiliate_url": "https://link.coupang.com/a/i3PI8zaami"
+        },
+        {
+          "productId": 8641539768,
+          "name": "1+1 일체형 귀마개 마스크 귀덮개 따뜻한 겨울 방한 마스크 성인용 다회용",
+          "price": 4900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8641539768.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8641539768",
+          "affiliate_url": "https://link.coupang.com/a/i3PJe8taLI"
+        },
+        {
+          "productId": 9782016047,
+          "name": "포그온 일체형 귀마개 방한 마스크 1+1",
+          "price": 8400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9782016047.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9782016047",
+          "affiliate_url": "https://link.coupang.com/a/i3PJsezxUi"
+        },
+        {
+          "productId": 9808292221,
+          "name": "[대성만물] 겨울 방한 마스크 귀마개 일체형 털마스크 방풍 보온 마스크",
+          "price": 6400.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9808292221.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9808292221",
+          "affiliate_url": "https://link.coupang.com/a/i3PJDGvHsO"
+        }
+      ]
+    },
+    "정전기 방지 키링": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8376043393,
+          "name": "위즈맥스 2세대 정전기 방지 키홀더, 1세트, 블루+핑크",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8376043393.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8376043393",
+          "affiliate_url": "https://link.coupang.com/a/i3PJUV2SkK"
+        },
+        {
+          "productId": 111591119,
+          "name": "리빙포커스 정전기제로키홀더 정전기방지열쇠고리-색상선택 정전기방지열쇠고리",
+          "price": 9700,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/111591119.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/111591119",
+          "affiliate_url": "https://link.coupang.com/a/i3PJ0yCh3Y"
+        },
+        {
+          "productId": 9770783565,
+          "name": "메탈 정전기 제거 키링 LED 표시등 1초 정전기 없애기 차문 현관문 엘리베이터 버튼 사용 가능, 1개, JD-3",
+          "price": 8990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9770783565.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9770783565",
+          "affiliate_url": "https://link.coupang.com/a/i3PJ4cAmQu"
+        },
+        {
+          "productId": 9344746268,
+          "name": "코코프랜 정전기방지키링 4세대 신형 디자인",
+          "price": 8580,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9344746268.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9344746268",
+          "affiliate_url": "https://link.coupang.com/a/i3PKa1VkE8"
+        },
+        {
+          "productId": 9535308617,
+          "name": "정전기 방지 키홀더 CAR-K01",
+          "price": 2480.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9535308617.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9535308617",
+          "affiliate_url": "https://link.coupang.com/a/i3PKeZUvyC"
+        },
+        {
+          "productId": 48597341,
+          "name": "정전기방지 키홀더 CAR-K01",
+          "price": 6640.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/48597341.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/48597341",
+          "affiliate_url": "https://link.coupang.com/a/i3PKiM5u4i"
+        }
+      ]
+    },
+    "보습 젤 장갑": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9728301796,
+          "name": "겔 보습 장갑 풋양말 손발 홈케어 2종 세트, 1세트, 핑크",
+          "price": 23700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9728301796.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9728301796",
+          "affiliate_url": "https://link.coupang.com/a/i3PKGGmS6K"
+        },
+        {
+          "productId": 9328169601,
+          "name": "몬스터 모이스춰 모모 보습 양말 + 장갑 세트 그레이",
+          "price": 13800.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9328169601.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9328169601",
+          "affiliate_url": "https://link.coupang.com/a/i3PKM9SOQe"
+        },
+        {
+          "productId": 47082,
+          "name": "에코터치 모이스쳐라이징 겔 글로브",
+          "price": 15900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/47082.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/47082",
+          "affiliate_url": "https://link.coupang.com/a/i3PKSXVhQG"
+        },
+        {
+          "productId": 8559333283,
+          "name": "k손팩 코스메틱 핸드 마스크팩 손팩 대용량 핸드케어",
+          "price": 8710,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8559333283.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8559333283",
+          "affiliate_url": "https://link.coupang.com/a/i3PKY9gbzo"
+        },
+        {
+          "productId": 4986786338,
+          "name": "몬스터 모이스춰 모모 보습장갑 퍼플",
+          "price": 6800.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/4986786338.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4986786338",
+          "affiliate_url": "https://link.coupang.com/a/i3PK8He0Mm"
+        },
+        {
+          "productId": 9722552505,
+          "name": "무드) 각질 관리용 젤 보습 장갑",
+          "price": 8810.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9722552505.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9722552505",
+          "affiliate_url": "https://link.coupang.com/a/i3PLeMmOzs"
+        },
+        {
+          "productId": 9314425218,
+          "name": "촉촉 보습 젤 좌우 장갑 세트",
+          "price": 5900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9314425218.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9314425218",
+          "affiliate_url": "https://link.coupang.com/a/i3PLoaFcqq"
+        }
+      ]
+    },
+    "뒤꿈치 보습 양말": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9798190724,
+          "name": "소프힐 발뒤꿈치 보습양말 실리콘 각질케어  패드",
+          "price": 6900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9798190724.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9798190724",
+          "affiliate_url": "https://link.coupang.com/a/i3PLFe9os0"
+        },
+        {
+          "productId": 9300501702,
+          "name": "굿즈라이프 발뒤꿈치 각질 관리 실리콘 보습 양말",
+          "price": 16900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9300501702.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9300501702",
+          "affiliate_url": "https://link.coupang.com/a/i3PLLT2EEe"
+        },
+        {
+          "productId": 9140356293,
+          "name": "다엘 보습양말 발뒤꿈치 각질, 3개세트",
+          "price": 15900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9140356293.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9140356293",
+          "affiliate_url": "https://link.coupang.com/a/i3PLR2YlcO"
+        },
+        {
+          "productId": 9741652917,
+          "name": "비타플렉스 뒤꿈치 각질케어 보습양말",
+          "price": 7000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9741652917.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9741652917",
+          "affiliate_url": "https://link.coupang.com/a/i3PL4fRpiD"
+        },
+        {
+          "productId": 9462281379,
+          "name": "데이룹 발 뒤꿈치 보호 패드 각질케어 실리콘 풋패드 보습양말",
+          "price": 3290,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9462281379.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9462281379",
+          "affiliate_url": "https://link.coupang.com/a/i3PMaqc5vw"
+        },
+        {
+          "productId": 9810536166,
+          "name": "플루비아 발뒤꿈치 보습양말 각질케어 보습양말 풋패드 4세트",
+          "price": 6800.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9810536166.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9810536166",
+          "affiliate_url": "https://link.coupang.com/a/i3PMgKuJgG"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
