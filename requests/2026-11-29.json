@@ -1,0 +1,34 @@
+{
+ "searches": [
+  {
+   "key": "A",
+   "keyword": "웨어러블 후드 담요",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "신발 미끄럼방지 패드",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "방한 마스크 귀마개",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "정전기 방지 키링",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "보습 젤 장갑",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "뒤꿈치 보습 양말",
+   "limit": 8
+  }
+ ]
+}
