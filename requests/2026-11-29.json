@@ -30,5 +30,39 @@
    "keyword": "뒤꿈치 보습 양말",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9172103639"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9251255050"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8675886558"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8376043393"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/47082"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9741652917"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9172103639"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8376043393"
+  }
  ]
 }
