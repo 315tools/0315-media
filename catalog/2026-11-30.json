@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "기모 레그워머": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9801436168,
+          "name": "[칼바람 차단] 로벨스 7세대 한파용 남녀공용 레그워머 다리토시 기모",
+          "price": 15000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9801436168.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9801436168",
+          "affiliate_url": "https://link.coupang.com/a/i5uCkIv71g"
+        },
+        {
+          "productId": 8395153025,
+          "name": "리얼핫 융털 기모 레그워머 발 다리 무릎 토시",
+          "price": 12800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8395153025.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8395153025",
+          "affiliate_url": "https://link.coupang.com/a/i5uCtWTVy8"
+        },
+        {
+          "productId": 9794172591,
+          "name": "올끌레어 겨울 롱 레그워머 융털 발토시 1+1",
+          "price": 16000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9794172591.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9794172591",
+          "affiliate_url": "https://link.coupang.com/a/i5uCAIIEWy"
+        },
+        {
+          "productId": 9741618439,
+          "name": "비타플렉스 방한 기모 레그워머",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9741618439.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9741618439",
+          "affiliate_url": "https://link.coupang.com/a/i5uCMErjUG"
+        },
+        {
+          "productId": 8385368315,
+          "name": "BYC 남성 여성 겨울 기모 레그워머 발토시 2P 세트",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8385368315.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8385368315",
+          "affiliate_url": "https://link.coupang.com/a/i5uCTealzM"
+        },
+        {
+          "productId": 8489309480,
+          "name": "스마트덕 1+1 겨울 방한 레그워머 기모 발토시 다리토시",
+          "price": 14700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8489309480.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8489309480",
+          "affiliate_url": "https://link.coupang.com/a/i5uC0H747E"
+        },
+        {
+          "productId": 9774867663,
+          "name": "베르텐 후끈핏 1+1 남여공용 방한 기모 레그워머 발토시",
+          "price": 13700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9774867663.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9774867663",
+          "affiliate_url": "https://link.coupang.com/a/i5uDcytJRI"
+        }
+      ]
+    },
+    "기모 팔토시": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9809129108,
+          "name": "타이트엔드 킬러웨일 기모 팔토시 워머, 블랙, 2개",
+          "price": 14800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9809129108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9809129108",
+          "affiliate_url": "https://link.coupang.com/a/i5uDu5lp9g"
+        },
+        {
+          "productId": 133115395,
+          "name": "타이트엔드 킬러웨일 기모 팔토시워머, 블랙, 1개",
+          "price": 7900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/133115395.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/133115395",
+          "affiliate_url": "https://link.coupang.com/a/i5uDBQUDkq"
+        },
+        {
+          "productId": 9783090271,
+          "name": "2세트 웜히트 웜슬리브 겨울 기모 팔토시",
+          "price": 11900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9783090271.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9783090271",
+          "affiliate_url": "https://link.coupang.com/a/i5uDH166Vw"
+        },
+        {
+          "productId": 151424848,
+          "name": "기모 핫워머 방한잡화 팔토시 암워머 1켤레",
+          "price": 8900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/151424848.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/151424848",
+          "affiliate_url": "https://link.coupang.com/a/i5uDRlbCmG"
+        },
+        {
+          "productId": 9798307759,
+          "name": "SOGO 패턴기모핫토시 방한핫토시 작업용토시 겨울토시 패턴형 다리토시 팔토시 암워머 기모토시",
+          "price": 8590.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9798307759.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9798307759",
+          "affiliate_url": "https://link.coupang.com/a/i5uDXYjSMK"
+        },
+        {
+          "productId": 8412983353,
+          "name": "마켓피아 국산 기모 작업용 팔토시",
+          "price": 9900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8412983353.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8412983353",
+          "affiliate_url": "https://link.coupang.com/a/i5uD4rYhP2"
+        }
+      ]
+    },
+    "미니 보온병 300ml": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7006361815,
+          "name": "홈애니 SUS304 보온보냉 원터치 미니 텀블러 보온병 + 스트랩, 300ml, 핑크 토끼, 1개",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7006361815.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7006361815",
+          "affiliate_url": "https://link.coupang.com/a/i5uEnIQmrc"
+        },
+        {
+          "productId": 8805417554,
+          "name": "캐리보틀 이지보틀 보온병 텀블러, 1개, 350ml, 로지라벤더",
+          "price": 17630,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8805417554.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8805417554",
+          "affiliate_url": "https://link.coupang.com/a/i5uEtwLJm0"
+        },
+        {
+          "productId": 9717602368,
+          "name": "파미레 린도 슬림 텀블러, 세이지그린, 1개, 300ml",
+          "price": 12100,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9717602368.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9717602368",
+          "affiliate_url": "https://link.coupang.com/a/i5uECQ7OkS"
+        },
+        {
+          "productId": 9023266227,
+          "name": "글라스락 아동용 킨더버디 링 텀블러, 퍼플레몬, 200ml, 1개",
+          "price": 13820,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9023266227.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9023266227",
+          "affiliate_url": "https://link.coupang.com/a/i5uEIT5U96"
+        },
+        {
+          "productId": 6762293745,
+          "name": "HiKaRi 심플 미니 텀블러",
+          "price": 14900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6762293745.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6762293745",
+          "affiliate_url": "https://link.coupang.com/a/i5uEMAcjFk"
+        },
+        {
+          "productId": 1895051203,
+          "name": "홈애니 원터치 보온보냉병",
+          "price": 10900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/1895051203.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1895051203",
+          "affiliate_url": "https://link.coupang.com/a/i5uESMu6QS"
+        },
+        {
+          "productId": 7939592969,
+          "name": "에지리 베이직 텀블러",
+          "price": 11960,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7939592969.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7939592969",
+          "affiliate_url": "https://link.coupang.com/a/i5uE1N7Feu"
+        }
+      ]
+    },
+    "휴대용 손소독제 스프레이": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8810112360,
+          "name": "[닥터세니클] 무알콜 저자극 아기 외출 손 장난감 소독 닥터세니클 클린 미스트 60mL, 1개, 60ml",
+          "price": 12330,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8810112360.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8810112360",
+          "affiliate_url": "https://link.coupang.com/a/i5uFoGFEku"
+        },
+        {
+          "productId": 7156850961,
+          "name": "크리넥스 안심손소독 스프레이 그린플로럴, 15ml, 6개",
+          "price": 18450,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7156850961.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7156850961",
+          "affiliate_url": "https://link.coupang.com/a/i5uFuRUcRo"
+        },
+        {
+          "productId": 6051371996,
+          "name": "라비스코 닥터포켓 휴대용 카드형 스프레이 손소독제 봄맞이꽃향 퍼퓸핸드새니타이저, 6개, 15ml",
+          "price": 9900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/6051371996.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6051371996",
+          "affiliate_url": "https://link.coupang.com/a/i5uFEz5S32"
+        },
+        {
+          "productId": 8213703748,
+          "name": "퓨렐 휴대용 손소독제, 59ml, 2개",
+          "price": 13450,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8213703748.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8213703748",
+          "affiliate_url": "https://link.coupang.com/a/i5uFODIBPM"
+        },
+        {
+          "productId": 6408381520,
+          "name": "saeip 세니타이저 미스트 손소독제 네츄럴 무향",
+          "price": 9020,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6408381520.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6408381520",
+          "affiliate_url": "https://link.coupang.com/a/i5uF0Ah4b6"
+        },
+        {
+          "productId": 9304218087,
+          "name": "생활공작소 손 소독 스프레이",
+          "price": 3870.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9304218087.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9304218087",
+          "affiliate_url": "https://link.coupang.com/a/i5uF6nb5t6"
+        },
+        {
+          "productId": 8862160657,
+          "name": "M2G CARE+ 휴대용 손소독제 뿌리는 미니 향수 보습 쉴드퍼퓸 블랑쉬코튼",
+          "price": 7110,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8862160657.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8862160657",
+          "affiliate_url": "https://link.coupang.com/a/i5uGavnrOK"
+        }
+      ]
+    },
+    "알콜 손소독 물티슈": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7970764606,
+          "name": "미엘 닥터클린 손 세정티슈 캡형 50g, 60개입, 10개",
+          "price": 12800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7970764606.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7970764606",
+          "affiliate_url": "https://link.coupang.com/a/i5uGwnvLem"
+        },
+        {
+          "productId": 270759424,
+          "name": "이지팜 손소독 티슈, 50매, 6개",
+          "price": 12670,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/270759424.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/270759424",
+          "affiliate_url": "https://link.coupang.com/a/i5uGCewDE4"
+        },
+        {
+          "productId": 4947326847,
+          "name": "리꼬 손소독티슈 캡형, 70매, 6개",
+          "price": 23370,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/4947326847.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4947326847",
+          "affiliate_url": "https://link.coupang.com/a/i5uGI0lm2u"
+        },
+        {
+          "productId": 6458367086,
+          "name": "롤헤이 알콜티슈 5팩(500매) 청소용 소독티슈 물티슈, 100매입, 5개",
+          "price": 18850,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/6458367086.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6458367086",
+          "affiliate_url": "https://link.coupang.com/a/i5uGTI7VFA"
+        },
+        {
+          "productId": 8385821816,
+          "name": "리꼬 데일리 소독 티슈 캡형 60매",
+          "price": 19800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8385821816.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8385821816",
+          "affiliate_url": "https://link.coupang.com/a/i5uG0M84iW"
+        },
+        {
+          "productId": 4842774169,
+          "name": "닥터아토 손소독 티슈 휴대형",
+          "price": 35900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/4842774169.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4842774169",
+          "affiliate_url": "https://link.coupang.com/a/i5uHbONCP6"
+        },
+        {
+          "productId": 6485407349,
+          "name": "아이프리 더클린손소독티슈 에탄올 휴대형",
+          "price": 15750,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/6485407349.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6485407349",
+          "affiliate_url": "https://link.coupang.com/a/i5uHmuh2MS"
+        }
+      ]
+    },
+    "KF94 새부리형 마스크": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9607614745,
+          "name": "국산 웰리아즈 KF94 새부리형 씬핏 마스크, 대형 그레이, 2개, 100매",
+          "price": 44900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9607614745.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9607614745",
+          "affiliate_url": "https://link.coupang.com/a/i5uHE8ZrPM"
+        },
+        {
+          "productId": 9741089427,
+          "name": "CLA 슬림핏 뉴 황사 보건용 컬러 마스크 중형 KF94, 25개입, 4개, 스킨베이지",
+          "price": 22530,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9741089427.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9741089427",
+          "affiliate_url": "https://link.coupang.com/a/i5uHLiEST6"
+        },
+        {
+          "productId": 8630362496,
+          "name": "디펜스클린 KF94 새부리형 마스크 100매 대형 컬러, 50매입, 2개, 흰색",
+          "price": 20790,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8630362496.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8630362496",
+          "affiliate_url": "https://link.coupang.com/a/i5uHTvq6Sa"
+        },
+        {
+          "productId": 7032499563,
+          "name": "CLA 데일리 보건용 마스크 대형 KF94, 25매입, 4개, 스킨베이지",
+          "price": 17570,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/7032499563.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7032499563",
+          "affiliate_url": "https://link.coupang.com/a/i5uHZIWsrA"
+        },
+        {
+          "productId": 8985366046,
+          "name": "가드데이 황사방역 마스크 새부리형 성인용 KF94 대형",
+          "price": 7500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8985366046.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8985366046",
+          "affiliate_url": "https://link.coupang.com/a/i5uH5HEAjQ"
+        },
+        {
+          "productId": 8562895882,
+          "name": "ANNANE 더스마티 귀편한 프리미엄 KF94 마스크 컬러 새부리형 대형 100매 12.8x15.2cm",
+          "price": 7500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8562895882.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8562895882",
+          "affiliate_url": "https://link.coupang.com/a/i5uH9Gq6qy"
+        },
+        {
+          "productId": 8763614846,
+          "name": "에어세이프 KF94 새부리형 마스크 대형",
+          "price": 7500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8763614846.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8763614846",
+          "affiliate_url": "https://link.coupang.com/a/i5uIjukMX6"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
