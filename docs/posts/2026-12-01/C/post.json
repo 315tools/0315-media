@@ -34,5 +34,9 @@
     "04.jpg",
     "05.jpg"
   ],
-  "result": {}
+  "result": {
+    "media_id": "18109474484527836",
+    "published_at": "2026-12-02T05:54:59+09:00"
+  },
+  "status": "published"
 }
