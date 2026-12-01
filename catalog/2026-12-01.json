@@ -1,0 +1,398 @@
+{
+  "searches": {
+    "꿀 생강차": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7136278610,
+          "name": "꽃샘 꿀생강차",
+          "price": 5700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7136278610.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7136278610",
+          "affiliate_url": "https://link.coupang.com/a/i69vHWzKxg"
+        },
+        {
+          "productId": 9171424773,
+          "name": "녹차원 차오름 레몬생강차, 1kg, 1개입, 1개",
+          "price": 6960,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9171424773.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9171424773",
+          "affiliate_url": "https://link.coupang.com/a/i69vL6A7LU"
+        },
+        {
+          "productId": 9811485005,
+          "name": "자연쉐프 꿀생강차 국산 생강 35% 벌꿀 25% 진한 생강청 선물상자 포장, 1박스, 1개입, 600g",
+          "price": 28000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9811485005.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811485005",
+          "affiliate_url": "https://link.coupang.com/a/i69vTGnf2G"
+        },
+        {
+          "productId": 8798711866,
+          "name": "오가닉프렌즈 정성 벌꿀 생강청",
+          "price": 15900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8798711866.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8798711866",
+          "affiliate_url": "https://link.coupang.com/a/i69v1VL4a4"
+        },
+        {
+          "productId": 9095452104,
+          "name": "담터 꿀생강차 포션",
+          "price": 8140,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9095452104.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9095452104",
+          "affiliate_url": "https://link.coupang.com/a/i69wffS8WG"
+        },
+        {
+          "productId": 7728523625,
+          "name": "도밍고 꿀생강차",
+          "price": 7800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7728523625.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7728523625",
+          "affiliate_url": "https://link.coupang.com/a/i69wl2JUAu"
+        }
+      ]
+    },
+    "대추차": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7823742767,
+          "name": "순수한집 대추차 삼각티백, 1g, 50개입, 1개",
+          "price": 12800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7823742767.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7823742767",
+          "affiliate_url": "https://link.coupang.com/a/i69wDSUItU"
+        },
+        {
+          "productId": 7615148119,
+          "name": "이너블릭 PLA 친환경 필터 대추생강 티백, 1g, 100개입, 2개",
+          "price": 34900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7615148119.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615148119",
+          "affiliate_url": "https://link.coupang.com/a/i69wPucf5o"
+        },
+        {
+          "productId": 14923230,
+          "name": "꽃샘 꿀대추차",
+          "price": 11550,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/14923230.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/14923230",
+          "affiliate_url": "https://link.coupang.com/a/i69wThkt2G"
+        },
+        {
+          "productId": 7622843233,
+          "name": "걸쭉한 카페 수제대추차 무설탕 진한대추즙 970ml, 1kg",
+          "price": 32000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7622843233.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7622843233",
+          "affiliate_url": "https://link.coupang.com/a/i69wXqdsK4"
+        },
+        {
+          "productId": 4400892594,
+          "name": "담터 꿀대추차",
+          "price": 7300,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/4400892594.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4400892594",
+          "affiliate_url": "https://link.coupang.com/a/i69w1s2vue"
+        },
+        {
+          "productId": 8522608451,
+          "name": "경산 대추밭 둘째딸 걸쭉한 수제 대추차 전통차 허밍테이블 진짜대추차 경산대추",
+          "price": 34820,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8522608451.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8522608451",
+          "affiliate_url": "https://link.coupang.com/a/i69w7TzUk0"
+        }
+      ]
+    },
+    "도라지 배즙": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7837565751,
+          "name": "갈아만든 도라지배즙 어른용",
+          "price": 22800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7837565751.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7837565751",
+          "affiliate_url": "https://link.coupang.com/a/i69xpsPGMu"
+        }
+      ]
+    },
+    "제주 노지감귤 5kg": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 153770361,
+          "name": "[귤담원] 귤담원 제주 제철 감귤, 14.감귤 10kg 대과, 1박스",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/153770361.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/153770361",
+          "affiliate_url": "https://link.coupang.com/a/i69xFLwmCi"
+        },
+        {
+          "productId": 9742388618,
+          "name": "고당도 귤 제주 감귤, 1개, 로얄과)_5kg 인기추천",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9742388618.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9742388618",
+          "affiliate_url": "https://link.coupang.com/a/i69xJNo86K"
+        },
+        {
+          "productId": 7840242793,
+          "name": "제주 고당도 햇 노지감귤 하우스감귤, 10kg 로얄과, 1박스",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7840242793.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7840242793",
+          "affiliate_url": "https://link.coupang.com/a/i69xNtUeOG"
+        },
+        {
+          "productId": 9802236393,
+          "name": "[산지특가] 고당도 제주 노지 감귤 새콤달콤 산지직송",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9802236393.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9802236393",
+          "affiliate_url": "https://link.coupang.com/a/i69x4KTUUm"
+        },
+        {
+          "productId": 9837275148,
+          "name": "[하루50박스한정특가] 산지직송 제주 조생 노지감귤",
+          "price": 13900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9837275148.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9837275148",
+          "affiliate_url": "https://link.coupang.com/a/i69ybJcZ0C"
+        },
+        {
+          "productId": 9838835503,
+          "name": "꿀Brix 고당도 제주 노지 감귤",
+          "price": 8800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9838835503.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9838835503",
+          "affiliate_url": "https://link.coupang.com/a/i69ypjhWz6"
+        },
+        {
+          "productId": 9827738685,
+          "name": "[100박스한정]과즙가득 고당도 제주 노지감귤",
+          "price": 14760.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9827738685.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9827738685",
+          "affiliate_url": "https://link.coupang.com/a/i69yGe4lCm"
+        }
+      ]
+    },
+    "부사 사과": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9275878943,
+          "name": "[단하루특가] 고당도 경북 부사 사과, 1박스, 하루특가_5kg M",
+          "price": 45800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9275878943.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9275878943",
+          "affiliate_url": "https://link.coupang.com/a/i69y0hoPU4"
+        },
+        {
+          "productId": 9485385908,
+          "name": "경북 꿀사과 정품 고당도 부사 사과 (정품), 1개, 5kg 대과 (정품)",
+          "price": 55700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9485385908.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9485385908",
+          "affiliate_url": "https://link.coupang.com/a/i69y9uNmKW"
+        },
+        {
+          "productId": 8904536288,
+          "name": "[로켓프레시] 삼봉산 사과, 2개, 1.5kg(중과, 5~7입)",
+          "price": 20720,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8904536288.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8904536288",
+          "affiliate_url": "https://link.coupang.com/a/i69zh09MaW"
+        },
+        {
+          "productId": 9803836267,
+          "name": "[사과 재구매율1위] 오픈특가 고당도 부사사과, 1개, 5kg",
+          "price": 23200,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9803836267.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9803836267",
+          "affiliate_url": "https://link.coupang.com/a/i69zpAVUrI"
+        },
+        {
+          "productId": 9836997704,
+          "name": "[대과초특가]26년 국내산 초고당도 부사 사과",
+          "price": 16870,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9836997704.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9836997704",
+          "affiliate_url": "https://link.coupang.com/a/i69zDHWj6G"
+        },
+        {
+          "productId": 9830387369,
+          "name": "[마지막할인] 14brix 고당도 햇 부사사과",
+          "price": 14900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9830387369.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9830387369",
+          "affiliate_url": "https://link.coupang.com/a/i69zJYUykK"
+        },
+        {
+          "productId": 9840636146,
+          "name": "국내산 고당도 가정용 부사 사과  꿀사과",
+          "price": 12800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9840636146.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9840636146",
+          "affiliate_url": "https://link.coupang.com/a/i69zQzF3XU"
+        },
+        {
+          "productId": 9836459660,
+          "name": "[산지담특가] 100박스한정 초가성비 고당도 부사사과",
+          "price": 9900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9836459660.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9836459660",
+          "affiliate_url": "https://link.coupang.com/a/i69z9dM8qq"
+        }
+      ]
+    },
+    "제주 감귤 주스": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8610523662,
+          "name": "자연은 포도 사과 제주사랑 감귤사랑 1.5L 음료수 세트 각 2개씩, 6개, 1.5L",
+          "price": 22500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8610523662.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8610523662",
+          "affiliate_url": "https://link.coupang.com/a/i69Az9YTL2"
+        },
+        {
+          "productId": 6057738699,
+          "name": "탐라원 생생제주감귤 100ml 무설탕 어린이주스, 100ml, 30개",
+          "price": 29000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/6057738699.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6057738699",
+          "affiliate_url": "https://link.coupang.com/a/i69ALOXd4m"
+        },
+        {
+          "productId": 8278862731,
+          "name": "물타지않은 천혜향,감귤 착즙주스, 8개, 320ml",
+          "price": 20900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8278862731.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8278862731",
+          "affiliate_url": "https://link.coupang.com/a/i69AR31Jeu"
+        },
+        {
+          "productId": 7642382726,
+          "name": "제주향 100% 착즙 감귤 한라봉 주스 330ml 무설탕 무농축, 24개, 330ml",
+          "price": 51330,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7642382726.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7642382726",
+          "affiliate_url": "https://link.coupang.com/a/i69AX6PJvM"
+        },
+        {
+          "productId": 6587009840,
+          "name": "롯데칠성음료 제주사랑 감귤사랑 주스",
+          "price": 2960.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6587009840.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6587009840",
+          "affiliate_url": "https://link.coupang.com/a/i69Bch5xTx"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
