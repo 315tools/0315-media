@@ -30,5 +30,39 @@
    "keyword": "제주 감귤 주스",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9095452104"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/14923230"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7837565751"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/153770361"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8904536288"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8278862731"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9095452104"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/153770361"
+  }
  ]
 }
