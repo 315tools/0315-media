@@ -1,0 +1,519 @@
+{
+  "searches": {
+    "거꾸로 우산": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9644815892,
+          "name": "오르텔 장우산보다 큰 초대형 3단 자동 양우산 거꾸로우산",
+          "price": 23100,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9644815892.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9644815892",
+          "affiliate_url": "https://link.coupang.com/a/i8OoisqVm8"
+        },
+        {
+          "productId": 8660504647,
+          "name": "LUMANOKI 최신형 튼튼2겹 110cm 거꾸로우산 자동우산 고급우산 KL-250302",
+          "price": 21800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8660504647.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8660504647",
+          "affiliate_url": "https://link.coupang.com/a/i8Oon1h7Ya"
+        },
+        {
+          "productId": 8096736390,
+          "name": "일상HO감 4세대 초대형 장우산 보다 큰 3단우산 여행 등산 카라비너 골프우산",
+          "price": 23210,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8096736390.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8096736390",
+          "affiliate_url": "https://link.coupang.com/a/i8OowlYHkW"
+        },
+        {
+          "productId": 8560821513,
+          "name": "하니모아 UV 자외선차단 99% 거꾸로 원터치 3단 접이식 자동 우산 양산",
+          "price": 15300.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8560821513.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8560821513",
+          "affiliate_url": "https://link.coupang.com/a/i8OoCV5fKm"
+        },
+        {
+          "productId": 8783854238,
+          "name": "2세대 파스텔톤 거꾸로 우산 대형 장우산 튼튼한 골프 우산",
+          "price": 9900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8783854238.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8783854238",
+          "affiliate_url": "https://link.coupang.com/a/i8OoJuQq8O"
+        },
+        {
+          "productId": 5422282452,
+          "name": "라온 거꾸리 우산",
+          "price": 9300.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/5422282452.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5422282452",
+          "affiliate_url": "https://link.coupang.com/a/i8OoPbGp3c"
+        },
+        {
+          "productId": 9666168205,
+          "name": "퍼퓰러 초대형 자외선차단 거꾸로 고리형 3단 자동 카라비너 우산 양산 양우산",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9666168205.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9666168205",
+          "affiliate_url": "https://link.coupang.com/a/i8OoVP8qf6"
+        }
+      ]
+    },
+    "백팩 레인커버": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9783886316,
+          "name": "가방 방수 커버 등산 배낭 백팩 야간반사 레인커버, 블랙, 1개",
+          "price": 6090,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9783886316.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9783886316",
+          "affiliate_url": "https://link.coupang.com/a/i8Ope51hls"
+        },
+        {
+          "productId": 9580235930,
+          "name": "선밸런스 장마철 백팩 방수커버 가방 레인커버 반사스트립 배낭 방수덮개, 블랙, 1개",
+          "price": 13700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9580235930.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9580235930",
+          "affiliate_url": "https://link.coupang.com/a/i8OplnewRU"
+        },
+        {
+          "productId": 7572254132,
+          "name": "비오는날 가방 방수 커버 백팩 배낭 레인 커버 덮개, 사이즈, 1개",
+          "price": 5600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7572254132.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7572254132",
+          "affiliate_url": "https://link.coupang.com/a/i8Opreu2Xk"
+        },
+        {
+          "productId": 8508632515,
+          "name": "데이지 어린이 책가방방수커버, C.데이지스마일",
+          "price": 9400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8508632515.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8508632515",
+          "affiliate_url": "https://link.coupang.com/a/i8OpyWM872"
+        },
+        {
+          "productId": 7515627245,
+          "name": "네츄럴파크 반사밴드 방수 배낭커버 라이트 레인 등산 캠핑 등산배낭 커버",
+          "price": 8800.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7515627245.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7515627245",
+          "affiliate_url": "https://link.coupang.com/a/i8OpIhiuqG"
+        },
+        {
+          "productId": 8619028563,
+          "name": "온트리 야광반사 배낭 가방 방수커버 45L",
+          "price": 8350.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8619028563.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8619028563",
+          "affiliate_url": "https://link.coupang.com/a/i8OpTDR5sO"
+        },
+        {
+          "productId": 9629408159,
+          "name": "륀레브 초경량 야광 반사 가방 방수 커버 레인 백팩 배낭 바이크 사이드백 수하물 비닐 덮개 위탁 백패킹 소형 중형 대형 특대형 파우치 비올때 미터 여행 등산 우비 책가방 남성 여성",
+          "price": 5790,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9629408159.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9629408159",
+          "affiliate_url": "https://link.coupang.com/a/i8Op1zrilo"
+        },
+        {
+          "productId": 9126715966,
+          "name": "쿠말 야광 반사 등산 백팩 방수 커버",
+          "price": 5130,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9126715966.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9126715966",
+          "affiliate_url": "https://link.coupang.com/a/i8Op7CoOWq"
+        }
+      ]
+    },
+    "모자 우산": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9517356429,
+          "name": "우산 모자 휴대용 접이식 경량 방수 머리 자외선차단",
+          "price": 16700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9517356429.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9517356429",
+          "affiliate_url": "https://link.coupang.com/a/i8OqqQi4lw"
+        },
+        {
+          "productId": 9513837840,
+          "name": "[경량섬유살+블랙 코팅] 더 가벼운 자외선 UV 차단 안감 신형 BJ 더블 핸즈프리 2단 모자우산 머리우산 우양산 텃밭 낚시 밭일 농사 작업 햇빛차단 썬캡",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9513837840.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9513837840",
+          "affiliate_url": "https://link.coupang.com/a/i8OqxsKscC"
+        },
+        {
+          "productId": 9714182961,
+          "name": "우산모자 A타입 2호 - 2개",
+          "price": 7000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9714182961.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9714182961",
+          "affiliate_url": "https://link.coupang.com/a/i8OqC6b5Lo"
+        },
+        {
+          "productId": 5657977591,
+          "name": "다매다매 2단 우산 모자",
+          "price": 5900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/5657977591.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5657977591",
+          "affiliate_url": "https://link.coupang.com/a/i8OqJmcUmq"
+        },
+        {
+          "productId": 8188000228,
+          "name": "(1+1) 생활의 쉼표 오리 캐릭터 유아 어린이 우비 모자 우산",
+          "price": 9000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8188000228.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8188000228",
+          "affiliate_url": "https://link.coupang.com/a/i8OqPeFg84"
+        },
+        {
+          "productId": 9685046021,
+          "name": "베일런 우산모자 자외선차단 머리에 쓰는 우산",
+          "price": 11900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9685046021.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9685046021",
+          "affiliate_url": "https://link.coupang.com/a/i8OqZxDLnE"
+        }
+      ]
+    },
+    "미니 와플메이커": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7615116735,
+          "name": "대우어플라이언스 와플메이커 3 in 1 와플 샌드위치 붕어빵틀 분리형, DEW-D220",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7615116735.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615116735",
+          "affiliate_url": "https://link.coupang.com/a/i8OrepisvY"
+        },
+        {
+          "productId": 4774622742,
+          "name": "보본 크로플 와플 샌드위치메이커, VB-SM03PK",
+          "price": 34900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/4774622742.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4774622742",
+          "affiliate_url": "https://link.coupang.com/a/i8Orh5vW5Q"
+        },
+        {
+          "productId": 8550379646,
+          "name": "에버튼하우스 와플메이커, NWJT-WM9366G(크림)",
+          "price": 15510,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8550379646.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8550379646",
+          "affiliate_url": "https://link.coupang.com/a/i8Orqz3g9k"
+        },
+        {
+          "productId": 9468816581,
+          "name": "미니 와플 메이커 휴대용 홈 와플 메이커 미니 아침 식사 메이커 Paninis EU 플러그 만들기위한 샌드위치 아침 식사 메이커",
+          "price": 10210.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9468816581.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9468816581",
+          "affiliate_url": "https://link.coupang.com/a/i8OrzAGrmu"
+        },
+        {
+          "productId": 9706370715,
+          "name": "미니 와플 그릇 메이커 220V 아침 식사 기계 계란 타트 아이스크림 및 계란 롤 메이커 홈 주방 WaffleMaker 영국 플러그와 호환용",
+          "price": 15650.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9706370715.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9706370715",
+          "affiliate_url": "https://link.coupang.com/a/i8OrFPRiMu"
+        },
+        {
+          "productId": 8745986900,
+          "name": "동물 미니 와플 메이커 6 동물 모양의 팬케이크 아침 식사 기계 비 스틱 와플러 철 가정용 어른 성인 재미",
+          "price": 33930.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8745986900.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8745986900",
+          "affiliate_url": "https://link.coupang.com/a/i8OrLzO76y"
+        },
+        {
+          "productId": 1951330899,
+          "name": "키친아트 라팔 버블 와플메이커",
+          "price": 16490,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/1951330899.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1951330899",
+          "affiliate_url": "https://link.coupang.com/a/i8OrRlshyu"
+        }
+      ]
+    },
+    "가정용 붕어빵 팬": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7615116735,
+          "name": "대우어플라이언스 와플메이커 3 in 1 와플 샌드위치 붕어빵틀 분리형, DEW-D220",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7615116735.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615116735",
+          "affiliate_url": "https://link.coupang.com/a/i8Or6ijdSu"
+        },
+        {
+          "productId": 8481305167,
+          "name": "키친베네] 국내생산 붕어빵팬 4구 (인덕션용)_붕어빵틀 & 손잡이 모두 \"국내생산\", 1개, 블랙",
+          "price": 41600,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8481305167.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8481305167",
+          "affiliate_url": "https://link.coupang.com/a/i8OsbYNPeC"
+        },
+        {
+          "productId": 7774470297,
+          "name": "[굿누리] 이지쿠커 붕어빵팬 2구 국내생산, 1개",
+          "price": 20850,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7774470297.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7774470297",
+          "affiliate_url": "https://link.coupang.com/a/i8OshnNGUK"
+        },
+        {
+          "productId": 9445525260,
+          "name": "이지쿠커 국산 인덕션 IH 붕어빵틀 붕어빵기계 붕어빵팬 2구 붕어빵만들기 내외장 티타늄코팅, 1개, 36cm",
+          "price": 32500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9445525260.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9445525260",
+          "affiliate_url": "https://link.coupang.com/a/i8OsmYS4Au"
+        },
+        {
+          "productId": 9341705768,
+          "name": "Qiaokao 붕어빵 팬 4구",
+          "price": 13490,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9341705768.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9341705768",
+          "affiliate_url": "https://link.coupang.com/a/i8OstRwa5s"
+        },
+        {
+          "productId": 4665612599,
+          "name": "[로켓프레시] 친환경 국내산 팽이버섯",
+          "price": 1980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/4665612599.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4665612599",
+          "affiliate_url": "https://link.coupang.com/a/i8OszyUL1M"
+        },
+        {
+          "productId": 9670451408,
+          "name": "코멧 포켓형 손난로 핫팩 100g",
+          "price": 8500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9670451408.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9670451408",
+          "affiliate_url": "https://link.coupang.com/a/i8OsF86NhI"
+        },
+        {
+          "productId": 8563889684,
+          "name": "동원 참치액 진",
+          "price": 3690,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8563889684.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8563889684",
+          "affiliate_url": "https://link.coupang.com/a/i8OsLt8g8X"
+        }
+      ]
+    },
+    "샌드위치 메이커": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7615116735,
+          "name": "대우어플라이언스 와플메이커 3 in 1 와플 샌드위치 붕어빵틀 분리형, DEW-D220",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7615116735.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615116735",
+          "affiliate_url": "https://link.coupang.com/a/i8Os0AMvYG"
+        },
+        {
+          "productId": 7353443528,
+          "name": "위즈웰 설레임 샌드위치 메이커 베이비 핑크, WSW-3520P",
+          "price": 25900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7353443528.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7353443528",
+          "affiliate_url": "https://link.coupang.com/a/i8Os6oYTOm"
+        },
+        {
+          "productId": 9466671988,
+          "name": "귀월미 샌드위치 토스트 그릴팬 양면 압착 구이팬, 1개, 15cm",
+          "price": 24000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9466671988.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9466671988",
+          "affiliate_url": "https://link.coupang.com/a/i8OtbDqpt6"
+        },
+        {
+          "productId": 6147198949,
+          "name": "오쿠 크로플 와플 샌드위치메이커 붕어빵메이커 와플메이커, OCP-SM403W",
+          "price": 39900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/6147198949.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6147198949",
+          "affiliate_url": "https://link.coupang.com/a/i8OtmMCfro"
+        },
+        {
+          "productId": 8935813537,
+          "name": "키텐실 전자레인지 3분 미니 샌드위치 메이커",
+          "price": 26900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8935813537.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8935813537",
+          "affiliate_url": "https://link.coupang.com/a/i8OtrOiEto"
+        },
+        {
+          "productId": 336883159,
+          "name": "쿠킨 2in1 샌드위치 와플메이커",
+          "price": 17900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/336883159.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/336883159",
+          "affiliate_url": "https://link.coupang.com/a/i8Otvof7YG"
+        },
+        {
+          "productId": 8551210282,
+          "name": "단미 와플 샌드위치 메이커",
+          "price": 36400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8551210282.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8551210282",
+          "affiliate_url": "https://link.coupang.com/a/i8OtEmSVO0"
+        },
+        {
+          "productId": 2154768194,
+          "name": "레꼴뜨 프레스 샌드메이커 플래드",
+          "price": 46550,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/2154768194.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2154768194",
+          "affiliate_url": "https://link.coupang.com/a/i8OtKMRYCO"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
