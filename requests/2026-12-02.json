@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "거꾸로 우산", "limit": 8},
-  {"key": "A", "keyword": "백팩 레인커버", "limit": 8},
-  {"key": "A", "keyword": "모자 우산", "limit": 8},
-  {"key": "A", "keyword": "미니 와플메이커", "limit": 8},
-  {"key": "A", "keyword": "가정용 붕어빵 팬", "limit": 8},
-  {"key": "A", "keyword": "샌드위치 메이커", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "거꾸로 우산",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "백팩 레인커버",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "모자 우산",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 와플메이커",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "가정용 붕어빵 팬",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "샌드위치 메이커",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/5422282452"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/5657977591"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9629408159"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7615116735"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8935813537"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9466671988"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/5422282452"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7615116735"
+  }
  ]
 }
