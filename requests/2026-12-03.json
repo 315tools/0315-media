@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "발핫팩 깔창", "limit": 8},
-  {"key": "A", "keyword": "스마트폰 터치 장갑 기모", "limit": 8},
-  {"key": "A", "keyword": "레그워머 기모", "limit": 8},
-  {"key": "A", "keyword": "KF94 새부리형 마스크", "limit": 8},
-  {"key": "A", "keyword": "거품 핸드워시 대용량", "limit": 8},
-  {"key": "A", "keyword": "휴대용 손소독제 젤", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "발핫팩 깔창",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "스마트폰 터치 장갑 기모",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "레그워머 기모",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "KF94 새부리형 마스크",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "거품 핸드워시 대용량",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "휴대용 손소독제 젤",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9794063416"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9738541430"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9826376322"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8918384370"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7706079868"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8213703748"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9794063416"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8213703748"
+  }
  ]
 }
