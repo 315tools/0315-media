@@ -30,5 +30,39 @@
    "keyword": "떡볶이 밀키트",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/327206043"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/4792356812"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/2233944989"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8791689287"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/344966218"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7062849301"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/327206043"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8791689287"
+  }
  ]
 }
