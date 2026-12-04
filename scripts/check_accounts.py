@@ -39,6 +39,11 @@ def main() -> int:
         report["accounts"][key] = {"username": me.get("username"), "followers": me.get("followers_count"),
                                    "posts": me.get("media_count"), "quota_used": quota.get("quota_usage")}
         print(f"    팔로워 {me.get('followers_count')} · 게시물 {me.get('media_count')}")
+        # 최근 게시물 시각·캡션 첫 부분(중복 발행 점검용, 읽기 전용)
+        med = requests.get(f"{GRAPH}/{uid}/media", params={"fields": "id,timestamp,caption", "limit": 40, "access_token": tok}, timeout=30).json()
+        report["accounts"][key]["recent"] = [
+            {"id": m.get("id"), "at": m.get("timestamp"), "cap": (m.get("caption") or "").split("\n\n")[1][:40] if "\n\n" in (m.get("caption") or "") else (m.get("caption") or "")[:40]}
+            for m in med.get("data", [])]
         if not (ok_user and ok_id):
             bad += 1
     (ROOT / "reports").mkdir(exist_ok=True)
