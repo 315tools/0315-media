@@ -1,0 +1,38 @@
+{
+  "title": "값 내린 채소 BEST3",
+  "slot": 1,
+  "caption": "[광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n채소값 내렸다 🥬 값 내린 채소 BEST3\n\n❤️구매 방법❤️\n프로필 링크 클릭 → 품번 검색\n\n1. 충남오감 세도농협 GAP 인증 대추방울토마토 💛 품번 0256\n씻어서 바로 먹는 간식·도시락용.\n\n2. 파프리카 혼합 2입 (빨강+노랑) 💛 품번 0257\n샐러드·볶음에 딱 필요한 만큼.\n\n3. 국내산 알배기 배추 💛 품번 0258\n쌈·겉절이·배춧국까지.\n\n✔ 11월 신선채소 1년 전보다 13.5%↓ — 파프리카 29.4%, 토마토 28%, 배추 27.4% 하락\n\n※ 물가: 국가데이터처 11월 소비자물가동향(파이낸셜뉴스 12/2)\n※ 12/4 쿠팡 검색 기준 · 가격은 바뀔 수 있어요\n\n#광고 #쿠팡추천템 #식품 #장보기 #방울토마토 #파프리카 #알배추",
+  "products": [
+    {
+      "no": 1,
+      "name": "충남오감 세도농협 GAP 인증 대추방울토마토",
+      "coupang_url": "https://www.coupang.com/vp/products/327206043",
+      "affiliate_url": "https://link.coupang.com/a/jb8sOrLdVQ",
+      "code": "0256"
+    },
+    {
+      "no": 2,
+      "name": "파프리카 혼합 2입 (빨강+노랑)",
+      "coupang_url": "https://www.coupang.com/vp/products/4792356812",
+      "affiliate_url": "https://link.coupang.com/a/jb8sQxuYrk",
+      "code": "0257"
+    },
+    {
+      "no": 3,
+      "name": "국내산 알배기 배추",
+      "coupang_url": "https://www.coupang.com/vp/products/2233944989",
+      "affiliate_url": "https://link.coupang.com/a/jb8sR51QrY",
+      "code": "0258"
+    }
+  ],
+  "channel": "C",
+  "date": "2026-12-04",
+  "slides": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "result": {}
+}
