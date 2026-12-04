@@ -1,0 +1,34 @@
+{
+ "searches": [
+  {
+   "key": "A",
+   "keyword": "대추방울토마토",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "파프리카",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "알배기배추",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "김치전 냉동",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "수제비 밀키트",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "떡볶이 밀키트",
+   "limit": 8
+  }
+ ]
+}
