@@ -1,23 +1,23 @@
 {
-  "checked_at": "2026-11-30T12:49:51.953687+09:00",
+  "checked_at": "2026-12-04T17:57:49.070216+09:00",
   "accounts": {
     "A": {
       "username": "0315news",
       "followers": 0,
-      "posts": 174,
-      "quota_used": 2
+      "posts": 193,
+      "quota_used": 4
     },
     "B": {
       "username": "0315_zzal",
       "followers": 0,
-      "posts": 99,
-      "quota_used": 2
+      "posts": 119,
+      "quota_used": 4
     },
     "C": {
       "username": "0315_pick",
       "followers": 0,
-      "posts": 151,
-      "quota_used": 2
+      "posts": 161,
+      "quota_used": 4
     }
   }
 }
