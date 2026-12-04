@@ -1,0 +1,464 @@
+{
+  "searches": {
+    "대추방울토마토": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7546471421,
+          "name": "대추방울토마토 2kg 2개 구매시 1kg 추가 5kg 발송, 1개, 2kg(로얄과)",
+          "price": 13900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7546471421.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7546471421",
+          "affiliate_url": "https://link.coupang.com/a/jb8ghIaree"
+        },
+        {
+          "productId": 9581023255,
+          "name": "[첫수확] 단짠단짠 찰진과육 산지직송 흑대추방울토마토, 1개, 1kg",
+          "price": 15900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9581023255.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9581023255",
+          "affiliate_url": "https://link.coupang.com/a/jb8goAGDng"
+        },
+        {
+          "productId": 9061185484,
+          "name": "스마일프레쉬 싱싱한 대추 방울토마토 5kg, 1개, 대추방울토마토 5kg(4-5번과 소과)",
+          "price": 32990,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9061185484.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9061185484",
+          "affiliate_url": "https://link.coupang.com/a/jb8gu80MEe"
+        },
+        {
+          "productId": 327206043,
+          "name": "충남오감 세도농협 GAP 인증 대추방울토마토",
+          "price": 8570,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/327206043.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/327206043",
+          "affiliate_url": "https://link.coupang.com/a/jb8gBBdWgu"
+        },
+        {
+          "productId": 7665795956,
+          "name": "곰곰 대추방울토마토",
+          "price": 9110,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7665795956.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7665795956",
+          "affiliate_url": "https://link.coupang.com/a/jb8gHyYmoC"
+        },
+        {
+          "productId": 9843439418,
+          "name": "[특가세일] 아삭한 국내산 대추방울토마토 신선보장 선별발송",
+          "price": 10740,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9843439418.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9843439418",
+          "affiliate_url": "https://link.coupang.com/a/jb8gOw5GEK"
+        }
+      ]
+    },
+    "파프리카": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9811439258,
+          "name": "[혼합] 국내산 파프리카 (벌크포장), 1박스, 5kg",
+          "price": 12600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9811439258.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811439258",
+          "affiliate_url": "https://link.coupang.com/a/jb8g7MA6j6"
+        },
+        {
+          "productId": 7839324556,
+          "name": "(당일수확) 파프리카 최상급 고당도 산지직송 1.5kg 3kg 5kg, 3kg, 1개",
+          "price": 29320,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7839324556.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7839324556",
+          "affiliate_url": "https://link.coupang.com/a/jb8heQiyTA"
+        },
+        {
+          "productId": 9626286139,
+          "name": "[씽씽팜] 국내산 햇 파프리카 빨노혼합 가정용 실속형1.5kg, 1개, 1.5kg",
+          "price": 9580,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9626286139.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9626286139",
+          "affiliate_url": "https://link.coupang.com/a/jb8hk6ZgfQ"
+        },
+        {
+          "productId": 9747125133,
+          "name": "[200박스특가] 금메달농수산 국내산 혼합 파프리카, 1박스, 5kg",
+          "price": 12300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9747125133.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9747125133",
+          "affiliate_url": "https://link.coupang.com/a/jb8hrKzCRo"
+        },
+        {
+          "productId": 4792356812,
+          "name": "파프리카 혼합 2입(빨강+노랑)",
+          "price": 2490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/4792356812.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4792356812",
+          "affiliate_url": "https://link.coupang.com/a/jb8hAW7mi4"
+        },
+        {
+          "productId": 9852092585,
+          "name": "[오픈특가] 만족도1위 고당도 국내산 파프리카",
+          "price": 6190,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9852092585.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9852092585",
+          "affiliate_url": "https://link.coupang.com/a/jb8hIl7NHo"
+        },
+        {
+          "productId": 9808043729,
+          "name": "[타임특가] 당일경매 국내산 아삭달콤 파프리카",
+          "price": 12400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9808043729.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9808043729",
+          "affiliate_url": "https://link.coupang.com/a/jb8hPB0WNE"
+        }
+      ]
+    },
+    "알배기배추": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9555236111,
+          "name": "클릭마켓 알배추 알배기 배추, 4개, 500g",
+          "price": 14800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9555236111.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9555236111",
+          "affiliate_url": "https://link.coupang.com/a/jb8iasiLJs"
+        },
+        {
+          "productId": 9685046680,
+          "name": "탐나는 노랑 알배기 쌈배추 (아삭하고 정말 맛있어요 !) (엠제이프레쉬), 4kg, 1개",
+          "price": 12500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9685046680.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9685046680",
+          "affiliate_url": "https://link.coupang.com/a/jb8ihi2wBU"
+        },
+        {
+          "productId": 8907266303,
+          "name": "용빈상회 국내산 알배기 알배기배추 알배추, 2.5kg, 6개",
+          "price": 9000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8907266303.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8907266303",
+          "affiliate_url": "https://link.coupang.com/a/jb8inUDHi0"
+        },
+        {
+          "productId": 9231159694,
+          "name": "클릭마켓 국내산 못난이 작은 알배추 알배기 배추 16통, 1박스, 5kg",
+          "price": 16800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9231159694.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9231159694",
+          "affiliate_url": "https://link.coupang.com/a/jb8iuH4baS"
+        },
+        {
+          "productId": 2233944989,
+          "name": "국내산 알배기",
+          "price": 2140,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/2233944989.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2233944989",
+          "affiliate_url": "https://link.coupang.com/a/jb8iBdZngG"
+        },
+        {
+          "productId": 9823675674,
+          "name": "알배기 배추 알배추 쌈배추 중도매인 당일경매",
+          "price": 9900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9823675674.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9823675674",
+          "affiliate_url": "https://link.coupang.com/a/jb8iJjYlno"
+        }
+      ]
+    },
+    "김치전 냉동": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9042409525,
+          "name": "[끓임의미학] 김치전, 2개, 1kg",
+          "price": 17650,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9042409525.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9042409525",
+          "affiliate_url": "https://link.coupang.com/a/jb8iYERjkO"
+        },
+        {
+          "productId": 6904811357,
+          "name": "[로켓프레시] 안원당 감자채전 (냉동), 2개, 240g",
+          "price": 13160,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6904811357.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6904811357",
+          "affiliate_url": "https://link.coupang.com/a/jb8i5wDCrA"
+        },
+        {
+          "productId": 8791689287,
+          "name": "[로켓프레시] 조선전골 통통 새우 김치전 (냉동), 600g, 1개",
+          "price": 13990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8791689287.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8791689287",
+          "affiliate_url": "https://link.coupang.com/a/jb8jgsKf7I"
+        },
+        {
+          "productId": 6870631533,
+          "name": "[로켓프레시] 부침명장 사옹원 한입 아삭김치전 (냉동)",
+          "price": 7290,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6870631533.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6870631533",
+          "affiliate_url": "https://link.coupang.com/a/jb8jmXfszc"
+        },
+        {
+          "productId": 9019008653,
+          "name": "[로켓프레시] 글로벌냉동식품 김치전 (냉동)",
+          "price": 6400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9019008653.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9019008653",
+          "affiliate_url": "https://link.coupang.com/a/jb8jthgzgi"
+        },
+        {
+          "productId": 8598939600,
+          "name": "[로켓프레시] 풀무원 철판 오징어 김치전 (냉동)",
+          "price": 5200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8598939600.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8598939600",
+          "affiliate_url": "https://link.coupang.com/a/jb8jzL2iLQ"
+        }
+      ]
+    },
+    "수제비 밀키트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9530347284,
+          "name": "우정본가 장수제비 1kg 6인분 소스 6인분, 1세트, 1kg",
+          "price": 7920,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9530347284.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9530347284",
+          "affiliate_url": "https://link.coupang.com/a/jb8jQVVWlE"
+        },
+        {
+          "productId": 9724916448,
+          "name": "2mm쫄깃수제비 대풍관30년전통 4인분 소스포함, 670g, 1개",
+          "price": 12400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9724916448.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9724916448",
+          "affiliate_url": "https://link.coupang.com/a/jb8jW8h4fI"
+        },
+        {
+          "productId": 9769742848,
+          "name": "쫄깃한 칼제비 수제비 칼국수 혼합면 시원한 국물 간편식 한끼식사 밀키트, 5개, 300g",
+          "price": 24000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9769742848.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9769742848",
+          "affiliate_url": "https://link.coupang.com/a/jb8j3MZzAO"
+        },
+        {
+          "productId": 9668605198,
+          "name": "[로켓프레시] joyfulmade 생감자 수제비 (냉동), 500g, 2개",
+          "price": 18400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9668605198.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9668605198",
+          "affiliate_url": "https://link.coupang.com/a/jb8j97is8G"
+        },
+        {
+          "productId": 267253932,
+          "name": "프레시밀 감자수제비 밀키트 2~3인분",
+          "price": 9900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/267253932.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/267253932",
+          "affiliate_url": "https://link.coupang.com/a/jb8km3ZK8q"
+        },
+        {
+          "productId": 344966218,
+          "name": "칠갑농산 감자수제비 2인분",
+          "price": 9400.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/344966218.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/344966218",
+          "affiliate_url": "https://link.coupang.com/a/jb8ktb6X9w"
+        },
+        {
+          "productId": 1262583153,
+          "name": "칠갑농산 들깨 수제비 2인분",
+          "price": 12740,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/1262583153.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1262583153",
+          "affiliate_url": "https://link.coupang.com/a/jb8kGidlh6"
+        }
+      ]
+    },
+    "떡볶이 밀키트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7690240662,
+          "name": "[로켓프레시] 고래사어묵 어묵떡볶이 2인분 (쌀떡) (냉동)",
+          "price": 6550,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7690240662.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7690240662",
+          "affiliate_url": "https://link.coupang.com/a/jb8kWvAd9U"
+        },
+        {
+          "productId": 7062849301,
+          "name": "[로켓프레시] 석관동떡볶이 오리지날맛 (밀떡) (냉동), 520g, 1개",
+          "price": 7000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7062849301.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7062849301",
+          "affiliate_url": "https://link.coupang.com/a/jb8k3qdADk"
+        },
+        {
+          "productId": 8926137380,
+          "name": "국대떡볶이 100% 국내산 고춧가루 떡+소스 세트 실온보관, 5세트, 345g",
+          "price": 25000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/8926137380.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8926137380",
+          "affiliate_url": "https://link.coupang.com/a/jb8k9RLTqe"
+        },
+        {
+          "productId": 9392196046,
+          "name": "[남동공단떡볶이] 생떡볶이 3인분 밀키트 (본사직영)",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9392196046.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9392196046",
+          "affiliate_url": "https://link.coupang.com/a/jb8lheUeYK"
+        },
+        {
+          "productId": 1257816214,
+          "name": "아워홈 국물 떡볶이 420g /캠핑 밀키트",
+          "price": 2800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/1257816214.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1257816214",
+          "affiliate_url": "https://link.coupang.com/a/jb8lnuv8we"
+        },
+        {
+          "productId": 6333381860,
+          "name": "대박분식 추억의 옛날 국물떡볶이",
+          "price": 15900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/6333381860.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6333381860",
+          "affiliate_url": "https://link.coupang.com/a/jb8lCIITuK"
+        },
+        {
+          "productId": 8613773364,
+          "name": "[장사의신 장신몰] 밀키트 분식 밀떡 어묵 볶이 국물 떡볶이 540g [2인분]",
+          "price": 11900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8613773364.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8613773364",
+          "affiliate_url": "https://link.coupang.com/a/jb8lJcoykK"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
