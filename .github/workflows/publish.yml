@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 대기열에 있던 실행도 항상 최신 발행 결과를 읽게(옛 커밋으로 중복 발행 방지)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
