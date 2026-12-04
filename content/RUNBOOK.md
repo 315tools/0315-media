@@ -1,7 +1,9 @@
 # 매일 콘텐츠 제작 순서 (예약 작업용)
 
 0315 미디어 3채널(@0315news · @0315_zzal · @0315_pick)의 **오늘자** 게시물을 만든다.
-발행은 GitHub Actions(publish.yml, 30분마다)가 한다: 시간이 됐고 링크가 다 채워진 게시물만 올라간다.
+발행은 GitHub Actions(publish.yml)가 한다: 시간이 됐고 링크가 다 채워진 게시물만 올라간다.
+(12/4부터) GitHub cron 은 하루 몇 번만 늦게 돌아서, publish.yml 은 발행 후 다음 발행 시각까지 기다렸다가 자기 자신을 다시 실행한다(scripts/next_due.py).
+체인은 아침 콘텐츠 push(links/** 변경)로 시작되므로 **links.py make 결과를 반드시 커밋·push** 한다.
 **채널마다 하루 2개(총 6개)**. 발행 시각(KST, config/channels.json 의 times):
 | 채널 | 1회차(slot 1, 폴더 A·B·C) | 2회차(slot 2, 폴더 A2·B2·C2) |
 | A 뉴스 | 12:00 | 18:00 |
