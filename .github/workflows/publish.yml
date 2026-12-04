@@ -52,7 +52,7 @@ jobs:
           git diff --cached --quiet || { git commit -m "발행 결과 반영 $(date +%F_%H%M)"; git pull --rebase; git push; }
 
       - name: 다음 발행까지 대기 → 다시 실행
-        if: always()
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
