@@ -1,0 +1,541 @@
+{
+  "searches": {
+    "전기 빨래건조대": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9638382491,
+          "name": "주식회사아텍스 이지 드라이 전동 빨래 건조대, 방문설치",
+          "price": 270000,
+          "isRocket": true,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9638382491.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9638382491",
+          "affiliate_url": "https://link.coupang.com/a/jdM9J7hpM4"
+        },
+        {
+          "productId": 9672195525,
+          "name": "주식회사아텍스 이지 드라이 전동 빨래건조대 고객직접설치, 화이트",
+          "price": 250000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9672195525.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9672195525",
+          "affiliate_url": "https://link.coupang.com/a/jdM9Q4vyx2"
+        },
+        {
+          "productId": 9824176866,
+          "name": "지은다솜 전기 온열 빨래건조대 접이식 열선 히팅 의류 수건 실내 건조대, 메탈릭실버, 소형",
+          "price": 83000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9824176866.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9824176866",
+          "affiliate_url": "https://link.coupang.com/a/jdM95hP4SW"
+        },
+        {
+          "productId": 9537539364,
+          "name": "살림결 튼튼한 전동빨래건조대 UV 살균 건조기 3중지지대 천장부착식 베란다, 그레이",
+          "price": 127600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9537539364.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9537539364",
+          "affiliate_url": "https://link.coupang.com/a/jdNacpgiGG"
+        },
+        {
+          "productId": 9310480468,
+          "name": "리프룸 안전한 온열 빨래건조대 전기 열선 전열건조기 히팅 스텐",
+          "price": 88000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9310480468.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9310480468",
+          "affiliate_url": "https://link.coupang.com/a/jdNaguDbum"
+        },
+        {
+          "productId": 9811896576,
+          "name": "무소음 접이식 전기빨래건조대 온열빨래건조 초절전 히팅행거",
+          "price": 59800.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9811896576.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811896576",
+          "affiliate_url": "https://link.coupang.com/a/jdNatJmqSP"
+        },
+        {
+          "productId": 9825771873,
+          "name": "쇼넷 온열 빨래건조대 전기 열선 접이식 양날개형 히팅행거 실내 의류 수건",
+          "price": 87000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9825771873.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9825771873",
+          "affiliate_url": "https://link.coupang.com/a/jdNaA1cnMy"
+        },
+        {
+          "productId": 9829292359,
+          "name": "열선 빨래건조대 전기 건조대 접이식 빠른 온도 상승 PDDAD",
+          "price": 82990.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9829292359.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9829292359",
+          "affiliate_url": "https://link.coupang.com/a/jdNaIoLLsy"
+        }
+      ]
+    },
+    "서큘레이터": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 5346040112,
+          "name": "듀플렉스 에어 서큘레이터, DP-24BF",
+          "price": 19900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/5346040112.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5346040112",
+          "affiliate_url": "https://link.coupang.com/a/jdNaWZqQDJ"
+        },
+        {
+          "productId": 8819736327,
+          "name": "신일 프리미엄 BLDC 입체회전 리모컨 서큘레이터, SIF-DS30BG",
+          "price": 114700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8819736327.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8819736327",
+          "affiliate_url": "https://link.coupang.com/a/jdNa8hobLg"
+        },
+        {
+          "productId": 9545842917,
+          "name": "쿠진 에어포레스트 BLDC 저소음 날개없는 헤파필터 선풍기 써큘레이터, 메탈그레이, 1개, Air Forest",
+          "price": 299000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9545842917.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9545842917",
+          "affiliate_url": "https://link.coupang.com/a/jdNbb5yrYW"
+        },
+        {
+          "productId": 9556048299,
+          "name": "[2026년 출시 신제품]신일 BLDC 항공모터 리모컨 써큘레이터, 딥그린",
+          "price": 119000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9556048299.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9556048299",
+          "affiliate_url": "https://link.coupang.com/a/jdNbmpiQZo"
+        },
+        {
+          "productId": 1519617460,
+          "name": "듀플렉스 스탠드형 서큘레이터",
+          "price": 35800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/1519617460.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1519617460",
+          "affiliate_url": "https://link.coupang.com/a/jdNbpXhYNo"
+        },
+        {
+          "productId": 9405312896,
+          "name": "퀸센스 미니 써큘레이터",
+          "price": 19800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9405312896.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9405312896",
+          "affiliate_url": "https://link.coupang.com/a/jdNbtA101c"
+        },
+        {
+          "productId": 7925499119,
+          "name": "홈플래닛 베이직 서큘레이터",
+          "price": 14990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7925499119.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7925499119",
+          "affiliate_url": "https://link.coupang.com/a/jdNbFO7FC0"
+        },
+        {
+          "productId": 9661830498,
+          "name": "SOLECO 서큘레이터 스탠드 선풍기 리모컨 저소음 5단 풍속 자동회전 3단 높이 조절 5400mAh 충전식 가정용",
+          "price": 15900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9661830498.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9661830498",
+          "affiliate_url": "https://link.coupang.com/a/jdNbSqGg4y"
+        }
+      ]
+    },
+    "미니 의류건조기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8332811371,
+          "name": "한일전기 한일 UV살균 미니 의류건조기 5kg, HLD-5100W, 화이트",
+          "price": 378000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8332811371.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8332811371",
+          "affiliate_url": "https://link.coupang.com/a/jdNcasra7E"
+        },
+        {
+          "productId": 9773786975,
+          "name": "한양 미니 건조기 5KG 쏙핏5 UV살균, 화이트, HYD-05",
+          "price": 298000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9773786975.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9773786975",
+          "affiliate_url": "https://link.coupang.com/a/jdNcgznFLM"
+        },
+        {
+          "productId": 7216908117,
+          "name": "마이디어 전기 건조기 3kg 자가설치, MD-H3TW, 화이트",
+          "price": 199000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7216908117.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7216908117",
+          "affiliate_url": "https://link.coupang.com/a/jdNcnnc4Hc"
+        },
+        {
+          "productId": 9496717549,
+          "name": "RichMagic 3in1 휴대용 미니 건조기 의류, 이불, 신발까지 한번에 완벽 건조 여행 필수템 UV 살균 가능 빠른 건조, 화이트, 1개",
+          "price": 59000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9496717549.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9496717549",
+          "affiliate_url": "https://link.coupang.com/a/jdNcrk3FSu"
+        },
+        {
+          "productId": 9832908789,
+          "name": "카토 프리미엄 휴대용 미니 의류건조기 접이식 여행용 빨래 건조기 한국 220V EU플러그 4단계 타이머 살균 스페이스 그레이",
+          "price": 35800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9832908789.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9832908789",
+          "affiliate_url": "https://link.coupang.com/a/jdNcDl3NXU"
+        },
+        {
+          "productId": 9773839987,
+          "name": "MELKIRA 휴대용 의류건조기 소형미니 가정용건조기 접이식 스마트건조기 자외선소독",
+          "price": 31870,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9773839987.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9773839987",
+          "affiliate_url": "https://link.coupang.com/a/jdNcPfUbnw"
+        },
+        {
+          "productId": 8761359733,
+          "name": "ANYOU  건조기 에너지 절약 가정용 소형 미니 휴대용 의류 건조기",
+          "price": 23420,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8761359733.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8761359733",
+          "affiliate_url": "https://link.coupang.com/a/jdNcVMk7yu"
+        },
+        {
+          "productId": 9725057334,
+          "name": "Chephie 미니 의류 건조기 8시간 스마트 타이머 2단계 온도 조절",
+          "price": 35900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9725057334.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9725057334",
+          "affiliate_url": "https://link.coupang.com/a/jdNdaGkT7s"
+        }
+      ]
+    },
+    "신발건조기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9678847286,
+          "name": "신발 건조기 휴대용 접이식 신발 건조기 항온 제습 탈취 신발건조기, 흰색, XZHG",
+          "price": 51900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9678847286.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9678847286",
+          "affiliate_url": "https://link.coupang.com/a/jdNdqeAgYC"
+        },
+        {
+          "productId": 9507113621,
+          "name": "주코 라비에어 신발건조기 부츠 글러브 건조기 탈취 가정용 운동화 ZS-JG911W, 아이보리, ZS-JG911W",
+          "price": 69000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9507113621.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9507113621",
+          "affiliate_url": "https://link.coupang.com/a/jdNdwIpmN2"
+        },
+        {
+          "productId": 9792411706,
+          "name": "슈퍼인 UV살균 신발 건조기 4구 열풍건조 운동화건조기, 화이트, HXQ-02",
+          "price": 29800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9792411706.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9792411706",
+          "affiliate_url": "https://link.coupang.com/a/jdNdJiq4fk"
+        },
+        {
+          "productId": 9768491636,
+          "name": "보아르 슈즈쏙 신발 건조기 휴대용 운동화 소독 살균",
+          "price": 37800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9768491636.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9768491636",
+          "affiliate_url": "https://link.coupang.com/a/jdNdNgTOXQ"
+        },
+        {
+          "productId": 1662710143,
+          "name": "소싱 제로 신발 건조기 DSHJ-S-1904 265g",
+          "price": 23220,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/1662710143.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1662710143",
+          "affiliate_url": "https://link.coupang.com/a/jdNdQ9RMK4"
+        },
+        {
+          "productId": 9787188454,
+          "name": "PAXORI 휴대용 냄새제거 소독기 스마트 타이밍 제어 항온 가정용 신발 건조기",
+          "price": 17600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9787188454.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9787188454",
+          "affiliate_url": "https://link.coupang.com/a/jdNdUPO9Qq"
+        },
+        {
+          "productId": 9712117261,
+          "name": "오스틱니 휴대용 접이식 사방향 타이밍 항온 슈케어 UV살균 탈취 신발 건조기",
+          "price": 32880,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9712117261.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9712117261",
+          "affiliate_url": "https://link.coupang.com/a/jdNd1E1A84"
+        },
+        {
+          "productId": 9550396306,
+          "name": "PYHO 스마트 타이밍 제어 항온 가정용 휴대용 신발 건조기 및 냄새제거 소독기",
+          "price": 32800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9550396306.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9550396306",
+          "affiliate_url": "https://link.coupang.com/a/jdNd74HCns"
+        }
+      ]
+    },
+    "핸디 스팀다리미": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9388115642,
+          "name": "풀라스 2in1 접이식 휴대용 핸디형 스팀다리미 미니 가정용 터보 핸드 핸디 스팀 다리미, 화이트, FL-IR2000",
+          "price": 70980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9388115642.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9388115642",
+          "affiliate_url": "https://link.coupang.com/a/jdNeplap3I"
+        },
+        {
+          "productId": 9807459410,
+          "name": "블라우풍트 블루스팀 오브제 가전 핸디형 스팀다리미, 아이보리, BLP-GS421IV",
+          "price": 70800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9807459410.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9807459410",
+          "affiliate_url": "https://link.coupang.com/a/jdNevBrHsy"
+        },
+        {
+          "productId": 9673576857,
+          "name": "신일 진공 흡착 핸디형 가정용 휴대용 살균 스팀 다리미, 아이보리, SEI-IR1400HS",
+          "price": 139000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9673576857.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9673576857",
+          "affiliate_url": "https://link.coupang.com/a/jdNeBWMNVs"
+        },
+        {
+          "productId": 310080038,
+          "name": "홈플래닛 핸디형 스탠드 스팀다리미",
+          "price": 26990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/310080038.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/310080038",
+          "affiliate_url": "https://link.coupang.com/a/jdNeFJDYQK"
+        },
+        {
+          "productId": 6528214120,
+          "name": "필립스 핸디형 스팀다리미 1000 시리즈",
+          "price": 35500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6528214120.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6528214120",
+          "affiliate_url": "https://link.coupang.com/a/jdNeJulBkG"
+        },
+        {
+          "productId": 9426182152,
+          "name": "Rotima 핸디형 스탠드 스팀다리미 1400W 강력 빠른 예열 의류 다리미",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9426182152.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9426182152",
+          "affiliate_url": "https://link.coupang.com/a/jdNeNwZpbE"
+        }
+      ]
+    },
+    "미니 제습기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9652948497,
+          "name": "[2026년 신상] RichMagic 미니 제습기 1.5L 가정용 초절전 무음 제습기 습기제거 곰팡이제거 결로방지, 화이트White",
+          "price": 94850,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9652948497.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9652948497",
+          "affiliate_url": "https://link.coupang.com/a/jdNe2eMq9Q"
+        },
+        {
+          "productId": 9444934108,
+          "name": "EXTEDRG 제습기 2.8L 강력제습 가정용 제습기 저소음 원룸 침실 욕실 미니 제습기 4계절겸용, D9",
+          "price": 95900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9444934108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9444934108",
+          "affiliate_url": "https://link.coupang.com/a/jdNe5SCelg"
+        },
+        {
+          "productId": 8796985748,
+          "name": "LANGDOO 미니 제습기 소형 가정용 대용량 강력제습 30dB 저소음 만수 자동정지 수면모드 옷장 욕실 드레스룸용, DH06",
+          "price": 112200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8796985748.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8796985748",
+          "affiliate_url": "https://link.coupang.com/a/jdNe93QVUG"
+        },
+        {
+          "productId": 8847796338,
+          "name": "RichMagic 1300ML AI 스마트 가정용 대용량 제습기 음이온 공기 청정 무음 타이머 무지개 라이트 저전력 만수 자동 정지 거실 침실 욕실 지하실 드레스룸 편리한 휴대형, 화이트",
+          "price": 99850,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8847796338.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8847796338",
+          "affiliate_url": "https://link.coupang.com/a/jdNfjnc2tU"
+        },
+        {
+          "productId": 8709628803,
+          "name": "최신펠티어방식 넉넉한 1.8L용량 미니 제습기 DB-DH7",
+          "price": 43900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8709628803.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8709628803",
+          "affiliate_url": "https://link.coupang.com/a/jdNfm62nV6"
+        },
+        {
+          "productId": 8453198698,
+          "name": "FANOBO 제습기 화장실제습기 저소음 미니제습기 대용량 4계절겸용 자동건조",
+          "price": 39800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8453198698.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8453198698",
+          "affiliate_url": "https://link.coupang.com/a/jdNfuKyK4G"
+        },
+        {
+          "productId": 8834434591,
+          "name": "MOOS 미니 제습기 0.3L",
+          "price": 32980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8834434591.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8834434591",
+          "affiliate_url": "https://link.coupang.com/a/jdNfyH7gd2"
+        },
+        {
+          "productId": 8837222058,
+          "name": "미니제습기 원룸 소형 화장실 욕실 옷장 드레스룸 습기제거",
+          "price": 49900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8837222058.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8837222058",
+          "affiliate_url": "https://link.coupang.com/a/jdNfCpdwJw"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
