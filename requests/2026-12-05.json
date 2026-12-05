@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "전기 빨래건조대", "limit": 8},
-  {"key": "A", "keyword": "서큘레이터", "limit": 8},
-  {"key": "A", "keyword": "미니 의류건조기", "limit": 8},
-  {"key": "A", "keyword": "신발건조기", "limit": 8},
-  {"key": "A", "keyword": "핸디 스팀다리미", "limit": 8},
-  {"key": "A", "keyword": "미니 제습기", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "전기 빨래건조대",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "서큘레이터",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 의류건조기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "신발건조기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "핸디 스팀다리미",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 제습기",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9824176866"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/5346040112"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7216908117"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9507113621"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6528214120"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8796985748"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9824176866"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9507113621"
+  }
  ]
 }
