@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "A", "keyword": "전기 빨래건조대", "limit": 8},
+  {"key": "A", "keyword": "서큘레이터", "limit": 8},
+  {"key": "A", "keyword": "미니 의류건조기", "limit": 8},
+  {"key": "A", "keyword": "신발건조기", "limit": 8},
+  {"key": "A", "keyword": "핸디 스팀다리미", "limit": 8},
+  {"key": "A", "keyword": "미니 제습기", "limit": 8}
+ ]
+}
