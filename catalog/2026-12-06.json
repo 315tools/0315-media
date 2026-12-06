@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "역풍 방지 장우산": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7424806312,
+          "name": "3단 미니 휴대용 우산 달과 소녀 자동 양우산",
+          "price": 20700.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7424806312.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7424806312",
+          "affiliate_url": "https://link.coupang.com/a/jfr2GIH6ei"
+        },
+        {
+          "productId": 8817135649,
+          "name": "신발방수커버 대형 장우산 레인 슈즈 신발 방수 커버 세트구성 24k",
+          "price": 19100.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8817135649.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8817135649",
+          "affiliate_url": "https://link.coupang.com/a/jfr2TcVEVE"
+        },
+        {
+          "productId": 7969501179,
+          "name": "중학생우산 살많은우산 (1+1)",
+          "price": 20140.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7969501179.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7969501179",
+          "affiliate_url": "https://link.coupang.com/a/jfr20n8Q1s"
+        }
+      ]
+    },
+    "실리콘 신발 방수 커버": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9542560961,
+          "name": "프리미엄 실리콘 신발 방수커버 논슬립 - 방수백 증정, 1세트, 오렌지 M",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9542560961.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9542560961",
+          "affiliate_url": "https://link.coupang.com/a/jfr3hUrJOm"
+        },
+        {
+          "productId": 9653172152,
+          "name": "﻿니즈엠 장마철 신발 보호 방수 커버 미끄럼방지 레인슈즈 방수덧신 보관파우치 증정, 1세트, 화이트 2XL(265~275mm)",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9653172152.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9653172152",
+          "affiliate_url": "https://link.coupang.com/a/jfr3lRauzs"
+        },
+        {
+          "productId": 9289341960,
+          "name": "에이치지비 신발방수커버 레인 슈즈 장화형, 1세트, 투명",
+          "price": 9000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9289341960.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9289341960",
+          "affiliate_url": "https://link.coupang.com/a/jfr3BNgal2"
+        },
+        {
+          "productId": 9604551091,
+          "name": "신발방수커버 레인 실리콘 덧신 슈즈커버 업그레이드형, 1세트, 블랙 L",
+          "price": 7400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9604551091.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9604551091",
+          "affiliate_url": "https://link.coupang.com/a/jfr3FKkTXE"
+        },
+        {
+          "productId": 9563210492,
+          "name": "하임하이 휴대용 장화 방수 신발커버 미끄럼방지 우천용 실리콘 슈즈덮개",
+          "price": 6000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9563210492.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9563210492",
+          "affiliate_url": "https://link.coupang.com/a/jfr3Vw3Or6"
+        },
+        {
+          "productId": 8991864229,
+          "name": "코아 레인부츠 실리콘 방수 신발커버",
+          "price": 5100.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8991864229.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8991864229",
+          "affiliate_url": "https://link.coupang.com/a/jfr32bXgl2"
+        },
+        {
+          "productId": 9599636687,
+          "name": "쇼가트 슈커버 실리콘 신발방수커버",
+          "price": 4900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9599636687.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9599636687",
+          "affiliate_url": "https://link.coupang.com/a/jfr35PXp4m"
+        },
+        {
+          "productId": 9488328283,
+          "name": "실리콘 신발방수커버 장마철신발 똑딱이 접이식 레인슈즈",
+          "price": 9500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9488328283.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9488328283",
+          "affiliate_url": "https://link.coupang.com/a/jfr4cdp6rc"
+        }
+      ]
+    },
+    "핸즈프리 우산": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8096736390,
+          "name": "일상HO감 4세대 초대형 장우산 보다 큰 3단우산 여행 등산 카라비너 골프우산",
+          "price": 14210,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8096736390.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8096736390",
+          "affiliate_url": "https://link.coupang.com/a/jfr4ruRGrA"
+        },
+        {
+          "productId": 9669283571,
+          "name": "솔라보 접이식 초대형 암막 자동 3단 우산 양우산",
+          "price": 19900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9669283571.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9669283571",
+          "affiliate_url": "https://link.coupang.com/a/jfr4u89rhY"
+        },
+        {
+          "productId": 9517356429,
+          "name": "우산 모자 휴대용 접이식 경량 방수 머리 자외선차단",
+          "price": 16700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9517356429.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9517356429",
+          "affiliate_url": "https://link.coupang.com/a/jfr4yScVau"
+        },
+        {
+          "productId": 9546059772,
+          "name": "초경량 우산모자 낚시 작업용 자외선차단 방수 헤드우산 썬캡",
+          "price": 12800.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9546059772.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9546059772",
+          "affiliate_url": "https://link.coupang.com/a/jfr4LXSgbA"
+        },
+        {
+          "productId": 7360313604,
+          "name": "뷰스트 핸즈프리 모자 양우산 빅사이즈 95cm 5가지 색상",
+          "price": 8200.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7360313604.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7360313604",
+          "affiliate_url": "https://link.coupang.com/a/jfr4WDh9To"
+        },
+        {
+          "productId": 5657977591,
+          "name": "다매다매 2단 우산 모자",
+          "price": 5900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/5657977591.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5657977591",
+          "affiliate_url": "https://link.coupang.com/a/jfr41gBFHE"
+        },
+        {
+          "productId": 7310504420,
+          "name": "999피싱 우산 모자 삿갓형 양산 캠핑 낚시 파라솔 골프 등산 핸즈프리 2단 업그레이드",
+          "price": 5300.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7310504420.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7310504420",
+          "affiliate_url": "https://link.coupang.com/a/jfr47mjM04"
+        }
+      ]
+    },
+    "크리스마스 케이크 만들기 키트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9221316900,
+          "name": "(평일 낮 12시전 주문 오늘출발) 케익팩토리 크리스마스 만들기 케이크 DIY, 1개, 210g",
+          "price": 31900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9221316900.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9221316900",
+          "affiliate_url": "https://link.coupang.com/a/jfr5xolvfp"
+        },
+        {
+          "productId": 9237330184,
+          "name": "[요리하는떡카소] 크리스마스 떠먹는 케이크 만들기 1인 KIT (실온보관/비가열) 어린이 교육기관 수업용추천 돌봄 방과후 유치원 초등 공공기관 단체주문 추천, 137g, 1개, 크리스마스케이크",
+          "price": 7600,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9237330184.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9237330184",
+          "affiliate_url": "https://link.coupang.com/a/jfr5JQxloP"
+        },
+        {
+          "productId": 8789487609,
+          "name": "메이드케이크 크리스마스 케이크 만들기 세트 1호 (출고일 지정시, 배송메모에 연락처 기재 필수!!), 1세트",
+          "price": 12500,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8789487609.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8789487609",
+          "affiliate_url": "https://link.coupang.com/a/jfr5SQOR4K"
+        },
+        {
+          "productId": 8789488269,
+          "name": "메이드케이크 크리스마스 케이크 만들기 세트 미니 (출고일 지정시, 배송메모에 연락처 기재 필수!!), 1세트",
+          "price": 9900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8789488269.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8789488269",
+          "affiliate_url": "https://link.coupang.com/a/jfr5Z1eIXk"
+        },
+        {
+          "productId": 7734741447,
+          "name": "(4인 1조) X-mas 도시락케이크 만들기세트 /크리스마스 베이킹키트 아이스박스",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7734741447.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7734741447",
+          "affiliate_url": "https://link.coupang.com/a/jfr57QuDe0"
+        },
+        {
+          "productId": 9220931247,
+          "name": "크리스마스 트리 케이크 만들기 NO 생크림 30분 완성 트리모양 케익 키트 트리 장식",
+          "price": 8500.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9220931247.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9220931247",
+          "affiliate_url": "https://link.coupang.com/a/jfr6eE5TJ6"
+        },
+        {
+          "productId": 6204387544,
+          "name": "[렛츠베이킹]루돌프초코케이크 만들기세트 1호 (박스포함 풀구성)",
+          "price": 21800.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6204387544.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6204387544",
+          "affiliate_url": "https://link.coupang.com/a/jfr6lwScQS"
+        },
+        {
+          "productId": 9731836436,
+          "name": "보아스제과 노오븐 DIY 케이크만들기 세트 2호+생크림 300g 홈베이킹 데코용 생일 이벤트 크리스마스 어린이 미니",
+          "price": 13600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9731836436.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9731836436",
+          "affiliate_url": "https://link.coupang.com/a/jfr6stqeZM"
+        }
+      ]
+    },
+    "케이크 돌림판": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9049865722,
+          "name": "데일리픽 논슬립 케이크 돌림판 데코레이션 회전대, 1개",
+          "price": 6700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9049865722.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9049865722",
+          "affiliate_url": "https://link.coupang.com/a/jfr6JXvMU8"
+        },
+        {
+          "productId": 7358298102,
+          "name": "ZJOHF 케이크 만들기 도구 세트, 1세트",
+          "price": 19880,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7358298102.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7358298102",
+          "affiliate_url": "https://link.coupang.com/a/jfr6QcJ6v6"
+        },
+        {
+          "productId": 5768902476,
+          "name": "주물 케이크 돌림판 고급형, 1개",
+          "price": 29000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/5768902476.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5768902476",
+          "affiliate_url": "https://link.coupang.com/a/jfr60b6QkS"
+        },
+        {
+          "productId": 7413000991,
+          "name": "[켄우드] 스텐 케이크 돌림판 KWSD170, 단품",
+          "price": 69800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7413000991.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7413000991",
+          "affiliate_url": "https://link.coupang.com/a/jfr69JxY3o"
+        },
+        {
+          "productId": 8178851572,
+          "name": "아노마드 전문가용 기능장 알루미늄 주물 케이크 돌림판",
+          "price": 29900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8178851572.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8178851572",
+          "affiliate_url": "https://link.coupang.com/a/jfr7gUJVmu"
+        },
+        {
+          "productId": 5302853838,
+          "name": "ABS 높은 케익돌림판",
+          "price": 6500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/5302853838.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5302853838",
+          "affiliate_url": "https://link.coupang.com/a/jfr7nKLbvU"
+        },
+        {
+          "productId": 5642944418,
+          "name": "이홈베이킹 케익돌림판 + 스페츌러 2p + 스크레이퍼 3종 케익만들기 세트",
+          "price": 13960,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/5642944418.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5642944418",
+          "affiliate_url": "https://link.coupang.com/a/jfr7wjQFSC"
+        },
+        {
+          "productId": 8519762095,
+          "name": "베스톰 케이크 돌림판 4종 세트",
+          "price": 8400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8519762095.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8519762095",
+          "affiliate_url": "https://link.coupang.com/a/jfr7CQQOjI"
+        }
+      ]
+    },
+    "크리스마스 케이크 토퍼": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9204421569,
+          "name": "크리스마스 케이크픽 케이크토퍼 케이크택 케이크장식 케이크데코, 헬로 산타, 500개",
+          "price": 76550,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9204421569.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9204421569",
+          "affiliate_url": "https://link.coupang.com/a/jfr7VpgvRI"
+        },
+        {
+          "productId": 6126641734,
+          "name": "인디케이 크리스마스 산타마을 데코픽, 랜덤발송, 72개",
+          "price": 12000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6126641734.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6126641734",
+          "affiliate_url": "https://link.coupang.com/a/jfr79HsbW8"
+        },
+        {
+          "productId": 7730543711,
+          "name": "크리스마스 케이크 장식 데코 클레이 리스 토퍼 픽 50개입 대량구매, 50개, 골드솔방울나뭇잎(LF-05)",
+          "price": 25500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7730543711.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7730543711",
+          "affiliate_url": "https://link.coupang.com/a/jfr8fPzBK0"
+        },
+        {
+          "productId": 6540117245,
+          "name": "크리스마스 케이크 토퍼 크리스마스픽 트리  파티픽",
+          "price": 400.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6540117245.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6540117245",
+          "affiliate_url": "https://link.coupang.com/a/jfr8nfbDwq"
+        },
+        {
+          "productId": 9806063358,
+          "name": "빨강 미니 메크리스마스 1 토퍼 장식 데코픽 크리스마스 레터링 케이크",
+          "price": 200.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9806063358.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9806063358",
+          "affiliate_url": "https://link.coupang.com/a/jfr8ty8dYy"
+        },
+        {
+          "productId": 9226260117,
+          "name": "메리멜팅 크리스마스 토퍼픽 50개 산타 루돌프 미니 컵케익 토퍼",
+          "price": 13900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9226260117.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9226260117",
+          "affiliate_url": "https://link.coupang.com/a/jfr8H9f5q0"
+        },
+        {
+          "productId": 9784092173,
+          "name": "메리멜팅 크리스마스 케이크 픽 50개입 토퍼 장식",
+          "price": 9800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9784092173.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9784092173",
+          "affiliate_url": "https://link.coupang.com/a/jfr8Pf8ACa"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
