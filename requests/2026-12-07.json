@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "실내건조 세탁세제", "limit": 8},
-  {"key": "A", "keyword": "접이식 빨래건조대 대형", "limit": 8},
-  {"key": "A", "keyword": "섬유탈취제 대용량", "limit": 8},
-  {"key": "A", "keyword": "화장지 30롤 3겹", "limit": 8},
-  {"key": "A", "keyword": "세탁세제 리필 대용량", "limit": 8},
-  {"key": "A", "keyword": "캡형 물티슈 대용량", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "실내건조 세탁세제",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "접이식 빨래건조대 대형",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "섬유탈취제 대용량",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "화장지 30롤 3겹",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "세탁세제 리필 대용량",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "캡형 물티슈 대용량",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8106337814"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7180955044"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/2992065"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9422008152"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8700312265"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9616321052"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8106337814"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9422008152"
+  }
  ]
 }
