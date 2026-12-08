@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "어묵탕 간편식", "limit": 8},
-  {"key": "A", "keyword": "칼국수 밀키트", "limit": 8},
-  {"key": "A", "keyword": "우동 간편식", "limit": 8},
-  {"key": "A", "keyword": "냉동 굴", "limit": 8},
-  {"key": "A", "keyword": "굴국밥", "limit": 8},
-  {"key": "A", "keyword": "굴전", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "어묵탕 간편식",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "칼국수 밀키트",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "우동 간편식",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "냉동 굴",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "굴국밥",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "굴전",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7635399805"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/1435992638"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9718932070"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6495197405"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/1231874764"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8943585469"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7635399805"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/6495197405"
+  }
  ]
 }
