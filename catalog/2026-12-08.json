@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "어묵탕 간편식": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9658332782,
+          "name": "명물부산물떡 대풍관 30년전통 물떡 어묵탕 오뎅탕2~3인분, 650g, 1개",
+          "price": 17300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9658332782.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9658332782",
+          "affiliate_url": "https://link.coupang.com/a/jiLRuZarOC"
+        },
+        {
+          "productId": 7434039050,
+          "name": "풍년 모듬 어묵전골 320g(소스포함) 오뎅탕 어묵탕, 30개, 320g",
+          "price": 81000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7434039050.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7434039050",
+          "affiliate_url": "https://link.coupang.com/a/jiLRAzbtng"
+        },
+        {
+          "productId": 9153801248,
+          "name": "부산어묵꼬치-어육 고함량 간편 오뎅탕 세트, 40개, 32g",
+          "price": 18900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9153801248.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9153801248",
+          "affiliate_url": "https://link.coupang.com/a/jiLRGqv1RQ"
+        },
+        {
+          "productId": 9648078372,
+          "name": "[MJ-STORY] 고단백 풋콩 어묵바 간편식 어묵탕 볶음 잡채, 1.65kg, 2세트",
+          "price": 74600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9648078372.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9648078372",
+          "affiliate_url": "https://link.coupang.com/a/jiLRRmDJBY"
+        },
+        {
+          "productId": 7762633274,
+          "name": "[대림냉장] 진한어묵탕 가쓰오맛 360g x10개",
+          "price": 18640,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/7762633274.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7762633274",
+          "affiliate_url": "https://link.coupang.com/a/jiLR3VxTOe"
+        },
+        {
+          "productId": 6839639501,
+          "name": "CJ삼호어묵 오뎅한그릇(얼큰한맛)",
+          "price": 20350.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/6839639501.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6839639501",
+          "affiliate_url": "https://link.coupang.com/a/jiLSh7kfh6"
+        },
+        {
+          "productId": 7635399805,
+          "name": "대림선 진한어묵탕",
+          "price": 11730,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7635399805.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7635399805",
+          "affiliate_url": "https://link.coupang.com/a/jiLSssqEJU"
+        },
+        {
+          "productId": 8299990350,
+          "name": "[로켓프레시] 삼호어묵 CJ 시원한 오뎅 한그릇 용기",
+          "price": 4810,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8299990350.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8299990350",
+          "affiliate_url": "https://link.coupang.com/a/jiLSy2VtIq"
+        }
+      ]
+    },
+    "칼국수 밀키트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9387338039,
+          "name": "[햇살바다] 바지락 해물 칼국수, 750g, 2세트",
+          "price": 15000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9387338039.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9387338039",
+          "affiliate_url": "https://link.coupang.com/a/jiLSP0hEHI"
+        },
+        {
+          "productId": 9094591424,
+          "name": "군산 엄마손 생 칼국수 밀키트(1인분), 6개",
+          "price": 11900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9094591424.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9094591424",
+          "affiliate_url": "https://link.coupang.com/a/jiLSVzhI72"
+        },
+        {
+          "productId": 9734670879,
+          "name": "30년전통칼국수 대풍관30년전통 4인분소스포함, 2개, 670g",
+          "price": 18700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9734670879.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9734670879",
+          "affiliate_url": "https://link.coupang.com/a/jiLTdotqX6"
+        },
+        {
+          "productId": 143681400,
+          "name": "한일본고장 시원한 바지락 칼국수 2인분, 427.6g, 4개",
+          "price": 13010,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/143681400.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/143681400",
+          "affiliate_url": "https://link.coupang.com/a/jiLTs6ZgAu"
+        },
+        {
+          "productId": 1546636258,
+          "name": "프레시지 장칼국수 밀키트 2인분",
+          "price": 8250,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/1546636258.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1546636258",
+          "affiliate_url": "https://link.coupang.com/a/jiLTxPl6yW"
+        },
+        {
+          "productId": 4869527565,
+          "name": "프레시밀 채소칼국수 2~3인분",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/4869527565.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4869527565",
+          "affiliate_url": "https://link.coupang.com/a/jiLTBJq2q4"
+        },
+        {
+          "productId": 1435992638,
+          "name": "하림 닭한마리 칼국수 밀키트",
+          "price": 13960,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/1435992638.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1435992638",
+          "affiliate_url": "https://link.coupang.com/a/jiLTPc6YEe"
+        },
+        {
+          "productId": 7520158552,
+          "name": "[로켓프레시] 프레시지 캠핑포차 육칼전골 2인분 (냉동)",
+          "price": 14900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7520158552.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7520158552",
+          "affiliate_url": "https://link.coupang.com/a/jiLTXf6V2q"
+        }
+      ]
+    },
+    "우동 간편식": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9795507234,
+          "name": "소문난 우동, 10개, 263g",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9795507234.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9795507234",
+          "affiliate_url": "https://link.coupang.com/a/jiLUinfNdc"
+        },
+        {
+          "productId": 9796433564,
+          "name": "쫄깃한 사누끼 면옥우동 세트(면 +가쓰오소스 ), 1세트, 2.6kg",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9796433564.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9796433564",
+          "affiliate_url": "https://link.coupang.com/a/jiLUpVjtqm"
+        },
+        {
+          "productId": 6006210161,
+          "name": "면사랑 부드럽고 쫄깃한 우동사리, 200g, 40개",
+          "price": 17180,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6006210161.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6006210161",
+          "affiliate_url": "https://link.coupang.com/a/jiLUF6RMTA"
+        },
+        {
+          "productId": 7754434933,
+          "name": "노브랜드 얼큰 김치 우동, 5개, 216.5g",
+          "price": 12950,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7754434933.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7754434933",
+          "affiliate_url": "https://link.coupang.com/a/jiLUMj3so8"
+        },
+        {
+          "productId": 1008978,
+          "name": "오뚜기옛날 자른미역",
+          "price": 5460,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/1008978.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1008978",
+          "affiliate_url": "https://link.coupang.com/a/jiLU0jXmMu"
+        },
+        {
+          "productId": 7420612263,
+          "name": "[로켓프레시] 면사랑 가쓰오 냉우동 2인분 (냉동)",
+          "price": 9480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7420612263.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7420612263",
+          "affiliate_url": "https://link.coupang.com/a/jiLVc9ixX2"
+        },
+        {
+          "productId": 9718932070,
+          "name": "[로켓프레시] 키다리식품 휴게소 일품 가락우동 2인분 (냉동)",
+          "price": 14370.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9718932070.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9718932070",
+          "affiliate_url": "https://link.coupang.com/a/jiLVjF5oJg"
+        },
+        {
+          "productId": 9605623801,
+          "name": "생생우동 용기",
+          "price": 4560,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9605623801.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9605623801",
+          "affiliate_url": "https://link.coupang.com/a/jiLVqbtrmC"
+        }
+      ]
+    },
+    "냉동 굴": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9519419221,
+          "name": "국내산 냉동굴 1.15kg (해동실중량 1kg), 10개, 1.15kg",
+          "price": 118000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9519419221.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9519419221",
+          "affiliate_url": "https://link.coupang.com/a/jiLVPeX1r2"
+        },
+        {
+          "productId": 7236159583,
+          "name": "통영직송 최상급 생굴 개별 싱싱팩 포장, 1개",
+          "price": 33500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7236159583.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7236159583",
+          "affiliate_url": "https://link.coupang.com/a/jiLVXu1wPc"
+        },
+        {
+          "productId": 6495197405,
+          "name": "[로켓프레시] 신선작 생굴 (냉동), 1kg, 1개",
+          "price": 17900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6495197405.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6495197405",
+          "affiliate_url": "https://link.coupang.com/a/jiLV5cA8gS"
+        },
+        {
+          "productId": 5293747792,
+          "name": "신선작 냉동생굴 IQF (냉동), 2kg, 1개",
+          "price": 36900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/5293747792.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5293747792",
+          "affiliate_url": "https://link.coupang.com/a/jiLWmUYsZo"
+        },
+        {
+          "productId": 8684775121,
+          "name": "26년 100% 통영산 최상급 냉동굴 산지직송 (2KG 구매시 사은품 오만둥이 200g 증정)",
+          "price": 15200,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8684775121.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8684775121",
+          "affiliate_url": "https://link.coupang.com/a/jiLWsmtwD6"
+        }
+      ]
+    },
+    "굴국밥": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7488413730,
+          "name": "혜성비빔기 돌솥비빔기 굴국밥 육계장뚝배기 갈비탕뚝배기, 대19cm, 1개",
+          "price": 4690,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7488413730.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7488413730",
+          "affiliate_url": "https://link.coupang.com/a/jiLWK2DPqe"
+        },
+        {
+          "productId": 1231874764,
+          "name": "청조푸드 가마솥 깔끔하고 담백한 매생이 굴국 냉장",
+          "price": 11940,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/1231874764.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1231874764",
+          "affiliate_url": "https://link.coupang.com/a/jiLWQNrBVl"
+        },
+        {
+          "productId": 4629434315,
+          "name": "바다향가득 매생이굴국 350g (1인분)",
+          "price": 46770,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/4629434315.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4629434315",
+          "affiliate_url": "https://link.coupang.com/a/jiLWX39IoS"
+        },
+        {
+          "productId": 6083359198,
+          "name": "실온제품 이음식 양평해장국 800g",
+          "price": 28490,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6083359198.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6083359198",
+          "affiliate_url": "https://link.coupang.com/a/jiLW42SHim"
+        },
+        {
+          "productId": 9414054198,
+          "name": "[로켓프레시] 보양옥 올갱이 해장국 (냉동)",
+          "price": 18800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9414054198.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9414054198",
+          "affiliate_url": "https://link.coupang.com/a/jiLXiSA5M4"
+        }
+      ]
+    },
+    "굴전": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8943585497,
+          "name": "[로켓프레시] 정감밥상 한입 해물굴전 (냉동)",
+          "price": 9800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8943585497.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8943585497",
+          "affiliate_url": "https://link.coupang.com/a/jiLXIi4j8u"
+        },
+        {
+          "productId": 8943585469,
+          "name": "[로켓프레시] 정감밥상 한입 굴전 (냉동)",
+          "price": 9800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8943585469.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8943585469",
+          "affiliate_url": "https://link.coupang.com/a/jiLXWoLEu4"
+        },
+        {
+          "productId": 9843477758,
+          "name": "통영굴로 오늘 만들어 보내는 굴전 250g(1~)",
+          "price": 22900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9843477758.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9843477758",
+          "affiliate_url": "https://link.coupang.com/a/jiLX13ELlI"
+        },
+        {
+          "productId": 9733793370,
+          "name": "[특품생굴사용] 더좋은 생굴무침 굴무침 국내산",
+          "price": 9840,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9733793370.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9733793370",
+          "affiliate_url": "https://link.coupang.com/a/jiLX7HB7VA"
+        },
+        {
+          "productId": 4745576621,
+          "name": "굴튀김 500g(250gx2팩)",
+          "price": 20900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/4745576621.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4745576621",
+          "affiliate_url": "https://link.coupang.com/a/jiLYdrGyqq"
+        },
+        {
+          "productId": 9470242210,
+          "name": "[로켓프레시] 삼삼물산 튀겨나온 탱굴탱 굴카츠 (냉동)",
+          "price": 10830,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9470242210.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9470242210",
+          "affiliate_url": "https://link.coupang.com/a/jiLYuFGOd2"
+        },
+        {
+          "productId": 8262681637,
+          "name": "[로켓프레시] 대림선 통영 굴 그랑땡 (냉동)",
+          "price": 6790,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8262681637.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8262681637",
+          "affiliate_url": "https://link.coupang.com/a/jiLYCcmdlk"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
