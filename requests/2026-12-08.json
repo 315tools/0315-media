@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "A", "keyword": "어묵탕 간편식", "limit": 8},
+  {"key": "A", "keyword": "칼국수 밀키트", "limit": 8},
+  {"key": "A", "keyword": "우동 간편식", "limit": 8},
+  {"key": "A", "keyword": "냉동 굴", "limit": 8},
+  {"key": "A", "keyword": "굴국밥", "limit": 8},
+  {"key": "A", "keyword": "굴전", "limit": 8}
+ ]
+}
