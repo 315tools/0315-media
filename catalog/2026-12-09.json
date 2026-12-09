@@ -1,0 +1,508 @@
+{
+  "searches": {
+    "거꾸로 우산": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8660504647,
+          "name": "LUMANOKI 최신형 튼튼2겹 110cm 거꾸로우산 자동우산 고급우산 KL-250302",
+          "price": 21800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8660504647.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8660504647",
+          "affiliate_url": "https://link.coupang.com/a/jkqG15NPpc"
+        },
+        {
+          "productId": 9644815892,
+          "name": "오르텔 장우산보다 큰 초대형 3단 자동 양우산 거꾸로우산",
+          "price": 24900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9644815892.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9644815892",
+          "affiliate_url": "https://link.coupang.com/a/jkqG7t3MY0"
+        },
+        {
+          "productId": 8783854238,
+          "name": "2세대 파스텔톤 거꾸로 우산 대형 장우산 튼튼한 골프 우산",
+          "price": 9900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8783854238.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8783854238",
+          "affiliate_url": "https://link.coupang.com/a/jkqHf9g0Pf"
+        },
+        {
+          "productId": 8560821513,
+          "name": "하니모아 UV 자외선차단 99% 거꾸로 원터치 3단 접이식 자동 우산 양산",
+          "price": 16300,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8560821513.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8560821513",
+          "affiliate_url": "https://link.coupang.com/a/jkqHlei66S"
+        },
+        {
+          "productId": 7769652117,
+          "name": "코멧 거꾸로 우산",
+          "price": 9200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7769652117.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7769652117",
+          "affiliate_url": "https://link.coupang.com/a/jkqHAtY2RE"
+        },
+        {
+          "productId": 8146878682,
+          "name": "아트렐라 프리미엄 시그니처 후크 완자동 거꾸로 3단 우산",
+          "price": 15290,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8146878682.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8146878682",
+          "affiliate_url": "https://link.coupang.com/a/jkqHKODHrg"
+        }
+      ]
+    },
+    "우산 빗물 흡수 커버": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6947561861,
+          "name": "아이끌레 웰컴 현관 미끄럼방지 발매트",
+          "price": 7820,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/6947561861.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6947561861",
+          "affiliate_url": "https://link.coupang.com/a/jkqIlxgagS"
+        },
+        {
+          "productId": 8513461424,
+          "name": "코멧 홈 미끄럼방지 쿠션 코일 현관 매트",
+          "price": 10830,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8513461424.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8513461424",
+          "affiliate_url": "https://link.coupang.com/a/jkqIqq1BxQ"
+        },
+        {
+          "productId": 8805282571,
+          "name": "체크 우산 커버 파우치 꽂이 극세사 우산 빗물 제거",
+          "price": 9500.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8805282571.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8805282571",
+          "affiliate_url": "https://link.coupang.com/a/jkqIuh1Q4a"
+        },
+        {
+          "productId": 7978046730,
+          "name": "장우산 골프우산 단체선물 인쇄가능",
+          "price": 10000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7978046730.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7978046730",
+          "affiliate_url": "https://link.coupang.com/a/jkqIJd4OKy"
+        },
+        {
+          "productId": 6511303554,
+          "name": "크로반 풀카본 튼튼한 초경량 장우산 KR22",
+          "price": 48900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/6511303554.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6511303554",
+          "affiliate_url": "https://link.coupang.com/a/jkqIQnT0Nw"
+        },
+        {
+          "productId": 8409491921,
+          "name": "우산 빗물 흡수 커버 파우치 휴대용 케이스 포켓 물기 제거 2단 3단",
+          "price": 4800.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8409491921.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8409491921",
+          "affiliate_url": "https://link.coupang.com/a/jkqIUdJWsm"
+        },
+        {
+          "productId": 8591590781,
+          "name": "극세사 우산파우치 방수 빗물 제거 보관 가방 커버 케이스",
+          "price": 4900.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8591590781.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8591590781",
+          "affiliate_url": "https://link.coupang.com/a/jkqI42LFWS"
+        },
+        {
+          "productId": 7589351416,
+          "name": "휴크래프트 물기차단 극세사 우산 빗물 제거 커버 S/M 3단 우산",
+          "price": 9500.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/7589351416.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7589351416",
+          "affiliate_url": "https://link.coupang.com/a/jkqJixA4Ki"
+        }
+      ]
+    },
+    "신발 아이젠 미끄럼방지": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9161317197,
+          "name": "브레베네 미끄럼방지 아이젠 10핀 스파이크, 투명화이트",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9161317197.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9161317197",
+          "affiliate_url": "https://link.coupang.com/a/jkqJKYrvSS"
+        },
+        {
+          "productId": 8583648656,
+          "name": "스노우마스터 아이젠 도시형 미끄럼방지 빙판길 등산용 휴대용 신발체인 8p, 블랙",
+          "price": 6450,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8583648656.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8583648656",
+          "affiliate_url": "https://link.coupang.com/a/jkqJRJf48W"
+        },
+        {
+          "productId": 9128564848,
+          "name": "하디즌 8핀 도시형 아이젠 미끄럼방지 3세트, 블랙",
+          "price": 7990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9128564848.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9128564848",
+          "affiliate_url": "https://link.coupang.com/a/jkqJ9V74GO"
+        },
+        {
+          "productId": 9145443723,
+          "name": "에버리즈 미끄럼방지 도시형 여성 남성 아이젠 2+2",
+          "price": 4980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9145443723.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9145443723",
+          "affiliate_url": "https://link.coupang.com/a/jkqKdNY7Bk"
+        },
+        {
+          "productId": 9230751683,
+          "name": "도시형 신발 아이젠 얼음 미끄럼방지 경량 아이젠 2켤레 세트",
+          "price": 9150,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9230751683.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9230751683",
+          "affiliate_url": "https://link.coupang.com/a/jkqKjT7sXc"
+        },
+        {
+          "productId": 6075355999,
+          "name": "도시형 아이젠 성인용",
+          "price": 4050,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6075355999.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6075355999",
+          "affiliate_url": "https://link.coupang.com/a/jkqKuJn9tQ"
+        },
+        {
+          "productId": 9776927325,
+          "name": "브로미 미끄럼방지 도시형 아이젠 신발 논슬립",
+          "price": 9900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9776927325.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9776927325",
+          "affiliate_url": "https://link.coupang.com/a/jkqKKuQ9NQ"
+        }
+      ]
+    },
+    "딸기 꼭지 제거기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8904574514,
+          "name": "고나비 다용도 과일 꼭지따개 블루, 1개",
+          "price": 6400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8904574514.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8904574514",
+          "affiliate_url": "https://link.coupang.com/a/jkqK48A6zA"
+        },
+        {
+          "productId": 8918569352,
+          "name": "고나비 다용도 과일 꼭지따개 피치, 1개",
+          "price": 7100,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8918569352.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8918569352",
+          "affiliate_url": "https://link.coupang.com/a/jkqLbeotWK"
+        },
+        {
+          "productId": 9858714727,
+          "name": "HHTT 다용도 과일 껍질&꼭지 제거기 파인애플 딸기 토마토 감자 씨 제거 주방 손질 도구, 1개, 라이트 블루2개입",
+          "price": 9000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9858714727.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9858714727",
+          "affiliate_url": "https://link.coupang.com/a/jkqLkNnfqe"
+        },
+        {
+          "productId": 9848937836,
+          "name": "딸기 꼭지 제거기 스테인리스 스틸 과일 코어 커터 9 x 5 cm",
+          "price": 6690.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9848937836.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9848937836",
+          "affiliate_url": "https://link.coupang.com/a/jkqLvioPpk"
+        },
+        {
+          "productId": 8551002215,
+          "name": "잇츠타임 과일 딸기 토마토 꼭지 제거기 피치",
+          "price": 3920,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8551002215.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8551002215",
+          "affiliate_url": "https://link.coupang.com/a/jkqLJalX8S"
+        },
+        {
+          "productId": 306356839,
+          "name": "시모무라 편리한 과일꼭지따개",
+          "price": 8460.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/306356839.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/306356839",
+          "affiliate_url": "https://link.coupang.com/a/jkqLVdscuG"
+        },
+        {
+          "productId": 9751119987,
+          "name": "파인애플 껍질칼 깎기 제거기 딸기꼭지 깍기 벗기는 깍는",
+          "price": 7250.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9751119987.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9751119987",
+          "affiliate_url": "https://link.coupang.com/a/jkqMdbYOxU"
+        }
+      ]
+    },
+    "귤 껍질 까는 도구": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8680352842,
+          "name": "셀루앙드 간편하게 껍질이 쏙 스테인레스 과일 오렌지 필러",
+          "price": 6500.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8680352842.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8680352842",
+          "affiliate_url": "https://link.coupang.com/a/jkqMuCaKSi"
+        },
+        {
+          "productId": 8076874227,
+          "name": "[무끼짱] 오렌지 껍질 까기 칼 귤락 벗기기",
+          "price": 6100.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8076874227.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8076874227",
+          "affiliate_url": "https://link.coupang.com/a/jkqMBs5xQa"
+        },
+        {
+          "productId": 9850770808,
+          "name": "오렌지 커팅칼 자몽 껍질까기 필러 나이프 귤까는기계 yim53109DR",
+          "price": 100.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9850770808.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9850770808",
+          "affiliate_url": "https://link.coupang.com/a/jkqMN76vYq"
+        },
+        {
+          "productId": 9663271784,
+          "name": "자동 과일 필러 전기 필러 가정용 업소용 포도 껍질 제거기 블루베리 감귤 다용도",
+          "price": 28800.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9663271784.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9663271784",
+          "affiliate_url": "https://link.coupang.com/a/jkqMT9cWxo"
+        },
+        {
+          "productId": 8563122624,
+          "name": "오렌지 필러 자몽 커팅칼 껍질까기 망고 귤 나이프 CH00015",
+          "price": 3120.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8563122624.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8563122624",
+          "affiliate_url": "https://link.coupang.com/a/jkqM1IimTQ"
+        },
+        {
+          "productId": 6429398704,
+          "name": "1+1 오렌지 자몽 귤 레드향 천혜향 과일 껍질 쉽게 까는 칼 랜덤색상",
+          "price": 5550.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/6429398704.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6429398704",
+          "affiliate_url": "https://link.coupang.com/a/jkqNgYxza0"
+        },
+        {
+          "productId": 9850067565,
+          "name": "귤 까는 기계 자몽 필링기 탈피기 벗기기 정밀 고급형 pp 껍질 오렌지",
+          "price": 8800.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9850067565.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9850067565",
+          "affiliate_url": "https://link.coupang.com/a/jkqNnrlaP6"
+        },
+        {
+          "productId": 7798748664,
+          "name": "쇠골무 금속손톱 귤껍질까는 오렌지 과일껍질벗기는",
+          "price": 1600.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7798748664.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7798748664",
+          "affiliate_url": "https://link.coupang.com/a/jkqNt8iNFc"
+        }
+      ]
+    },
+    "사과 껍질 깎는 기계": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9608940021,
+          "name": "자동 사과껍질 제거기 사은품 사과자르기 증정 (+커터기 +리필칼날 과일 감자 배 감 다용도 과일필러 사과커터)",
+          "price": 11000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9608940021.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9608940021",
+          "affiliate_url": "https://link.coupang.com/a/jkqNQUKMUe"
+        },
+        {
+          "productId": 9084228838,
+          "name": "오랑 무선 원터치 과일 야채 껍질 제거기 필링기 과일깎이 가정용 업소용, 1세트",
+          "price": 49420,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9084228838.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9084228838",
+          "affiliate_url": "https://link.coupang.com/a/jkqNXdkPS0"
+        },
+        {
+          "productId": 9186011461,
+          "name": "핸들형 수동 과일 껍질 제거기 사과 배 감 키위 다용도 필러",
+          "price": 26900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9186011461.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9186011461",
+          "affiliate_url": "https://link.coupang.com/a/jkqN23wZRk"
+        },
+        {
+          "productId": 5270024643,
+          "name": "자동 과일 깎는 기계",
+          "price": 10400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/5270024643.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5270024643",
+          "affiliate_url": "https://link.coupang.com/a/jkqN9xboUC"
+        },
+        {
+          "productId": 9579476217,
+          "name": "해보니 똑순이 과일 돌려까기 사과 깎는 기계 커터기 포함",
+          "price": 8730,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9579476217.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9579476217",
+          "affiliate_url": "https://link.coupang.com/a/jkqOlk6EX6"
+        },
+        {
+          "productId": 6820598809,
+          "name": "일상공감 똑순이 과일 돌려까기",
+          "price": 7000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/6820598809.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6820598809",
+          "affiliate_url": "https://link.coupang.com/a/jkqOrbiOWq"
+        },
+        {
+          "productId": 9790613178,
+          "name": "사과깎는 기계 사과 커터기 과일 껍질 제거기 손질 필러 주방용품",
+          "price": 8500.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9790613178.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9790613178",
+          "affiliate_url": "https://link.coupang.com/a/jkqOv3BCs8"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
