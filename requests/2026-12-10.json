@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "현관 빗물 흡수 발매트", "limit": 8},
-  {"key": "A", "keyword": "우산꽂이 물받이 슬림", "limit": 8},
-  {"key": "A", "keyword": "창문 결로 흡수 테이프", "limit": 8},
-  {"key": "A", "keyword": "크리스마스 테이블보", "limit": 8},
-  {"key": "A", "keyword": "LED 와이어 전구 크리스마스", "limit": 8},
-  {"key": "A", "keyword": "크리스마스 파티 접시 세트", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "현관 빗물 흡수 발매트",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "우산꽂이 물받이 슬림",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "창문 결로 흡수 테이프",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "크리스마스 테이블보",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "LED 와이어 전구 크리스마스",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "크리스마스 파티 접시 세트",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8531158364"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/58123894"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8366391958"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8440821076"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9743916268"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8409101907"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8531158364"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8440821076"
+  }
  ]
 }
