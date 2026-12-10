@@ -1,0 +1,508 @@
+{
+  "searches": {
+    "현관 빗물 흡수 발매트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8531158364,
+          "name": "레인매트 얇은 빗물 흡수매트 비오는날 눈오는날 국산 현관매트 롤매트, 차콜, 1개",
+          "price": 14500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8531158364.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8531158364",
+          "affiliate_url": "https://link.coupang.com/a/jl5GGYTCjQ"
+        },
+        {
+          "productId": 9069433420,
+          "name": "Homily 업소용 현관매트 출입구 미끄럼방지 바닥 매트 대형 현관 발매트",
+          "price": 19800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9069433420.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9069433420",
+          "affiliate_url": "https://link.coupang.com/a/jl5GVOe46u"
+        },
+        {
+          "productId": 6947561861,
+          "name": "아이끌레 웰컴 현관 미끄럼방지 발매트",
+          "price": 8500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6947561861.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6947561861",
+          "affiliate_url": "https://link.coupang.com/a/jl5GZZ1kDQ"
+        },
+        {
+          "productId": 7950851086,
+          "name": "New Century Trade 고급형 발매트 신발바닥 흙 청소 매트 가정용 업소용 현관 출입문 미끄럼방지 매트",
+          "price": 8750,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/7950851086.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7950851086",
+          "affiliate_url": "https://link.coupang.com/a/jl5Hc6piUu"
+        },
+        {
+          "productId": 8717884030,
+          "name": "아이끌레 프리미엄 논슬립 웰컴 현관 발매트",
+          "price": 5800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8717884030.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8717884030",
+          "affiliate_url": "https://link.coupang.com/a/jl5HoluQQC"
+        },
+        {
+          "productId": 8520227473,
+          "name": "하이븐 물먹는 현관 발매트 바닥 미끄럼방지",
+          "price": 19700.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8520227473.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8520227473",
+          "affiliate_url": "https://link.coupang.com/a/jl5HvVNSAS"
+        },
+        {
+          "productId": 8746980195,
+          "name": "코멧 홈 바닥 출입구 현관 도어매트",
+          "price": 7650,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8746980195.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8746980195",
+          "affiliate_url": "https://link.coupang.com/a/jl5HCAhlng"
+        },
+        {
+          "productId": 9477772094,
+          "name": "리빙딜 업소용 출입구 바닥 물세탁 웰컴 현관 미끄럼방지 어서오십시오 도어매트 우천매트",
+          "price": 13900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9477772094.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9477772094",
+          "affiliate_url": "https://link.coupang.com/a/jl5HT2au2C"
+        }
+      ]
+    },
+    "우산꽂이 물받이 슬림": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 216551398,
+          "name": "마이룸 우산꽂이(자석형 190X55X50 198X55X82 WH)",
+          "price": 7300,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/216551398.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/216551398",
+          "affiliate_url": "https://link.coupang.com/a/jl5H9PXeCa"
+        },
+        {
+          "productId": 6925804120,
+          "name": "코멧 홈 접이식 실내화 걸이 4단, 화이트",
+          "price": 9800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6925804120.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6925804120",
+          "affiliate_url": "https://link.coupang.com/a/jl5Ihxs6PQ"
+        },
+        {
+          "productId": 8137096033,
+          "name": "플루딕 자동 물빠짐 수저통",
+          "price": 13800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8137096033.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8137096033",
+          "affiliate_url": "https://link.coupang.com/a/jl5IoCiXVA"
+        },
+        {
+          "productId": 7417161900,
+          "name": "마켓플랜 리프 다용도 원형 철망 우산꽂이",
+          "price": 7900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/7417161900.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7417161900",
+          "affiliate_url": "https://link.coupang.com/a/jl5Ivwec7o"
+        },
+        {
+          "productId": 6072252276,
+          "name": "쿼카스마켓 심플 우산 꽂이 1개 공간 활용 적합 정리",
+          "price": 12500.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6072252276.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6072252276",
+          "affiliate_url": "https://link.coupang.com/a/jl5IDqc884"
+        },
+        {
+          "productId": 8220173671,
+          "name": "심플스퀘어 메쉬 우산꽂이 M",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8220173671.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8220173671",
+          "affiliate_url": "https://link.coupang.com/a/jl5IKqvp9M"
+        },
+        {
+          "productId": 7764188000,
+          "name": "라라밤 올스텐 자동 물빠짐 초슬림 식기건조대 세트",
+          "price": 39900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7764188000.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7764188000",
+          "affiliate_url": "https://link.coupang.com/a/jl5I2i1AwS"
+        },
+        {
+          "productId": 58123894,
+          "name": "블럭마트 스탠드 현관 우산꽂이",
+          "price": 10360,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/58123894.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/58123894",
+          "affiliate_url": "https://link.coupang.com/a/jl5I8yYFTU"
+        }
+      ]
+    },
+    "창문 결로 흡수 테이프": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8551473102,
+          "name": "결로 곰팡이방지 물흡수 테이프 10cm x 5M 화이트, 3개",
+          "price": 59900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8551473102.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8551473102",
+          "affiliate_url": "https://link.coupang.com/a/jl5JqB9KfY"
+        },
+        {
+          "productId": 8366391958,
+          "name": "스코라 물흡수 결로 곰팡이방지 테이프 5cm x 5m, 1개",
+          "price": 5800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8366391958.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8366391958",
+          "affiliate_url": "https://link.coupang.com/a/jl5JuxtgfA"
+        },
+        {
+          "productId": 9784523060,
+          "name": "결로수분흡수쿠션 신형 결로방지 물흡수 간단설치 곰팡이방지, 1개",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9784523060.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9784523060",
+          "affiliate_url": "https://link.coupang.com/a/jl5JGgpYmO"
+        },
+        {
+          "productId": 9783026702,
+          "name": "결로 흡수 쿠션 창틀 물기흡수 습기제거 창문결로제거, 4개",
+          "price": 36800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9783026702.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9783026702",
+          "affiliate_url": "https://link.coupang.com/a/jl5JSDixwa"
+        },
+        {
+          "productId": 9806061328,
+          "name": "창문결로 곰팡이방지(결로로인한) 물흡수테이프(무늬랜덤) 재사용가능 탁월한흡수력",
+          "price": 4900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9806061328.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9806061328",
+          "affiliate_url": "https://link.coupang.com/a/jl5JYIh82u"
+        },
+        {
+          "productId": 7706352085,
+          "name": "[1+1] 두꺼운 창문 결로방지 물흡수 테이프",
+          "price": 16400.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/7706352085.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7706352085",
+          "affiliate_url": "https://link.coupang.com/a/jl5J5LXiPk"
+        },
+        {
+          "productId": 7665969040,
+          "name": "스카치 결로방지 물흡수 테이프",
+          "price": 14820,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": null,
+          "coupang_url": "https://www.coupang.com/vp/products/7665969040",
+          "affiliate_url": "https://link.coupang.com/a/jl5MlJ4a9Q"
+        }
+      ]
+    },
+    "크리스마스 테이블보": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7136795271,
+          "name": "맑음 크리스마스 감성 식탁보, 그린체크, 140 x 260 cm, 1개",
+          "price": 27900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7136795271.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7136795271",
+          "affiliate_url": "https://link.coupang.com/a/jl5MKMzQUC"
+        },
+        {
+          "productId": 7688352814,
+          "name": "은꽃밴드 크리스마스 테이블보 체크 식탁보 덮개 사이즈 7종 (컷팅가능), 레드, 6인(140*200cm)",
+          "price": 19990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7688352814.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7688352814",
+          "affiliate_url": "https://link.coupang.com/a/jl5MYL4jcq"
+        },
+        {
+          "productId": 8440821076,
+          "name": "슈페르바 크리스마스 테이블보 연말연시 홈파티 인테리어 카페 감성무드, 체크(패턴), 140 x 200cm",
+          "price": 17900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8440821076.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8440821076",
+          "affiliate_url": "https://link.coupang.com/a/jl5M5ysePY"
+        },
+        {
+          "productId": 8440876383,
+          "name": "크리스마스 테이블보 키친크로스 홈파티 연말파티 테이블셋팅 식탁보 2인 4인 6인, 140X140, 그린",
+          "price": 20480,
+          "isRocket": true,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/8440876383.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8440876383",
+          "affiliate_url": "https://link.coupang.com/a/jl5NbHebdY"
+        },
+        {
+          "productId": 9166423716,
+          "name": "파티굿즈 크리스마스 식탁보 테이블보 장식 2인 4인 6인",
+          "price": 8990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9166423716.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9166423716",
+          "affiliate_url": "https://link.coupang.com/a/jl5NhBXVhk"
+        },
+        {
+          "productId": 9776999614,
+          "name": "디심플 크리스마스 파티 테이블보 식탁보 90x90cm",
+          "price": 8000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9776999614.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9776999614",
+          "affiliate_url": "https://link.coupang.com/a/jl5Ns0K69Y"
+        }
+      ]
+    },
+    "LED 와이어 전구 크리스마스": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9743916268,
+          "name": "트리샵 웜화이트 지네전구 크리스마스 트리 LED 와이어 전구 200구, 1개, 웜 화이트",
+          "price": 8300,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9743916268.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9743916268",
+          "affiliate_url": "https://link.coupang.com/a/jl5NRvivBY"
+        },
+        {
+          "productId": 9164432601,
+          "name": "크리스마스 트리 지네전구 LED 폭죽 와이어 전구 어댑터+리모콘포함, 1개, 웜천구",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9164432601.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9164432601",
+          "affiliate_url": "https://link.coupang.com/a/jl5N3mXcse"
+        },
+        {
+          "productId": 8939086729,
+          "name": "트리 쥬얼리 지네 전구 300구 10.5m + 리모콘, 웜, 10.5m, 1개",
+          "price": 24250,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8939086729.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8939086729",
+          "affiliate_url": "https://link.coupang.com/a/jl5OcphndA"
+        },
+        {
+          "productId": 9837869319,
+          "name": "퍼스트LED 트리전구 100구 검정선 10M 1줄 연결형 크리스마스 줄조명 점멸 전원장치 포함",
+          "price": 8780,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9837869319.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9837869319",
+          "affiliate_url": "https://link.coupang.com/a/jl5OiEPp4C"
+        },
+        {
+          "productId": 9837903799,
+          "name": "나두LED LED 크리스마스 트리전구 대량 공사용 트리 100구 트리전구 투명선",
+          "price": 4810.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9837903799.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9837903799",
+          "affiliate_url": "https://link.coupang.com/a/jl5OpmXmLc"
+        },
+        {
+          "productId": 8490511240,
+          "name": "씨티오 LED트리전구 점멸형 100구(녹선)",
+          "price": 3200,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8490511240.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8490511240",
+          "affiliate_url": "https://link.coupang.com/a/jl5OvrC4mO"
+        },
+        {
+          "productId": 9174358864,
+          "name": "퍼스트 LED 24V 96구 검정선 트리구 야외 인테리어 연말 행사 크리마스스 트리 전구",
+          "price": 5500,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9174358864.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9174358864",
+          "affiliate_url": "https://link.coupang.com/a/jl5OGqFkQK"
+        }
+      ]
+    },
+    "크리스마스 파티 접시 세트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7749273837,
+          "name": "크리스마스 파티 테이블웨어 36P 파티접시 파티컵 종이접시 종이컵, 1세트",
+          "price": 25400,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7749273837.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7749273837",
+          "affiliate_url": "https://link.coupang.com/a/jl5OXEF2l2"
+        },
+        {
+          "productId": 8409101907,
+          "name": "크리스마스 파티용품 일회용접시 일회용컵 종이컵 세트, 1세트, 38개입",
+          "price": 14800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8409101907.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8409101907",
+          "affiliate_url": "https://link.coupang.com/a/jl5O8ClAHY"
+        },
+        {
+          "productId": 9147114159,
+          "name": "Easytime 파티접시 체크무늬 레드 22cm, 5세트, 10개",
+          "price": 20480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9147114159.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9147114159",
+          "affiliate_url": "https://link.coupang.com/a/jl5PfvWVY4"
+        },
+        {
+          "productId": 5788120409,
+          "name": "파티해 생일 파티접시 18cm 20p + 파티컵 20p 세트 아이콘, 1세트",
+          "price": 12200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/5788120409.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5788120409",
+          "affiliate_url": "https://link.coupang.com/a/jl5PlMz5P2"
+        },
+        {
+          "productId": 9200770943,
+          "name": "Sunnytrip 크리스마스 일회용 테이블웨어 8종세트 모음 연말 홈파티접시 냅킨 종이컵",
+          "price": 15660,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9200770943.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9200770943",
+          "affiliate_url": "https://link.coupang.com/a/jl5Pyn9DS8"
+        },
+        {
+          "productId": 8440371042,
+          "name": "신상 크리스마스 일회용 접시 종이컵 식탁보 파티 세트",
+          "price": 19840,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8440371042.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8440371042",
+          "affiliate_url": "https://link.coupang.com/a/jl5PGmlhls"
+        },
+        {
+          "productId": 9048139867,
+          "name": "피플스파티 크리스마스트리 접시 6p",
+          "price": 2460,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9048139867.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9048139867",
+          "affiliate_url": "https://link.coupang.com/a/jl5PLZ25AW"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
