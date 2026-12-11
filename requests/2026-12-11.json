@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "설향 딸기 500g", "limit": 8},
-  {"key": "A", "keyword": "부사 사과 3kg", "limit": 8},
-  {"key": "A", "keyword": "제주 노지감귤 3kg", "limit": 8},
-  {"key": "A", "keyword": "밀푀유나베 밀키트", "limit": 8},
-  {"key": "A", "keyword": "샤브샤브용 소고기", "limit": 8},
-  {"key": "A", "keyword": "샤브샤브 육수", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "설향 딸기 500g",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "부사 사과 3kg",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "제주 노지감귤 3kg",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "밀푀유나베 밀키트",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "샤브샤브용 소고기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "샤브샤브 육수",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9858726374"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9811806866"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9838470870"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9124623829"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8461448367"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6850774776"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9838470870"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9124623829"
+  }
  ]
 }
