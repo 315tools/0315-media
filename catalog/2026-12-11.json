@@ -1,0 +1,464 @@
+{
+  "searches": {
+    "설향 딸기 500g": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9859144523,
+          "name": "[일주일 특가]도매가, 당도선별, 당일수확, 과즙팡팡, 설향딸기, 1박스, 500g(당도선별)",
+          "price": 18400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9859144523.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9859144523",
+          "affiliate_url": "https://link.coupang.com/a/jnKBjkaqZM"
+        },
+        {
+          "productId": 9864605505,
+          "name": "[겨울특가] 고당도 산지직송 국내산 설향딸기, 1박스, 500g",
+          "price": 19800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9864605505.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9864605505",
+          "affiliate_url": "https://link.coupang.com/a/jnKBqv6gk8"
+        },
+        {
+          "productId": 9865501012,
+          "name": "[겨울초특가] 산지직송 13brix 초고당도 설향딸기, 1박스, 500g",
+          "price": 19300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9865501012.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9865501012",
+          "affiliate_url": "https://link.coupang.com/a/jnKBAK3FsG"
+        },
+        {
+          "productId": 9858726374,
+          "name": "고당도 제철 논산 설향 딸기 생딸기, 1세트, 대과 500g (15과/1팩)",
+          "price": 24400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9858726374.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9858726374",
+          "affiliate_url": "https://link.coupang.com/a/jnKBM9Djqu"
+        },
+        {
+          "productId": 9832609974,
+          "name": "프리미엄 제철 설향딸기",
+          "price": 24600.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9832609974.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9832609974",
+          "affiliate_url": "https://link.coupang.com/a/jnKBVYTWcS"
+        },
+        {
+          "productId": 9851213335,
+          "name": "깨비네 특품 [최상급] 대과 설향딸기",
+          "price": 15300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9851213335.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9851213335",
+          "affiliate_url": "https://link.coupang.com/a/jnKB39HivI"
+        },
+        {
+          "productId": 9862821558,
+          "name": "[당일수확] 농협마트납풉 특최상품 초고당도 설향딸기 프리미엄 산지직송",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9862821558.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9862821558",
+          "affiliate_url": "https://link.coupang.com/a/jnKCd0x4qy"
+        },
+        {
+          "productId": 7708594893,
+          "name": "설향 딸기 대과",
+          "price": 9240,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7708594893.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7708594893",
+          "affiliate_url": "https://link.coupang.com/a/jnKCi3Vd1M"
+        }
+      ]
+    },
+    "부사 사과 3kg": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9811286517,
+          "name": "[정품보장] 최대18brix 고당도 부사 사과 특품",
+          "price": 15900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9811286517.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811286517",
+          "affiliate_url": "https://link.coupang.com/a/jnKCDCAn3Q"
+        },
+        {
+          "productId": 9668767456,
+          "name": "한입과득 부사 청송사과 가정용 당일수확, 1박스, 사과 5kg (중소과)",
+          "price": 26400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9668767456.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9668767456",
+          "affiliate_url": "https://link.coupang.com/a/jnKCNjdBim"
+        },
+        {
+          "productId": 9811806866,
+          "name": "초고당도 햇 청송 부사 사과, 1박스, 02. 3kg",
+          "price": 19400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9811806866.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811806866",
+          "affiliate_url": "https://link.coupang.com/a/jnKCVH5wYK"
+        },
+        {
+          "productId": 9816014728,
+          "name": "경북 고당도 부사사과",
+          "price": 25480,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9816014728.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9816014728",
+          "affiliate_url": "https://link.coupang.com/a/jnKC28Cg44"
+        },
+        {
+          "productId": 9854640457,
+          "name": "[한정특가] 16brix 고당도 부사 사과",
+          "price": 8900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9854640457.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9854640457",
+          "affiliate_url": "https://link.coupang.com/a/jnKDbWsUc8"
+        },
+        {
+          "productId": 9820543759,
+          "name": "[파격초특가] 국내산 햇 부사사과",
+          "price": 14900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9820543759.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9820543759",
+          "affiliate_url": "https://link.coupang.com/a/jnKDjAdqiO"
+        },
+        {
+          "productId": 9849668571,
+          "name": "[초특가] 고당도 부사사과 못난이사과 국내산",
+          "price": 10900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9849668571.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9849668571",
+          "affiliate_url": "https://link.coupang.com/a/jnKDqDNvKC"
+        }
+      ]
+    },
+    "제주 노지감귤 3kg": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 153770361,
+          "name": "[당도보장]귤담원 제주 제철 감귤, 13.감귤 10kg 중대과(L/2L), 1박스",
+          "price": 33900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/153770361.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/153770361",
+          "affiliate_url": "https://link.coupang.com/a/jnKDGIeVqK"
+        },
+        {
+          "productId": 7840242793,
+          "name": "제주 고당도 햇 노지감귤 하우스감귤, 10kg 로얄과, 1박스",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7840242793.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7840242793",
+          "affiliate_url": "https://link.coupang.com/a/jnKDKBIrAq"
+        },
+        {
+          "productId": 9838470870,
+          "name": "[맛없으면 환불보장] 제주 햇귤 초고당도 15brix이상 제주 노지 감귤, 1박스, 노지감귤 중과 3kg",
+          "price": 17670,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9838470870.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9838470870",
+          "affiliate_url": "https://link.coupang.com/a/jnKDS7VG32"
+        },
+        {
+          "productId": 9810646229,
+          "name": "[엄선발송] 고당도 제주 감귤 신선한 노지 조생 귤",
+          "price": 8920,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9810646229.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9810646229",
+          "affiliate_url": "https://link.coupang.com/a/jnKD0orl4S"
+        },
+        {
+          "productId": 9809590387,
+          "name": "제주 노지감귤 고당도 산지직송 감귤",
+          "price": 8300.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9809590387.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9809590387",
+          "affiliate_url": "https://link.coupang.com/a/jnKD7eNFxk"
+        },
+        {
+          "productId": 9801070307,
+          "name": "[품질보장] 새콤달콤 제주 노지 귤 신선한 제주 감귤",
+          "price": 8630.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9801070307.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9801070307",
+          "affiliate_url": "https://link.coupang.com/a/jnKEdNOcto"
+        },
+        {
+          "productId": 9856718613,
+          "name": "제주노지감귤 신선선별  극조생감귤 로얄과 엄선특품 산지직송",
+          "price": 7400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9856718613.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9856718613",
+          "affiliate_url": "https://link.coupang.com/a/jnKElgcLmu"
+        }
+      ]
+    },
+    "밀푀유나베 밀키트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8513823098,
+          "name": "고기가좋다 밀푀유나베 밀키트 3~4인분 캠핑 집들이 간편조리식품, 1개, 1kg",
+          "price": 25300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8513823098.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8513823098",
+          "affiliate_url": "https://link.coupang.com/a/jnKEARh7wi"
+        },
+        {
+          "productId": 8957192665,
+          "name": "밀푀유나베 2-3인분 1.2kg 집들이 캠핑밀키트 쿠킹박스, 1.2kg, 1개",
+          "price": 22900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8957192665.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8957192665",
+          "affiliate_url": "https://link.coupang.com/a/jnKEF1h9nU"
+        },
+        {
+          "productId": 8933206687,
+          "name": "밀푀유나베 2인분 1.2kg 집들이 캠핑밀키트 쿠킹박스, 1.2kg, 1개",
+          "price": 22900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8933206687.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8933206687",
+          "affiliate_url": "https://link.coupang.com/a/jnKEM6qSsu"
+        },
+        {
+          "productId": 293421715,
+          "name": "MYCHEF 밀푀유나베 & 칼국수 밀키트 2~3인분",
+          "price": 17140,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/293421715.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/293421715",
+          "affiliate_url": "https://link.coupang.com/a/jnKETnRf4e"
+        },
+        {
+          "productId": 273882943,
+          "name": "프레시지 더큰 밀푀유 나베 밀키트 2인분",
+          "price": 19200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/273882943.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/273882943",
+          "affiliate_url": "https://link.coupang.com/a/jnKE0aOnXU"
+        },
+        {
+          "productId": 9124623829,
+          "name": "[로켓프레시] 마이셰프 소고기 밀푀유나베 2인분 밀키트",
+          "price": 14360,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9124623829.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9124623829",
+          "affiliate_url": "https://link.coupang.com/a/jnKE6UitCm"
+        }
+      ]
+    },
+    "샤브샤브용 소고기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8461448367,
+          "name": "[로켓프레시] 호주산 소고기 샤브샤브용 (냉동)",
+          "price": 11550,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8461448367.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8461448367",
+          "affiliate_url": "https://link.coupang.com/a/jnKFnTK0Q0"
+        },
+        {
+          "productId": 7566343105,
+          "name": "[식당용 업소용 도매] 국내산 소불고기용 소고기 5kg (냉동,합포장) 샤브샤브용, 1개",
+          "price": 109000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7566343105.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7566343105",
+          "affiliate_url": "https://link.coupang.com/a/jnKFt5dOJo"
+        },
+        {
+          "productId": 8853000381,
+          "name": "국내산 소등심불고기(급냉) 500g 불고기용 샤브샤브용 소고기, 2개, 500g",
+          "price": 33500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8853000381.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8853000381",
+          "affiliate_url": "https://link.coupang.com/a/jnKFzVZaXQ"
+        },
+        {
+          "productId": 9695647978,
+          "name": "[대산축산] 국내산 1등급 한우 불고기 샤브샤브 냉동, 400g, 1개",
+          "price": 15800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9695647978.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9695647978",
+          "affiliate_url": "https://link.coupang.com/a/jnKFGrD2Mm"
+        },
+        {
+          "productId": 7928220906,
+          "name": "[로켓프레시] 호주산 차돌양지 샤브샤브용 (냉동)",
+          "price": 19900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7928220906.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7928220906",
+          "affiliate_url": "https://link.coupang.com/a/jnKFMxECu4"
+        },
+        {
+          "productId": 8130711536,
+          "name": "[로켓프레시] 호주산 척롤 샤브샤브용 (냉동)",
+          "price": 20900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8130711536.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8130711536",
+          "affiliate_url": "https://link.coupang.com/a/jnKFSlWH6a"
+        }
+      ]
+    },
+    "샤브샤브 육수": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7040668969,
+          "name": "이엔푸드 샤브샤브 맛내기 육수, 1.8L, 1개",
+          "price": 15450,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7040668969.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7040668969",
+          "affiliate_url": "https://link.coupang.com/a/jnKF91kK28"
+        },
+        {
+          "productId": 9057861793,
+          "name": "샤브샤브 육수 가쓰오부시 옴니 (업소용/대용량) 샤브샤브 밀푀유나베 비프먹방, 1개, 2kg",
+          "price": 13240,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9057861793.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9057861793",
+          "affiliate_url": "https://link.coupang.com/a/jnKGgFmWM8"
+        },
+        {
+          "productId": 9055289176,
+          "name": "샤브샤브 육수 옴니 (업소용/대용량) 샤브샤브 밀푀유나베 육수겸용 비프먹방, 1개, 2kg",
+          "price": 13720,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9055289176.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9055289176",
+          "affiliate_url": "https://link.coupang.com/a/jnKGmCE404"
+        },
+        {
+          "productId": 8215461856,
+          "name": "소스야 샤브샤브 밀푀유나베 육수 (20배 농축), 1개, 2kg",
+          "price": 16000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/8215461856.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8215461856",
+          "affiliate_url": "https://link.coupang.com/a/jnKGu6XDK8"
+        },
+        {
+          "productId": 6850774776,
+          "name": "샘표 담백한 샤브샤브 육수",
+          "price": 11900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6850774776.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6850774776",
+          "affiliate_url": "https://link.coupang.com/a/jnKGBaz4nI"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
