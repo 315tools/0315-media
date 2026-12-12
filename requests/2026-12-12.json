@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "전기요 싱글", "limit": 8},
-  {"key": "A", "keyword": "전기방석", "limit": 8},
-  {"key": "A", "keyword": "전기 발난로", "limit": 8},
-  {"key": "A", "keyword": "비접촉 체온계", "limit": 8},
-  {"key": "A", "keyword": "가열식 가습기", "limit": 8},
-  {"key": "A", "keyword": "미니 공기청정기", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "전기요 싱글",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "전기방석",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "전기 발난로",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "비접촉 체온계",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "가열식 가습기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 공기청정기",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9150828084"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9114250491"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9748502002"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9165143367"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7487533628"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9839985235"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9150828084"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9165143367"
+  }
  ]
 }
