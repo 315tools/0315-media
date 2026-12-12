@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "A", "keyword": "전기요 싱글", "limit": 8},
+  {"key": "A", "keyword": "전기방석", "limit": 8},
+  {"key": "A", "keyword": "전기 발난로", "limit": 8},
+  {"key": "A", "keyword": "비접촉 체온계", "limit": 8},
+  {"key": "A", "keyword": "가열식 가습기", "limit": 8},
+  {"key": "A", "keyword": "미니 공기청정기", "limit": 8}
+ ]
+}
