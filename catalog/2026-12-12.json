@@ -1,0 +1,497 @@
+{
+  "searches": {
+    "전기요 싱글": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9079344777,
+          "name": "한일의료기 국내생산 저전력 전자파없는 카본 전기요 이중 프리미엄 탄소매트, Single(1000*1800mm), 윈터블루",
+          "price": 89800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9079344777.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9079344777",
+          "affiliate_url": "https://link.coupang.com/a/jppqouoy16"
+        },
+        {
+          "productId": 9767040801,
+          "name": "프리미엄 카본 전기매트 전자파없는 탄소매트 국내생산 전기요, 싱글 (105X180) 1인용, 그레이",
+          "price": 79000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9767040801.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9767040801",
+          "affiliate_url": "https://link.coupang.com/a/jppqv6e0Ky"
+        },
+        {
+          "productId": 9053412735,
+          "name": "27년형 한일의료기 프리미엄 탄소매트 실담 전자파없는 전기매트 전기요 원적외선 온열매트 전기장판 국내생산, 그레이, 싱글(110x200cm)",
+          "price": 109000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9053412735.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9053412735",
+          "affiliate_url": "https://link.coupang.com/a/jppqDfdtFA"
+        },
+        {
+          "productId": 9730488696,
+          "name": "한일의료기 EMF 전자파인증 탄소매트 워셔블 카본매트 전기장판 27년형, 2인용(더블) 135 X 180cm, 모던위브 그레이",
+          "price": 76000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9730488696.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9730488696",
+          "affiliate_url": "https://link.coupang.com/a/jppqSaiczQ"
+        },
+        {
+          "productId": 9150828084,
+          "name": "HanilMedical 탄소열선 고급 전기요 HL-D205(25)",
+          "price": 27900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9150828084.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9150828084",
+          "affiliate_url": "https://link.coupang.com/a/jppqWwwkpg"
+        },
+        {
+          "productId": 9734718643,
+          "name": "[27년형 신상품] 한일의료기 탄소열선 프리미엄 전기요 그레이 민들레 더블 2인용,싱글 1인용",
+          "price": 32900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9734718643.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9734718643",
+          "affiliate_url": "https://link.coupang.com/a/jppq062u0O"
+        },
+        {
+          "productId": 8336295905,
+          "name": "라헨느 프리미엄 카본 탄소 워셔블 전기요 HL-CP1003",
+          "price": 26800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8336295905.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8336295905",
+          "affiliate_url": "https://link.coupang.com/a/jppq9GYMLI"
+        }
+      ]
+    },
+    "전기방석": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7935085490,
+          "name": "디누스 밤하늘고래 양면 전기방석, 네이비, 2인용(44 x 87 cm)",
+          "price": 25900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7935085490.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7935085490",
+          "affiliate_url": "https://link.coupang.com/a/jpproeqXca"
+        },
+        {
+          "productId": 9729424126,
+          "name": "디누스 구르미 2인용 양면 전기방석 JH2018A, 네이비, 44 x 87 cm",
+          "price": 23900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9729424126.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9729424126",
+          "affiliate_url": "https://link.coupang.com/a/jpprrWVeOy"
+        },
+        {
+          "productId": 9716435307,
+          "name": "Hanil 휴대용 미니 쇼파 온열 전기방석 HL-4025, 50 x 140 cm, 베이지",
+          "price": 59300,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9716435307.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9716435307",
+          "affiliate_url": "https://link.coupang.com/a/jpprz9W8zs"
+        },
+        {
+          "productId": 9114250491,
+          "name": "HanilMedical 카본 열선 탄소 전기 방석",
+          "price": 14900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9114250491.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9114250491",
+          "affiliate_url": "https://link.coupang.com/a/jpprD7VZdI"
+        },
+        {
+          "productId": 7615142283,
+          "name": "RM 워셔블 안심 전기방석 LC-B201",
+          "price": 22150,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7615142283.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615142283",
+          "affiliate_url": "https://link.coupang.com/a/jpprLlnUui"
+        },
+        {
+          "productId": 7415456989,
+          "name": "HanilMedical 탄소열선 전기매트 전기방석 황토",
+          "price": 15710,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7415456989.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7415456989",
+          "affiliate_url": "https://link.coupang.com/a/jpprPznFxQ"
+        },
+        {
+          "productId": 9683751027,
+          "name": "[2027년형 신제품 국산] 한일의료기 전기 방석 눈꽃사슴 사무실 가정용 여행용 카본 탄소 열선",
+          "price": 25900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9683751027.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9683751027",
+          "affiliate_url": "https://link.coupang.com/a/jpprTctzG0"
+        }
+      ]
+    },
+    "전기 발난로": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7721767475,
+          "name": "히팅패드 파티션 4면 (+무릎담요) 전기 히터 난로 사무실 발난로 온열기 루니스, 4면 발열 - 라이트 그레이, .",
+          "price": 66480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7721767475.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7721767475",
+          "affiliate_url": "https://link.coupang.com/a/jppr73BbC8"
+        },
+        {
+          "productId": 6217072159,
+          "name": "루루아 포그니 온수찜질기 충전식 무선 전기 찜질팩 보온물주머니 온수팩, BLSC-602, 핑크",
+          "price": 120000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6217072159.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6217072159",
+          "affiliate_url": "https://link.coupang.com/a/jppser1rdA"
+        },
+        {
+          "productId": 7790267623,
+          "name": "신일 전기 석영관 히터",
+          "price": 19900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7790267623.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7790267623",
+          "affiliate_url": "https://link.coupang.com/a/jppslvg4EC"
+        },
+        {
+          "productId": 9274350368,
+          "name": "루니스 발난로 파티션 히터 (+무릎담요) 히팅패드 전기 난로 사무실 온열기, 3면, 그레이",
+          "price": 59900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9274350368.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9274350368",
+          "affiliate_url": "https://link.coupang.com/a/jppsoWH9Cm"
+        },
+        {
+          "productId": 7706807958,
+          "name": "ZETABIT 사무실 전기 발난로 캠핑 발터치 히터 가정용 석영관 빠른가열",
+          "price": 21780,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7706807958.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7706807958",
+          "affiliate_url": "https://link.coupang.com/a/jppsDzeQNw"
+        },
+        {
+          "productId": 9748502002,
+          "name": "메리드웰 온열 전기 발난로 발찜질기 풋워머",
+          "price": 29800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9748502002.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9748502002",
+          "affiliate_url": "https://link.coupang.com/a/jppsVgB5EW"
+        },
+        {
+          "productId": 6774858421,
+          "name": "에어보나 판넬식 접이식 파티션 히터",
+          "price": 37710,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6774858421.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6774858421",
+          "affiliate_url": "https://link.coupang.com/a/jpps0XfZtY"
+        },
+        {
+          "productId": 6773488903,
+          "name": "포첸 2단 쿼츠 히터",
+          "price": 11400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/6773488903.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6773488903",
+          "affiliate_url": "https://link.coupang.com/a/jpps4AnatU"
+        }
+      ]
+    },
+    "비접촉 체온계": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9839985235,
+          "name": "비접촉식 온도계 세이프스타트2 TH-22 체온계 국산 1초감지 KC인증",
+          "price": 22610,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9839985235.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9839985235",
+          "affiliate_url": "https://link.coupang.com/a/jpptuhVeH6"
+        },
+        {
+          "productId": 7568516086,
+          "name": "국내생산 JMH-203K 비접촉식 적외선 온도측정기 JMH203K",
+          "price": 15900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7568516086.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7568516086",
+          "affiliate_url": "https://link.coupang.com/a/jpptGAB8mG"
+        },
+        {
+          "productId": 9599711206,
+          "name": "아이사랑 비접촉 적외선방식 가정용 온도계, 1개, 화이트",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9599711206.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9599711206",
+          "affiliate_url": "https://link.coupang.com/a/jpptQbKRQ4"
+        },
+        {
+          "productId": 9839286045,
+          "name": "비접촉 온도계 디지털 비대면 온도측정 적외선 체온계",
+          "price": 21750,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9839286045.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9839286045",
+          "affiliate_url": "https://link.coupang.com/a/jpptXfuz00"
+        }
+      ]
+    },
+    "가열식 가습기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9826396693,
+          "name": "살균 통세척 스텐 가열식 가습기",
+          "price": 39800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9826396693.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9826396693",
+          "affiliate_url": "https://link.coupang.com/a/jppuiFHyjk"
+        },
+        {
+          "productId": 9165143367,
+          "name": "듀플렉스 간편세척 포트형 가열식 가습기 4.5L",
+          "price": 79000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9165143367.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9165143367",
+          "affiliate_url": "https://link.coupang.com/a/jppumH41S0"
+        },
+        {
+          "productId": 8323957108,
+          "name": "백화점 입점 풀라스 복합식 가습기 7L 대용량 100도 가열 살균 무소음 자동 습도조절 가정용 사무실 대형 통세척 온열 무드등 신생아 아기 가열식 초음파 humidifier, 화이트, FL-HF5000",
+          "price": 141880,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8323957108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8323957108",
+          "affiliate_url": "https://link.coupang.com/a/jppuqBeHka"
+        },
+        {
+          "productId": 9131326917,
+          "name": "daroom AI 퓨어 가열식 가습기 6L, d-GHHH-0006, 화이트",
+          "price": 201000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9131326917.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9131326917",
+          "affiliate_url": "https://link.coupang.com/a/jppuyNTSpM"
+        },
+        {
+          "productId": 8363831283,
+          "name": "듀플렉스 가열식 가습기",
+          "price": 79000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8363831283.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8363831283",
+          "affiliate_url": "https://link.coupang.com/a/jppuIp5BQa"
+        },
+        {
+          "productId": 9136176625,
+          "name": "신일 가열식 가습기",
+          "price": 67220,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9136176625.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9136176625",
+          "affiliate_url": "https://link.coupang.com/a/jppuMBqSse"
+        },
+        {
+          "productId": 9775866685,
+          "name": "레이나 가습기",
+          "price": 21840,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9775866685.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9775866685",
+          "affiliate_url": "https://link.coupang.com/a/jppu0aLVZs"
+        },
+        {
+          "productId": 9297444976,
+          "name": "쿠쿠 스팀 100 급속가열 스테인리스 가열식 가습기 3.8L",
+          "price": 180000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9297444976.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9297444976",
+          "affiliate_url": "https://link.coupang.com/a/jppvbT7Cmq"
+        }
+      ]
+    },
+    "미니 공기청정기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7487533628,
+          "name": "필립스 미니 공기청정기 600 시리즈 19.7㎡",
+          "price": 104480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7487533628.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7487533628",
+          "affiliate_url": "https://link.coupang.com/a/jppvvRDzWu"
+        },
+        {
+          "productId": 9422538717,
+          "name": "슈어홈 4세대 가정용 공기청정기 소형, 화이트, 4세대 소형 공기청정기",
+          "price": 126800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9422538717.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9422538717",
+          "affiliate_url": "https://link.coupang.com/a/jppvMe2ATI"
+        },
+        {
+          "productId": 8672681633,
+          "name": "콤마 공기청정기 로브 (벽걸이&스탠드 겸용) 안방 아이방 소형, 라이트차콜, charcoal",
+          "price": 269000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8672681633.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8672681633",
+          "affiliate_url": "https://link.coupang.com/a/jppvUTPkIu"
+        },
+        {
+          "productId": 84018392,
+          "name": "미코 미니 공기청정기 20㎡, MK-AP-500, 단일 색상",
+          "price": 75900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/84018392.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/84018392",
+          "affiliate_url": "https://link.coupang.com/a/jppv1vqvpA"
+        },
+        {
+          "productId": 9604204526,
+          "name": "에어라벨 원룸 공기청정기 저소음 프로 미니 공기청정기 음이온 케어, 퓨어 화이트, 1개",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9604204526.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9604204526",
+          "affiliate_url": "https://link.coupang.com/a/jppv9aSChE"
+        },
+        {
+          "productId": 9048051157,
+          "name": "Alwanking 미니 공기청정기 360도 음이온 UV살균 소형 공기청정기 저소음 원룸 가정용",
+          "price": 18700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9048051157.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9048051157",
+          "affiliate_url": "https://link.coupang.com/a/jppwk1bCVM"
+        },
+        {
+          "productId": 224865338,
+          "name": "오아 퓨어 공기청정기",
+          "price": 34800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/224865338.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/224865338",
+          "affiliate_url": "https://link.coupang.com/a/jppwyncOcK"
+        },
+        {
+          "productId": 9355781611,
+          "name": "NICESUN 저소음 공기청정기 360도 음이온 + 5가지 무드등 향료 추가 가능 거실/원룸/반려동물 청정기 DK08",
+          "price": 45490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9355781611.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9355781611",
+          "affiliate_url": "https://link.coupang.com/a/jppwJIzxFQ"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
