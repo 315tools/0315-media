@@ -15,5 +15,9 @@
   "slides": [
     "01.jpg"
   ],
-  "result": {}
+  "result": {
+    "media_id": "17924505384532604",
+    "published_at": "2026-12-13T12:22:26+09:00"
+  },
+  "status": "published"
 }
