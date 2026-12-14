@@ -1,0 +1,453 @@
+{
+  "searches": {
+    "차량용 눈솔 스노우 브러시": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7672714459,
+          "name": "벤비아믹스 차량용 길이 조절 성에 제거기 솔 브러시 T자 회전형 스크레퍼 제설기 눈제거기 겨울 눈 청소 00230, 1개",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7672714459.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7672714459",
+          "affiliate_url": "https://link.coupang.com/a/jsJpaZefV6"
+        },
+        {
+          "productId": 9785778388,
+          "name": "차량용 스노우 브러시 스크래퍼 눈제거, 1세트",
+          "price": 26700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9785778388.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9785778388",
+          "affiliate_url": "https://link.coupang.com/a/jsJphFHTmC"
+        },
+        {
+          "productId": 9778084353,
+          "name": "GEF 3in1 제설 브러시 5단 업그레이드 스노우 브러시 자동차 눈제거 성에제거 아이스 스크래퍼 3단 분리형 겨울 대비 눈삽 솔, 1세트",
+          "price": 19000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9778084353.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9778084353",
+          "affiliate_url": "https://link.coupang.com/a/jsJprpU04a"
+        },
+        {
+          "productId": 9237088268,
+          "name": "플러스비 자동차눈제거 차눈치우기 차량눈제거 성애제거 스크래퍼 스노우브러쉬 1미터",
+          "price": 29010.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9237088268.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9237088268",
+          "affiliate_url": "https://link.coupang.com/a/jsJpAFHdam"
+        },
+        {
+          "productId": 7673593564,
+          "name": "타이탄포스 길이조절 자동차눈제거 자동차성에제거 차량눈제거 스크래퍼",
+          "price": 15900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7673593564.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7673593564",
+          "affiliate_url": "https://link.coupang.com/a/jsJpG7w9ds"
+        },
+        {
+          "productId": 9032358117,
+          "name": "깔끔조아 스크래치 없는 회전형 길이조절 차량용 성에제거기",
+          "price": 9100,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9032358117.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9032358117",
+          "affiliate_url": "https://link.coupang.com/a/jsJpNiQu2m"
+        },
+        {
+          "productId": 6100178038,
+          "name": "홈밸류언스 듀얼 길이조절 차량용 성에제거기 눈빗자루 스크래퍼",
+          "price": 5750.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/6100178038.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6100178038",
+          "affiliate_url": "https://link.coupang.com/a/jsJp0yglWK"
+        }
+      ]
+    },
+    "제설제 염화칼슘": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9801669780,
+          "name": "조이라이프 염화칼슘 중국산 74% 1톤 제설제 제설용, 25kg, 40개",
+          "price": 481000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9801669780.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9801669780",
+          "affiliate_url": "https://link.coupang.com/a/jsJqxelvHM"
+        },
+        {
+          "productId": 7634533683,
+          "name": "염화칼슘 77% 제설제 20kg 50포 중국산 대용량 제설용 파렛트 벌크, 50개",
+          "price": 599000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7634533683.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7634533683",
+          "affiliate_url": "https://link.coupang.com/a/jsJqDPWGoS"
+        },
+        {
+          "productId": 6869708228,
+          "name": "스타스테크 국내산 제설제 친환경 염화칼슘 20kg 50포 제설용 대용량 ECO-ST1, 50개",
+          "price": 899000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/6869708228.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6869708228",
+          "affiliate_url": "https://link.coupang.com/a/jsJqLc0swe"
+        },
+        {
+          "productId": 6271001547,
+          "name": "74% 제설제 제설용 염화칼슘 무료배송, 80개, 25kg",
+          "price": 961000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/6271001547.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6271001547",
+          "affiliate_url": "https://link.coupang.com/a/jsJqY4SYCq"
+        },
+        {
+          "productId": 9205061303,
+          "name": "티스 눈길 제설 염화칼슘 74% 10kg",
+          "price": 5940,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9205061303.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9205061303",
+          "affiliate_url": "https://link.coupang.com/a/jsJq5Vrl6a"
+        },
+        {
+          "productId": 9142472083,
+          "name": "친환경제설제 국민제설제 5kg x 4개(총20kg) 국산",
+          "price": 15600.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9142472083.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9142472083",
+          "affiliate_url": "https://link.coupang.com/a/jsJrcGaYtE"
+        },
+        {
+          "productId": 7746232869,
+          "name": "탐사 순도74% 제설용 염화칼슘",
+          "price": 15590,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7746232869.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7746232869",
+          "affiliate_url": "https://link.coupang.com/a/jsJriBcjE4"
+        }
+      ]
+    },
+    "방수 방한 장갑": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9101545765,
+          "name": "[최신형] 히트맨 손가락 끝까지 따뜻해지는 25단 온도 조절 배터리 충전식 휴대용 겨울철 초경량 방풍 발열장갑, 딥 블랙",
+          "price": 144000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9101545765.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9101545765",
+          "affiliate_url": "https://link.coupang.com/a/jsJrAlmgiP"
+        },
+        {
+          "productId": 8463309263,
+          "name": "한우 워터그립 윈터 라텍스코팅 방수장갑 겨울용 작업 방한장갑, 혼합색상, 3세트",
+          "price": 15900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8463309263.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8463309263",
+          "affiliate_url": "https://link.coupang.com/a/jsJrLrdRzU"
+        },
+        {
+          "productId": 9774193313,
+          "name": "아쿠아 캐치그립 윈터 방수 장갑 혹한기 라텍스 기모 작업 장갑, L, 2개",
+          "price": 16500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9774193313.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9774193313",
+          "affiliate_url": "https://link.coupang.com/a/jsJrU60hqe"
+        },
+        {
+          "productId": 4549688937,
+          "name": "지엠지 방한 방수 장갑 웜그립 양손 세트 L L2005W",
+          "price": 60000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/4549688937.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4549688937",
+          "affiliate_url": "https://link.coupang.com/a/jsJr5w03SC"
+        },
+        {
+          "productId": 8387350349,
+          "name": "버나비 오토바이 기모장갑 방한 방수 스마트폰터치",
+          "price": 4900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8387350349.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8387350349",
+          "affiliate_url": "https://link.coupang.com/a/jsJsbPlLjM"
+        },
+        {
+          "productId": 7788264815,
+          "name": "겨울 작업 장갑 두껍게 기모 방수 보온 방한장갑 내마모성 미끄럼방지 고무 코팅장갑 남성용 여성용",
+          "price": 16930,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7788264815.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7788264815",
+          "affiliate_url": "https://link.coupang.com/a/jsJsh8u0yG"
+        },
+        {
+          "productId": 8729022543,
+          "name": "모던프로 겨울 스포츠 스키장갑 쓰리엠 터치 방한용",
+          "price": 12800.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8729022543.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8729022543",
+          "affiliate_url": "https://link.coupang.com/a/jsJsmMkgr6"
+        }
+      ]
+    },
+    "수면 가습 마스크": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9088671641,
+          "name": "숨숲 베이직 기내용 수면용 가습 마스크 성인용, 클라우드블랙, 6개, 2개입",
+          "price": 14400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9088671641.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9088671641",
+          "affiliate_url": "https://link.coupang.com/a/jsJsC79TXM"
+        },
+        {
+          "productId": 9702105533,
+          "name": "코에픽 비염 촉촉 새부리형 가습 덴탈 일회용 마스크 대형, 화이트, 10개, 2개입",
+          "price": 19400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9702105533.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9702105533",
+          "affiliate_url": "https://link.coupang.com/a/jsJsIAaza8"
+        },
+        {
+          "productId": 9533273498,
+          "name": "크리넥스 가습촉촉 수면용 마스크 대형",
+          "price": 5460,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9533273498.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9533273498",
+          "affiliate_url": "https://link.coupang.com/a/jsJsWsiJZ6"
+        },
+        {
+          "productId": 9101752135,
+          "name": "위케어 가습마스크 10매 비행기 기내용 가습기 비염 귀편한 수면마스크",
+          "price": 8600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9101752135.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9101752135",
+          "affiliate_url": "https://link.coupang.com/a/jsJs2gr7mu"
+        },
+        {
+          "productId": 9546757924,
+          "name": "아이셋 촉촉핏 아쿠아에어 가습 마스크 개별포장 대형 새부리형 비행기 기내용 수면용 수분패드",
+          "price": 22890.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9546757924.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9546757924",
+          "affiliate_url": "https://link.coupang.com/a/jsJs8u7ndQ"
+        }
+      ]
+    },
+    "바디로션 대용량": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7164345502,
+          "name": "세타필 모이스춰라이징 로션, 1.25L, 1개",
+          "price": 24730,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7164345502.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7164345502",
+          "affiliate_url": "https://link.coupang.com/a/jsJtpTQCBM"
+        },
+        {
+          "productId": 7854091711,
+          "name": "블랑카우 보습지속 모이스처 리페어 바디로션, 2개, 500ml",
+          "price": 26540,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7854091711.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7854091711",
+          "affiliate_url": "https://link.coupang.com/a/jsJtxy08lM"
+        },
+        {
+          "productId": 6284896541,
+          "name": "크림밀크 단백질 산양유 트리트먼트 화이트머스크향, 1.1L, 2개",
+          "price": 17670,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/6284896541.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6284896541",
+          "affiliate_url": "https://link.coupang.com/a/jsJtHlwocS"
+        },
+        {
+          "productId": 6058879152,
+          "name": "터치미 바디로션 데일리 모이스처",
+          "price": 13790,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6058879152.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6058879152",
+          "affiliate_url": "https://link.coupang.com/a/jsJtNIYTU4"
+        },
+        {
+          "productId": 8400132970,
+          "name": "온더바디 퓨어더마 마일드 모이스처 바디로션 베이비 파우더향",
+          "price": 17180,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8400132970.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8400132970",
+          "affiliate_url": "https://link.coupang.com/a/jsJtT3rgAu"
+        },
+        {
+          "productId": 7704217796,
+          "name": "메르헨트 티트리 앤 로즈마리 바디로션 화이트머스크향",
+          "price": 20330,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/7704217796.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7704217796",
+          "affiliate_url": "https://link.coupang.com/a/jsJtZuIjOC"
+        }
+      ]
+    },
+    "립밤": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 1946659295,
+          "name": "바세린 립테라피 스틱",
+          "price": 4480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/1946659295.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1946659295",
+          "affiliate_url": "https://link.coupang.com/a/jsJugH3mpw"
+        },
+        {
+          "productId": 7403222365,
+          "name": "그라펜 트리플립 남성 립밤, 핸섬립, 1개",
+          "price": 13900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7403222365.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7403222365",
+          "affiliate_url": "https://link.coupang.com/a/jsJumu7VW8"
+        },
+        {
+          "productId": 34108,
+          "name": "유리아쥬 제모스 스틱레브르 립밤, 무향, 4g, 2개",
+          "price": 15200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/34108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/34108",
+          "affiliate_url": "https://link.coupang.com/a/jsJusyY5K0"
+        },
+        {
+          "productId": 6310187662,
+          "name": "유리아쥬 스틱레브르 오리지널 립밤 4g + 제모스 스틱레브르 무향 립밤 4g 듀오, 1개, 립밤 오리지널 + 립밤 제모스",
+          "price": 18500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6310187662.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6310187662",
+          "affiliate_url": "https://link.coupang.com/a/jsJux4WcnY"
+        },
+        {
+          "productId": 7558994714,
+          "name": "바이오더마 아토덤 스틱레브르 립밤",
+          "price": 13900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/7558994714.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7558994714",
+          "affiliate_url": "https://link.coupang.com/a/jsJuDZXxzo"
+        },
+        {
+          "productId": 6425290783,
+          "name": "라부르켓 립 밤",
+          "price": 23910,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6425290783.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6425290783",
+          "affiliate_url": "https://link.coupang.com/a/jsJuVc3eCG"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
