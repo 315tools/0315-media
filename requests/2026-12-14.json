@@ -30,5 +30,39 @@
    "keyword": "립밤",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9778084353"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9205061303"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9774193313"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9088671641"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7164345502"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/1946659295"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9778084353"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9088671641"
+  }
  ]
 }
