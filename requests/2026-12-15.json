@@ -30,5 +30,39 @@
    "keyword": "국산 팥",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7623482798"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7308154285"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/1369157"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8288840442"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9738562920"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8936261875"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7623482798"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8288840442"
+  }
  ]
 }
