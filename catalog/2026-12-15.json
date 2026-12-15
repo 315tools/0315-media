@@ -1,0 +1,464 @@
+{
+  "searches": {
+    "호빵": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7623482798,
+          "name": "삼립호빵 2026 단팥 고구마 야채 피자 4종 세트",
+          "price": 15590,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7623482798.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7623482798",
+          "affiliate_url": "https://link.coupang.com/a/jun9brpNi8"
+        },
+        {
+          "productId": 9055603827,
+          "name": "밀원본가 소화 잘되는 우리밀 찐빵 1.3kg 국내산 밀 팥, 1개, 1.3kg",
+          "price": 29110,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9055603827.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9055603827",
+          "affiliate_url": "https://link.coupang.com/a/jun9fMGiIK"
+        },
+        {
+          "productId": 5498846415,
+          "name": "본가 안흥찐빵 2봉 20입 1Kg, 500g, 2개",
+          "price": 12600,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/5498846415.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5498846415",
+          "affiliate_url": "https://link.coupang.com/a/jun9klOQIS"
+        },
+        {
+          "productId": 8167394217,
+          "name": "밀원본가 안흥찐빵 1.6kg HACCP, 1.6kg, 1개",
+          "price": 15900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8167394217.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8167394217",
+          "affiliate_url": "https://link.coupang.com/a/jun9nWteVg"
+        },
+        {
+          "productId": 9141856844,
+          "name": "삼립 삼립호빵 정통단팥1봉+야채1봉+피자1봉",
+          "price": 12700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9141856844.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9141856844",
+          "affiliate_url": "https://link.coupang.com/a/jun9rAHxAG"
+        },
+        {
+          "productId": 7165408021,
+          "name": "[보아스몰] 삼립호빵 정통 단팥호빵 4개입 380g",
+          "price": 11850,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/7165408021.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7165408021",
+          "affiliate_url": "https://link.coupang.com/a/jun9ve6zam"
+        },
+        {
+          "productId": 8367067653,
+          "name": "[보아스몰] 삼립 야채호빵 1봉 + 피자호빵 1봉",
+          "price": 9780,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8367067653.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8367067653",
+          "affiliate_url": "https://link.coupang.com/a/jun9JchVC0"
+        }
+      ]
+    },
+    "냉동 군고구마": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 5938785691,
+          "name": "불로구마 직화 아이스 군고구마 개별포장 꿀고구마 (냉동), 150g, 20개",
+          "price": 51900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/5938785691.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5938785691",
+          "affiliate_url": "https://link.coupang.com/a/jun9Y8OklU"
+        },
+        {
+          "productId": 7308154285,
+          "name": "[로켓프레시] 가든클래식스 고구마공장 아이스 군고구마 (냉동), 1kg, 1개",
+          "price": 14600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7308154285.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7308154285",
+          "affiliate_url": "https://link.coupang.com/a/jun92OsCFE"
+        },
+        {
+          "productId": 2022027957,
+          "name": "화덕에 구운 냉동 통고구마 (냉동)",
+          "price": 14730,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/2022027957.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2022027957",
+          "affiliate_url": "https://link.coupang.com/a/juoabKmQs8"
+        },
+        {
+          "productId": 8609257898,
+          "name": "[로켓프레시] 팜조아 노랑 군고구마 (냉동)",
+          "price": 6900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8609257898.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8609257898",
+          "affiliate_url": "https://link.coupang.com/a/juoaiIXwHt"
+        }
+      ]
+    },
+    "호떡 믹스": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9823697817,
+          "name": "사조동아원 맥선 호떡 믹스 10kg 업소용 대용량, 1개, 10kg",
+          "price": 26200,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9823697817.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9823697817",
+          "affiliate_url": "https://link.coupang.com/a/juoaFl2KEm"
+        },
+        {
+          "productId": 9438876069,
+          "name": "[와이비몰]호떡누르개 나무손잡이, 1개",
+          "price": 5800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9438876069.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9438876069",
+          "affiliate_url": "https://link.coupang.com/a/juoaMi4mCi"
+        },
+        {
+          "productId": 8415242846,
+          "name": "오뚜기 찹쌀 호떡믹스400g +찹쌀 쑥 호떡믹스300g",
+          "price": 18900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8415242846.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8415242846",
+          "affiliate_url": "https://link.coupang.com/a/juoa2fSjg4"
+        },
+        {
+          "productId": 7535357347,
+          "name": "행복한 잉어빵 버블호떡 설탕 3kg, 1개, 3kg",
+          "price": 9000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/7535357347.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7535357347",
+          "affiliate_url": "https://link.coupang.com/a/juobaelxRs"
+        },
+        {
+          "productId": 8636235689,
+          "name": "백설 찹쌀 호떡믹스",
+          "price": 2930,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8636235689.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8636235689",
+          "affiliate_url": "https://link.coupang.com/a/juobdQ21QW"
+        },
+        {
+          "productId": 1369157,
+          "name": "백설 찹쌀 호떡믹스",
+          "price": 5700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/1369157.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1369157",
+          "affiliate_url": "https://link.coupang.com/a/juobhYNB24"
+        },
+        {
+          "productId": 9838294233,
+          "name": "사조동아원 맥선 호떡 믹스 1kg, 1개 소분",
+          "price": 4900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9838294233.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9838294233",
+          "affiliate_url": "https://link.coupang.com/a/juobr9UJd6"
+        }
+      ]
+    },
+    "단팥죽": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8246243925,
+          "name": "다림죽 단팥죽, 500g, 10개",
+          "price": 30470,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8246243925.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8246243925",
+          "affiliate_url": "https://link.coupang.com/a/juobMb3oqq"
+        },
+        {
+          "productId": 7458528018,
+          "name": "본죽 [본죽] 통단팥죽 270g 10+1팩, 270g, 11개",
+          "price": 33490,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7458528018.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7458528018",
+          "affiliate_url": "https://link.coupang.com/a/juobU3jc7g"
+        },
+        {
+          "productId": 8288840442,
+          "name": "다림죽 전통방식 동지팥죽, 500g, 10개",
+          "price": 32770,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8288840442.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8288840442",
+          "affiliate_url": "https://link.coupang.com/a/juob4mWUOy"
+        },
+        {
+          "productId": 7715886019,
+          "name": "본죽 전통죽세트 (단호박죽 3컵+단팥죽 3컵), 270g, 6개",
+          "price": 19000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7715886019.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7715886019",
+          "affiliate_url": "https://link.coupang.com/a/juocieAPbU"
+        },
+        {
+          "productId": 6885558395,
+          "name": "동원 양반 밤단팥죽",
+          "price": 17560,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/6885558395.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6885558395",
+          "affiliate_url": "https://link.coupang.com/a/juocpr5INE"
+        },
+        {
+          "productId": 8384040445,
+          "name": "양반 밤단팥죽",
+          "price": 23250,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8384040445.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8384040445",
+          "affiliate_url": "https://link.coupang.com/a/juocGApd24"
+        },
+        {
+          "productId": 7110172393,
+          "name": "햇반 통단팥죽",
+          "price": 14460,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7110172393.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7110172393",
+          "affiliate_url": "https://link.coupang.com/a/juocNMvMiG"
+        }
+      ]
+    },
+    "찹쌀 새알심": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6235470433,
+          "name": "다림 찹쌀새알심/찹쌀옹심이/새알팥죽/새알동지팥죽, 1kg, 10개",
+          "price": 99000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/6235470433.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6235470433",
+          "affiliate_url": "https://link.coupang.com/a/juoc9sOn12"
+        },
+        {
+          "productId": 9811266470,
+          "name": "햅푸드 쫀득한 우리 찹쌀 새알심, 1개, 1kg",
+          "price": 10000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9811266470.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811266470",
+          "affiliate_url": "https://link.coupang.com/a/juodkaSFMW"
+        },
+        {
+          "productId": 9858301532,
+          "name": "국산 찹쌀 26년산, 2개, 1kg",
+          "price": 10900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9858301532.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9858301532",
+          "affiliate_url": "https://link.coupang.com/a/juodsErgaq"
+        },
+        {
+          "productId": 7201860052,
+          "name": "[HACCP인증] 푸르맘 국산 우리 찹쌀 새알 수제비, 1개, 1kg",
+          "price": 9000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/7201860052.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7201860052",
+          "affiliate_url": "https://link.coupang.com/a/juodzgj1ZA"
+        },
+        {
+          "productId": 9738562920,
+          "name": "[로켓프레시] 농협식품 찹쌀새알심 (냉동)",
+          "price": 8530,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9738562920.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9738562920",
+          "affiliate_url": "https://link.coupang.com/a/juodGki5G8"
+        },
+        {
+          "productId": 5632311646,
+          "name": "미농 찹쌀새알심 옹심이 1kg (국내산찹쌀 50.8% )",
+          "price": 7600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/5632311646.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5632311646",
+          "affiliate_url": "https://link.coupang.com/a/juodRru9vM"
+        },
+        {
+          "productId": 9716752397,
+          "name": "[로켓프레시] 오동리 전통식품 인증 새알심 (냉동)",
+          "price": 6600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9716752397.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9716752397",
+          "affiliate_url": "https://link.coupang.com/a/juod4SDuzk"
+        }
+      ]
+    },
+    "국산 팥": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 344577608,
+          "name": "건강한밥상 국산 적두 팥, 2kg, 1개",
+          "price": 29900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/344577608.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/344577608",
+          "affiliate_url": "https://link.coupang.com/a/juoemsJ2gS"
+        },
+        {
+          "productId": 7679386764,
+          "name": "맛봉달 25년산 특품팥 적두 팥 국산팥 생팥 붉은팥 국내산, 10kg, 1개",
+          "price": 220590,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7679386764.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7679386764",
+          "affiliate_url": "https://link.coupang.com/a/juoetjHNzU"
+        },
+        {
+          "productId": 6199861529,
+          "name": "엉클탁 적두, 3kg, 1개",
+          "price": 39900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6199861529.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6199861529",
+          "affiliate_url": "https://link.coupang.com/a/juoezNc4OW"
+        },
+        {
+          "productId": 7268063404,
+          "name": "현대농산 국산 적두 팥",
+          "price": 23800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/7268063404.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7268063404",
+          "affiliate_url": "https://link.coupang.com/a/juoeLCEUDs"
+        },
+        {
+          "productId": 9791707744,
+          "name": "농랑부랑 2026년 국산 팥 적두 빨간팥 거두1kg 2kg",
+          "price": 23550,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9791707744.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9791707744",
+          "affiliate_url": "https://link.coupang.com/a/juoeSnNCI8"
+        },
+        {
+          "productId": 8936261875,
+          "name": "대한농산 국산 적두 팥 1kg",
+          "price": 13500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8936261875.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8936261875",
+          "affiliate_url": "https://link.coupang.com/a/juoe5d8VTU"
+        },
+        {
+          "productId": 8725751035,
+          "name": "전남 곡성 산지직송 26년산 국산 햇 팥 국내산 팥",
+          "price": 24730,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8725751035.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8725751035",
+          "affiliate_url": "https://link.coupang.com/a/juofceiJAO"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
