@@ -1,0 +1,34 @@
+{
+ "searches": [
+  {
+   "key": "A",
+   "keyword": "호빵",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "냉동 군고구마",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "호떡 믹스",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "단팥죽",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "찹쌀 새알심",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "국산 팥",
+   "limit": 8
+  }
+ ]
+}
