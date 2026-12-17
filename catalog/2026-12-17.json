@@ -1,0 +1,552 @@
+{
+  "searches": {
+    "수도계량기 동파방지 보온": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9827429021,
+          "name": "따스구마 3D뜨핫 계량기 동파방지 수도 보온 커버, 1개",
+          "price": 30000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9827429021.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9827429021",
+          "affiliate_url": "https://link.coupang.com/a/jxH3BjKvAq"
+        },
+        {
+          "productId": 8468966374,
+          "name": "수도계량기보온재 계량기동파방지 커버 패딩 겨울 옥스포드, 1개",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8468966374.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8468966374",
+          "affiliate_url": "https://link.coupang.com/a/jxH3P0zD5M"
+        },
+        {
+          "productId": 7696294475,
+          "name": "수도계량기 동파방지 패딩 보온커버 겨울철 동파예방, 1개",
+          "price": 12500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7696294475.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7696294475",
+          "affiliate_url": "https://link.coupang.com/a/jxH3ZVGoXA"
+        },
+        {
+          "productId": 9824070418,
+          "name": "모엔 동파방지 커버 야외 수도꼭지 보온커버 수도꼭지 보온재, 1개",
+          "price": 9200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9824070418.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9824070418",
+          "affiliate_url": "https://link.coupang.com/a/jxH4eLZAyq"
+        },
+        {
+          "productId": 9803166249,
+          "name": "[3초간편설치] 모이비 수도계량기 동파 방지 보온 방한 커버",
+          "price": 13300.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9803166249.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9803166249",
+          "affiliate_url": "https://link.coupang.com/a/jxH4mjS1G8"
+        },
+        {
+          "productId": 9809376055,
+          "name": "툴즈앤팩 수도 계량기 동파 방지 보온 커버 단열 방한 야외 수도 미터기 덮개",
+          "price": 3800,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9809376055.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9809376055",
+          "affiliate_url": "https://link.coupang.com/a/jxH4t5LpMi"
+        },
+        {
+          "productId": 9825771279,
+          "name": "농사용 공사용 건축용 보온 방음 수도 계량기 동파 동해 방지 칼라 잡색 두꺼운 보온덮개 1.7m x 4.5m (농사농)",
+          "price": 23000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9825771279.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9825771279",
+          "affiliate_url": "https://link.coupang.com/a/jxH4IQ0FUG"
+        },
+        {
+          "productId": 9773874619,
+          "name": "수도계량기 동파방지 비닐커버",
+          "price": 2300,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9773874619.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9773874619",
+          "affiliate_url": "https://link.coupang.com/a/jxH4RvzKCa"
+        }
+      ]
+    },
+    "수도꼭지 보온커버 동파방지": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9771995362,
+          "name": "수도월드 터지기전에 덮어라 수도꼭지 동파방지 보온커버, 1개",
+          "price": 15000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9771995362.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9771995362",
+          "affiliate_url": "https://link.coupang.com/a/jxH5aXLfMq"
+        },
+        {
+          "productId": 9827895769,
+          "name": "한파대비 야외 수도꼭지 동파방지 커버 3종 (XL, L, S), 1개",
+          "price": 19000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9827895769.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9827895769",
+          "affiliate_url": "https://link.coupang.com/a/jxH5rovBBY"
+        },
+        {
+          "productId": 9737467676,
+          "name": "겨울 수도꼭지 동파방지 커버 보온 덮개, 2개",
+          "price": 7900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9737467676.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9737467676",
+          "affiliate_url": "https://link.coupang.com/a/jxH5xY4Szc"
+        },
+        {
+          "productId": 9839963168,
+          "name": "여울담 한파대비 수도꼭지 동파방지 보온커버, 1개",
+          "price": 18000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9839963168.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9839963168",
+          "affiliate_url": "https://link.coupang.com/a/jxH5EjPdN6"
+        },
+        {
+          "productId": 9877039805,
+          "name": "수도꼭지 동파방지 보온커버 대형 2개 야외 수전 수도 덮개",
+          "price": 8560.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9877039805.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9877039805",
+          "affiliate_url": "https://link.coupang.com/a/jxH5PNx5Ge"
+        },
+        {
+          "productId": 9810852525,
+          "name": "EA 단열재 수도꼭지 동파방지 커버 2p 겨울 야외 외부 보온 덮개",
+          "price": 16900.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9810852525.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9810852525",
+          "affiliate_url": "https://link.coupang.com/a/jxH5VM60WG"
+        },
+        {
+          "productId": 9342859446,
+          "name": "수도 동파방지보호 덮개 야외 전용 보온 수도커버",
+          "price": 3050.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9342859446.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9342859446",
+          "affiliate_url": "https://link.coupang.com/a/jxH56IW7yK"
+        },
+        {
+          "productId": 8530395439,
+          "name": "본라이프 매직보온테이프 10세트 PVC 에어컨 배관테이프 다용도 배관보호 마감 테이프 매직테이프 실외기 호스 파이프 보온 단열마감 배관 마감 보호 점착 에어컨테이프",
+          "price": 10500.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8530395439.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8530395439",
+          "affiliate_url": "https://link.coupang.com/a/jxH6hLpc1Q"
+        }
+      ]
+    },
+    "수도관 배관 보온재": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9736132449,
+          "name": "수도 단열재 동파방지 스펀지 겨울 수도관 보온테이프 2m, 3개",
+          "price": 11500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9736132449.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9736132449",
+          "affiliate_url": "https://link.coupang.com/a/jxH6B2X6JM"
+        },
+        {
+          "productId": 9856196255,
+          "name": "수도 동파방지 스펀지 수도관 단열재 보온재 2미터, 3개",
+          "price": 13900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9856196255.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9856196255",
+          "affiliate_url": "https://link.coupang.com/a/jxH6SXwld6"
+        },
+        {
+          "productId": 9721592530,
+          "name": "산들가게 수도꼭지 동파 방지 커버 야외 수전 필수 보온재, 1개",
+          "price": 10450,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9721592530.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9721592530",
+          "affiliate_url": "https://link.coupang.com/a/jxH644fIm4"
+        },
+        {
+          "productId": 8527781165,
+          "name": "에이팩 파이프 배관 수도 동파방지 보온커버 단열재 보온재 25mm x 1m",
+          "price": 7480,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8527781165.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8527781165",
+          "affiliate_url": "https://link.coupang.com/a/jxH7giHS7o"
+        },
+        {
+          "productId": 9839834498,
+          "name": "정스 수도배관 동파방지 스펀지 단열 보온재 2m 2개",
+          "price": 5990.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9839834498.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9839834498",
+          "affiliate_url": "https://link.coupang.com/a/jxH7tcMB0S"
+        },
+        {
+          "productId": 9766143258,
+          "name": "스피세프 수도꼭지 동파방지 커버 야외 수도 보온커버 겨울 보온재",
+          "price": 5900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9766143258.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9766143258",
+          "affiliate_url": "https://link.coupang.com/a/jxH7IB8wlU"
+        },
+        {
+          "productId": 7692234713,
+          "name": "코멧 동파방지 보온커버 25mm x 1m",
+          "price": 7610,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7692234713.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7692234713",
+          "affiliate_url": "https://link.coupang.com/a/jxH7O5p7pA"
+        }
+      ]
+    },
+    "2027 탁상달력": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9766943199,
+          "name": "2027년 탁상달력 오피스 스케줄러 책상달력 캘린더 책상 달력 스케쥴러 음력달력",
+          "price": 2000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9766943199.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9766943199",
+          "affiliate_url": "https://link.coupang.com/a/jxH78k1nmS"
+        },
+        {
+          "productId": 9074212416,
+          "name": "2027년 큰글씨 탁상 달력 음력 윤전 캘린더, 1개",
+          "price": 11900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9074212416.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9074212416",
+          "affiliate_url": "https://link.coupang.com/a/jxH8fX0iVU"
+        },
+        {
+          "productId": 9400670951,
+          "name": "신년달력 5종1택 탁상달력 카렌다 판촉물 인쇄가능",
+          "price": 1300,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9400670951.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9400670951",
+          "affiliate_url": "https://link.coupang.com/a/jxH8mTQTlI"
+        },
+        {
+          "productId": 9683073763,
+          "name": "2027년 빅A4 큰숫자 탁상 달력 대형캘린더 음력 데스크 2026 스케줄러, 빅A4탁상달력(297x210), 1개",
+          "price": 10760,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9683073763.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9683073763",
+          "affiliate_url": "https://link.coupang.com/a/jxH8tqwZlA"
+        },
+        {
+          "productId": 9788983301,
+          "name": "[DB유통]2027년 탁상달력/책상달력/행사일정/나만의 달력/인쇄가능/봄날",
+          "price": 3470,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9788983301.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9788983301",
+          "affiliate_url": "https://link.coupang.com/a/jxH8HKJ6VV"
+        },
+        {
+          "productId": 9705870641,
+          "name": "모닝글로리 2027 모닝 스탠딩 캘린더 중",
+          "price": 4050,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9705870641.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9705870641",
+          "affiliate_url": "https://link.coupang.com/a/jxH8NqjEDQ"
+        },
+        {
+          "productId": 9702192237,
+          "name": "인디고 2027 기본 A4 탁상 달력 회사 업무 데스크 캘린더",
+          "price": 8640,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9702192237.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9702192237",
+          "affiliate_url": "https://link.coupang.com/a/jxH8UutOG4"
+        },
+        {
+          "productId": 9738599751,
+          "name": "2027탁상달력 탁상카렌다 캘린더   봉투증정",
+          "price": 2200,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9738599751.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9738599751",
+          "affiliate_url": "https://link.coupang.com/a/jxH81XW8cK"
+        }
+      ]
+    },
+    "2027 벽걸이 달력": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9734774210,
+          "name": "2027년 달력 2027달력 벽걸이달력 달력 음력달력",
+          "price": 5600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9734774210.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9734774210",
+          "affiliate_url": "https://link.coupang.com/a/jxH9l2BVZc"
+        },
+        {
+          "productId": 9768218013,
+          "name": "2027 감성캘리달력, 1개, 2027 감성캘리달력",
+          "price": 12610,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9768218013.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9768218013",
+          "affiliate_url": "https://link.coupang.com/a/jxH9x9dfnU"
+        },
+        {
+          "productId": 8551691135,
+          "name": "2027년 벽걸이 음력 윤전 큰글씨 달력, 1개",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8551691135.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8551691135",
+          "affiliate_url": "https://link.coupang.com/a/jxH9Ec8EnI"
+        },
+        {
+          "productId": 9835734568,
+          "name": "2027년 벽걸이달력 감성 일러스트 작품 백수정 작가(300x300mm), 혼합, 1개",
+          "price": 13000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9835734568.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9835734568",
+          "affiliate_url": "https://link.coupang.com/a/jxH9KnBM2C"
+        },
+        {
+          "productId": 8320636512,
+          "name": "2027년 대형 벽걸이 달력 49.5x71cm 2절 숫자 카렌다 큰글자 캘린더",
+          "price": 5790,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8320636512.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8320636512",
+          "affiliate_url": "https://link.coupang.com/a/jxH9QzxBzU"
+        },
+        {
+          "productId": 9795183554,
+          "name": "이연컴퍼니 2027년 달력 벽걸이달력 대형 1+1 레트로 이삿날 2027달력",
+          "price": 8640,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9795183554.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9795183554",
+          "affiliate_url": "https://link.coupang.com/a/jxH9WWMG5I"
+        },
+        {
+          "productId": 9718996711,
+          "name": "인디고 2027 기본 A3 벽걸이 달력 큰글씨 캘린더",
+          "price": 8830,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9718996711.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9718996711",
+          "affiliate_url": "https://link.coupang.com/a/jxH991qOZw"
+        },
+        {
+          "productId": 8982829338,
+          "name": "탐사 2027 A3 패턴 벽걸이 달력 월캘린더",
+          "price": 6890,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8982829338.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8982829338",
+          "affiliate_url": "https://link.coupang.com/a/jxIafwEUVw"
+        }
+      ]
+    },
+    "2027 다이어리": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9165426689,
+          "name": "WAVY 프리미엄 6공 비즈니스 2027년 날짜형 다이어리, 모카 무스 (날짜형), 1개",
+          "price": 19000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9165426689.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9165426689",
+          "affiliate_url": "https://link.coupang.com/a/jxIawC8iSy"
+        },
+        {
+          "productId": 8355931139,
+          "name": "우브레 2027 만년 다이어리, SD02-딥그린, 1개",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8355931139.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8355931139",
+          "affiliate_url": "https://link.coupang.com/a/jxIaG5TRL2"
+        },
+        {
+          "productId": 9699503557,
+          "name": "그레인 프리미엄 6공 다이어리 만년형/날짜형 비즈니스 플래너, 1개, 커피브라운",
+          "price": 20000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9699503557.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9699503557",
+          "affiliate_url": "https://link.coupang.com/a/jxIaObHYHY"
+        },
+        {
+          "productId": 9131402461,
+          "name": "모더너리 A5 하드커버 만년 다이어리, 차콜 그레이, 1개",
+          "price": 5490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9131402461.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9131402461",
+          "affiliate_url": "https://link.coupang.com/a/jxIaX1FHEa"
+        },
+        {
+          "productId": 9702201961,
+          "name": "양지사 2027 유즈어리 25A 다이어리",
+          "price": 15800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9702201961.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9702201961",
+          "affiliate_url": "https://link.coupang.com/a/jxIa4wMlWe"
+        },
+        {
+          "productId": 9658025906,
+          "name": "인디고 2027 오피셜 A5 위클리 업무용 다이어리",
+          "price": 12600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9658025906.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9658025906",
+          "affiliate_url": "https://link.coupang.com/a/jxIbbPcHGC"
+        },
+        {
+          "productId": 9701018739,
+          "name": "양지사 2027 유즈어리 18 다이어리",
+          "price": 17550,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9701018739.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9701018739",
+          "affiliate_url": "https://link.coupang.com/a/jxIbqtQWDA"
+        },
+        {
+          "productId": 2226573019,
+          "name": "양지사 2027 유즈어리 25Tw 다이어리",
+          "price": 26730,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/2226573019.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2226573019",
+          "affiliate_url": "https://link.coupang.com/a/jxIbxlYuL6"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
