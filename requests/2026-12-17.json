@@ -1,8 +1,68 @@
-{"searches":[
-{"key":"A","keyword":"수도계량기 동파방지 보온","limit":8},
-{"key":"A","keyword":"수도꼭지 보온커버 동파방지","limit":8},
-{"key":"A","keyword":"수도관 배관 보온재","limit":8},
-{"key":"A","keyword":"2027 탁상달력","limit":8},
-{"key":"A","keyword":"2027 벽걸이 달력","limit":8},
-{"key":"A","keyword":"2027 다이어리","limit":8}
-],"urls":[]}
+{
+ "searches": [
+  {
+   "key": "A",
+   "keyword": "수도계량기 동파방지 보온",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "수도꼭지 보온커버 동파방지",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "수도관 배관 보온재",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "2027 탁상달력",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "2027 벽걸이 달력",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "2027 다이어리",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8468966374"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9737467676"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9736132449"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9705870641"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8982829338"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9658025906"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8468966374"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8982829338"
+  }
+ ]
+}
