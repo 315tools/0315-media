@@ -30,5 +30,39 @@
    "keyword": "생와사비",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7548360292"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7843102798"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8885691370"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9840091558"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/2774692"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9031447921"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7548360292"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9840091558"
+  }
  ]
 }
