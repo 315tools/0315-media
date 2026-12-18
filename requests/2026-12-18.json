@@ -1,0 +1,34 @@
+{
+ "searches": [
+  {
+   "key": "A",
+   "keyword": "냉동 붕어빵",
+   "limit": 10
+  },
+  {
+   "key": "A",
+   "keyword": "미니 붕어빵 에어프라이어",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "냉동 호떡",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "방어회",
+   "limit": 10
+  },
+  {
+   "key": "A",
+   "keyword": "초고추장",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "생와사비",
+   "limit": 8
+  }
+ ]
+}
