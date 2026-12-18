@@ -1,0 +1,519 @@
+{
+  "searches": {
+    "냉동 붕어빵": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6925502036,
+          "name": "[용궁식품] 용궁에서 온 붕어빵 팥앙금 & 슈크림 세트 상품, 2kg, 1세트, 팥붕어빵 1봉지 + 슈크림 붕어빵 1봉지",
+          "price": 26500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/6925502036.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6925502036",
+          "affiliate_url": "https://link.coupang.com/a/jzmTsOo5PE"
+        },
+        {
+          "productId": 1095249228,
+          "name": "반쿡 냉동 우리쌀 슈크림 미니붕어빵",
+          "price": 15380,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/1095249228.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1095249228",
+          "affiliate_url": "https://link.coupang.com/a/jzmTBncY4i"
+        },
+        {
+          "productId": 7417896185,
+          "name": "머리부터 꼬리까지 꽉찬 단팥 붕어빵, 1kg, 3개",
+          "price": 35890,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7417896185.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7417896185",
+          "affiliate_url": "https://link.coupang.com/a/jzmTIgphPo"
+        },
+        {
+          "productId": 8225458041,
+          "name": "디앤푸드 냉동 미니 붕어빵 1+1 (팥 1kg + 슈크림 1kg), 2개, 1kg",
+          "price": 20840,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8225458041.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8225458041",
+          "affiliate_url": "https://link.coupang.com/a/jzmTX4pWvc"
+        },
+        {
+          "productId": 9592526675,
+          "name": "숙미언니네 미니붕어빵 단팥 1kg 냉동간식 디저트 아이간식, 1개, 1kg",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9592526675.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9592526675",
+          "affiliate_url": "https://link.coupang.com/a/jzmUd6nDQi"
+        },
+        {
+          "productId": 9091826106,
+          "name": "새마원 냉동 미니붕어빵 (슈크림1kg+단팥1kg) 우리쌀 들어간 꼬마 한입 추억 붕어빵",
+          "price": 94000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9091826106.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9091826106",
+          "affiliate_url": "https://link.coupang.com/a/jzmUpC7BmK"
+        },
+        {
+          "productId": 7843102798,
+          "name": "비비고 슈크림 붕어빵 300g + 단팥 300g",
+          "price": 10470,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/7843102798.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7843102798",
+          "affiliate_url": "https://link.coupang.com/a/jzmUymmQVw"
+        },
+        {
+          "productId": 7548360292,
+          "name": "[로켓프레시] 오뚜기 꼬리까지 가득 찬 팥붕어빵 (냉동)",
+          "price": 10980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7548360292.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7548360292",
+          "affiliate_url": "https://link.coupang.com/a/jzmUMtxYqG"
+        },
+        {
+          "productId": 7548360279,
+          "name": "[로켓프레시] 오뚜기 꼬리까지 가득 찬 슈크림붕어빵 (냉동)",
+          "price": 10980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 10,
+          "image": "assets/products/7548360279.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7548360279",
+          "affiliate_url": "https://link.coupang.com/a/jzmUTwrQR2"
+        }
+      ]
+    },
+    "미니 붕어빵 에어프라이어": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9592526675,
+          "name": "숙미언니네 미니붕어빵 단팥 1kg 냉동간식 디저트 아이간식, 1개, 1kg",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9592526675.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9592526675",
+          "affiliate_url": "https://link.coupang.com/a/jzmU9X5k0y"
+        },
+        {
+          "productId": 9628464010,
+          "name": "숙미언니네 미니붕어빵 단팥 3kg 냉동붕어빵 대용량간식 업소용 식자재, 3개, 1kg",
+          "price": 35900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9628464010.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9628464010",
+          "affiliate_url": "https://link.coupang.com/a/jzmViZtacT"
+        },
+        {
+          "productId": 6925502036,
+          "name": "[용궁식품] 용궁에서 온 붕어빵 팥앙금 & 슈크림 세트 상품, 2kg, 1세트, 팥붕어빵 1봉지 + 슈크림 붕어빵 1봉지",
+          "price": 26500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/6925502036.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6925502036",
+          "affiliate_url": "https://link.coupang.com/a/jzmVmI5Qlw"
+        },
+        {
+          "productId": 9285330540,
+          "name": "우리밀이 들어간 미니 붕어빵 (슈크림맛 1kg + 통팥맛 1kg), 1kg, 1개",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9285330540.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9285330540",
+          "affiliate_url": "https://link.coupang.com/a/jzmVvHMrF6"
+        },
+        {
+          "productId": 5294551320,
+          "name": "하이원푸드 미니 붕어빵 치즈 (냉동)",
+          "price": 17280,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/5294551320.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5294551320",
+          "affiliate_url": "https://link.coupang.com/a/jzmVJAAOrs"
+        },
+        {
+          "productId": 1445053272,
+          "name": "명장 미니붕어빵 카스타드크림 (냉동)",
+          "price": 28720.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/1445053272.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1445053272",
+          "affiliate_url": "https://link.coupang.com/a/jzmVVOfZ5U"
+        },
+        {
+          "productId": 7516299670,
+          "name": "대림선 옛날 붕어빵 단팥 (냉동)",
+          "price": 6600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7516299670.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7516299670",
+          "affiliate_url": "https://link.coupang.com/a/jzmV5nd2OG"
+        },
+        {
+          "productId": 328726537,
+          "name": "삼립 호빵 발효미종 단팥 + 야채",
+          "price": 12280,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/328726537.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/328726537",
+          "affiliate_url": "https://link.coupang.com/a/jzmV81JWCa"
+        }
+      ]
+    },
+    "냉동 호떡": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8885691370,
+          "name": "[로켓프레시] 사옹원 옛날꿀호떡 (냉동)",
+          "price": 7110,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8885691370.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8885691370",
+          "affiliate_url": "https://link.coupang.com/a/jzmWxhSmR2"
+        },
+        {
+          "productId": 6993574807,
+          "name": "[호떡당] 줄서서먹는 호떡! 꿀호떡! 영양간식 아이간식 식사대용 겨울간식, 350g, 1개",
+          "price": 6700,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6993574807.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6993574807",
+          "affiliate_url": "https://link.coupang.com/a/jzmWD27TZk"
+        },
+        {
+          "productId": 7812708533,
+          "name": "호떡 집 씨앗없는 국산찹쌀로 만든 시장호떡 1박스, 90g, 10개",
+          "price": 14000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7812708533.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7812708533",
+          "affiliate_url": "https://link.coupang.com/a/jzmWPKqeAe"
+        },
+        {
+          "productId": 8692925476,
+          "name": "[로켓프레시] 호떡당 꿀호떡 (냉동), 70g, 1개, 20개입",
+          "price": 23600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8692925476.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8692925476",
+          "affiliate_url": "https://link.coupang.com/a/jzmWWkDKxM"
+        },
+        {
+          "productId": 8289729221,
+          "name": "씨앗쌀호떡 해바라기 300g x 3봉, 3개, 300g",
+          "price": 10490,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8289729221.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8289729221",
+          "affiliate_url": "https://link.coupang.com/a/jzmW7aeGiq"
+        },
+        {
+          "productId": 8366806226,
+          "name": "[로켓프레시] 정성가득 맛있는 찹쌀호떡 (냉동)",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8366806226.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8366806226",
+          "affiliate_url": "https://link.coupang.com/a/jzmXiVaAj6"
+        },
+        {
+          "productId": 7007257756,
+          "name": "사옹원 씨앗호떡 1kg x 6개",
+          "price": 52090,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/7007257756.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7007257756",
+          "affiliate_url": "https://link.coupang.com/a/jzmXq0Aru0"
+        }
+      ]
+    },
+    "방어회": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9800405875,
+          "name": "동해대장 방어회 방어 필렛 두툼하고 적심적은 당일 손질 자연산 회",
+          "price": 26900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9800405875.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9800405875",
+          "affiliate_url": "https://link.coupang.com/a/jzmXPOQwQS"
+        },
+        {
+          "productId": 9833103299,
+          "name": "국내산 자연산 제철 중대방어 대방어 특방어 초장 와사비 세트, 1세트, 대방어 초장와사비 세트",
+          "price": 28900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9833103299.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9833103299",
+          "affiliate_url": "https://link.coupang.com/a/jzmX3iadau"
+        },
+        {
+          "productId": 8462951702,
+          "name": "[행사가] 자연산 제철 대방어 8kg 이상급 방어 회 필렛 초장세트 증정, 1개, 500g",
+          "price": 36900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8462951702.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8462951702",
+          "affiliate_url": "https://link.coupang.com/a/jzmX9vKuyq"
+        },
+        {
+          "productId": 9840091558,
+          "name": "[통영 선주직판] 우람농수산 제철 활 대방어 특대방어 필렛, 1개, 500g 필렛(8kg 이상)",
+          "price": 39900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9840091558.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9840091558",
+          "affiliate_url": "https://link.coupang.com/a/jzmYfZX5RQ"
+        },
+        {
+          "productId": 9865156407,
+          "name": "[SNS대란초특가할인] 당일손질 자연산 중방어 대방어회 필렛 산지직송",
+          "price": 26500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9865156407.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9865156407",
+          "affiliate_url": "https://link.coupang.com/a/jzmYs1fhNk"
+        },
+        {
+          "productId": 9869075795,
+          "name": "[1등급!AA등급] 방어 필렛  방어회 새벽산지직송 중대방어",
+          "price": 22900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9869075795.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9869075795",
+          "affiliate_url": "https://link.coupang.com/a/jzmYD2tLSC"
+        },
+        {
+          "productId": 9815543871,
+          "name": "10kg급 제철 대방어 필렛 1kg 500g 당일바리 자연산 대방어회 제철회",
+          "price": 31900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 9,
+          "image": "assets/products/9815543871.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9815543871",
+          "affiliate_url": "https://link.coupang.com/a/jzmYRrufZc"
+        },
+        {
+          "productId": 7044141072,
+          "name": "[대방어회] 8kg이상 감칠맛나는 대방어 필렛500g내외 1팩",
+          "price": 32500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 10,
+          "image": "assets/products/7044141072.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7044141072",
+          "affiliate_url": null
+        }
+      ]
+    },
+    "초고추장": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9039750973,
+          "name": "[로켓프레시] 비비드키친 저당 초고추장소스, 310g, 1개",
+          "price": 4780,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9039750973.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9039750973",
+          "affiliate_url": "https://link.coupang.com/a/jzmZkaWMj6"
+        },
+        {
+          "productId": 8329256262,
+          "name": "푸른식품 삼둥이초장, 70g, 10개",
+          "price": 5900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8329256262.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8329256262",
+          "affiliate_url": "https://link.coupang.com/a/jzmZssPKvc"
+        },
+        {
+          "productId": 6139237775,
+          "name": "낱개포장 일회용간장 업소용 도시락 배달 회초밥용, 900g, 2개",
+          "price": 10000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6139237775.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6139237775",
+          "affiliate_url": "https://link.coupang.com/a/jzmZzqN1dk"
+        },
+        {
+          "productId": 9443305335,
+          "name": "아주존 순창우리식품 대용량 업소용 회초장, 1개, 2.2kg",
+          "price": 8500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9443305335.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9443305335",
+          "affiliate_url": "https://link.coupang.com/a/jzmZHCg0iq"
+        },
+        {
+          "productId": 2774692,
+          "name": "해찬들 새콤달콤 초고추장",
+          "price": 3910,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/2774692.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2774692",
+          "affiliate_url": "https://link.coupang.com/a/jzmZObnAjc"
+        },
+        {
+          "productId": 6974484284,
+          "name": "청정원순창 초고추장",
+          "price": 7040,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6974484284.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6974484284",
+          "affiliate_url": "https://link.coupang.com/a/jzmZUw1qeq"
+        }
+      ]
+    },
+    "생와사비": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 2069206215,
+          "name": "삼광 생와사비 999",
+          "price": 10500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/2069206215.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2069206215",
+          "affiliate_url": "https://link.coupang.com/a/jzm0ckvAui"
+        },
+        {
+          "productId": 8129286825,
+          "name": "[로켓프레시] 고래미 키자미 와사비 (냉동), 250g, 1개",
+          "price": 9710,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8129286825.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8129286825",
+          "affiliate_url": "https://link.coupang.com/a/jzm0jPAM0W"
+        },
+        {
+          "productId": 9031447921,
+          "name": "[로켓프레시] 고래미 키자미 와사비, 100g, 1개",
+          "price": 6560,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9031447921.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9031447921",
+          "affiliate_url": "https://link.coupang.com/a/jzm0q8LWg0"
+        },
+        {
+          "productId": 8167813891,
+          "name": "청비 생와사비, 1개, 100g",
+          "price": 8800,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8167813891.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8167813891",
+          "affiliate_url": "https://link.coupang.com/a/jzm0ypnBam"
+        },
+        {
+          "productId": 6222157149,
+          "name": "코우 생와사비(파우치포장)",
+          "price": 9100,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/6222157149.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6222157149",
+          "affiliate_url": "https://link.coupang.com/a/jzm0GmRMTA"
+        },
+        {
+          "productId": 6612675957,
+          "name": "삼광상사 생와사비 999 프리미엄 케이본 750g",
+          "price": 13300,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/6612675957.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6612675957",
+          "affiliate_url": "https://link.coupang.com/a/jzm0NF8QHQ"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
