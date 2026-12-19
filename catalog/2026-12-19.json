@@ -1,0 +1,563 @@
+{
+  "searches": {
+    "미니 온풍기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9136657663,
+          "name": "한일 PTC 미니 온풍기, 화이트, HEF-1000UE",
+          "price": 79900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9136657663.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9136657663",
+          "affiliate_url": "https://link.coupang.com/a/jA1S3c76Yu"
+        },
+        {
+          "productId": 9099469196,
+          "name": "[26년형] 다미에어 프리미엄 1초 발열 PTC 미니 온풍기 이동식 전기 히터 난방기, DMH-W1314, 우유니 화이트",
+          "price": 74000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9099469196.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9099469196",
+          "affiliate_url": "https://link.coupang.com/a/jA1TgmxPnU"
+        },
+        {
+          "productId": 7030236539,
+          "name": "카프 PTC 공기순환난방 미니 온풍기, KF-FH01, 블랙",
+          "price": 19900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7030236539.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7030236539",
+          "affiliate_url": "https://link.coupang.com/a/jA1TkfQUKq"
+        },
+        {
+          "productId": 6398114847,
+          "name": "델루체 PTC 써큘레이터형 헤드 온풍기 팬히터, IN-H1000, 단일색상",
+          "price": 39400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6398114847.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6398114847",
+          "affiliate_url": "https://link.coupang.com/a/jA1Tofeuce"
+        },
+        {
+          "productId": 8465035955,
+          "name": "THEKU 겨울 3단계 온도 조절 가정용 캠핑용 간편한 탁상용 발난로 PTC 고성능 소형 난방 히터 전기 온풍기",
+          "price": 22900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8465035955.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8465035955",
+          "affiliate_url": "https://link.coupang.com/a/jA1TssRusm"
+        },
+        {
+          "productId": 9004487196,
+          "name": "고스 2 in 1 미니온풍기 PTC온풍기, GH-07W",
+          "price": 18330,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9004487196.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9004487196",
+          "affiliate_url": "https://link.coupang.com/a/jA1Twt1vaK"
+        },
+        {
+          "productId": 8411869334,
+          "name": "홍진사파이어MINI2 미니 전기 온풍기 소형난로 히터",
+          "price": 14500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8411869334.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8411869334",
+          "affiliate_url": "https://link.coupang.com/a/jA1TItiiRg"
+        },
+        {
+          "productId": 6107820903,
+          "name": "시프이컴 PTC 미니 온풍기",
+          "price": 17000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 9,
+          "image": "assets/products/6107820903.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6107820903",
+          "affiliate_url": "https://link.coupang.com/a/jA1TMn5Wfc"
+        },
+        {
+          "productId": 8366829430,
+          "name": "한일전기 PTC 미니 온풍기",
+          "price": 54900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 10,
+          "image": "assets/products/8366829430.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8366829430",
+          "affiliate_url": "https://link.coupang.com/a/jA1TQijCua"
+        }
+      ]
+    },
+    "USB 전기 무릎담요": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9138136118,
+          "name": "USB 온열 무릎담요 전기담요 사무실 휴대용 극세사 온열기 캠핑 차박 찜질기 전기요, USB 무릎담요(그레이)",
+          "price": 15700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9138136118.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9138136118",
+          "affiliate_url": "https://link.coupang.com/a/jA1T5WeXWC"
+        },
+        {
+          "productId": 9042228033,
+          "name": "한일메디컬 네모 USB 전기담요 전기요 1인용 프리미엄 극세사 부드러운 온열담요 휴대용 무선 캠핑용 대형 찜질기 차박, usb전기담요1개, 150X80cm, 그레이",
+          "price": 19650,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9042228033.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9042228033",
+          "affiliate_url": "https://link.coupang.com/a/jA1Uabhheu"
+        },
+        {
+          "productId": 8401698390,
+          "name": "아이리버 휴대용 엉뜨 USB 온열 전기방석 IHP-270U, 샌드베이지, 270 x 270 mm",
+          "price": 32900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8401698390.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8401698390",
+          "affiliate_url": "https://link.coupang.com/a/jA1Ud7oi5Y"
+        },
+        {
+          "productId": 9288882986,
+          "name": "UB 포근 온열 담요 망토 KC인증 간편 휴대용 온도 3단 조절 USB 연결식 캠핑 사무실, 150 x 80 cm, 올리브",
+          "price": 29800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9288882986.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9288882986",
+          "affiliate_url": "https://link.coupang.com/a/jA1Uioo3ps"
+        },
+        {
+          "productId": 8466783088,
+          "name": "RYNOVEX 9구역 USB 극세사 무선 온열담요 3단조절 망토담요 플란넬 캠핑용 +사은품 1m연장선 85 x 154 cm",
+          "price": 16800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8466783088.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8466783088",
+          "affiliate_url": "https://link.coupang.com/a/jA1UqDUdNI"
+        },
+        {
+          "productId": 8421433689,
+          "name": "에코럭키 USB 온열 핸드머프 미니담요",
+          "price": 15700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8421433689.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8421433689",
+          "affiliate_url": "https://link.coupang.com/a/jA1UxpmcnI"
+        },
+        {
+          "productId": 9803204740,
+          "name": "(국산) 오투쌕 온열 무릎 배 USB 전기담요 타이머 온도조절 기능 사무실 캠핑 휴대용 온열담요 (전용 충전기 포함)",
+          "price": 32900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9803204740.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9803204740",
+          "affiliate_url": "https://link.coupang.com/a/jA1UCf89Ya"
+        },
+        {
+          "productId": 42078247,
+          "name": "맘스품 탄소섬유 USB 발열 무릎담요(온열 방석 담요 의자 쇼파 매트)",
+          "price": 32800.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/42078247.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/42078247",
+          "affiliate_url": "https://link.coupang.com/a/jA1UMkk4Z2"
+        }
+      ]
+    },
+    "무선 전기포트 1L": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8684587053,
+          "name": "5세대 FULL스텐 더블레이어 전기포트 전기 주전자, 독일 프리미엄 전기포트",
+          "price": 46900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8684587053.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8684587053",
+          "affiliate_url": "https://link.coupang.com/a/jA1U401FXo"
+        },
+        {
+          "productId": 8248083200,
+          "name": "다룸 온도조절 멜로우 보온 전기포트 퓨어 바닐라 1L, (ZT-10DW95)",
+          "price": 44920,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8248083200.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8248083200",
+          "affiliate_url": "https://link.coupang.com/a/jA1VbbWyqq"
+        },
+        {
+          "productId": 6113124884,
+          "name": "키친아트 전기 주전자, KAP-S115",
+          "price": 10400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6113124884.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6113124884",
+          "affiliate_url": "https://link.coupang.com/a/jA1VkTa0IK"
+        },
+        {
+          "productId": 8672520892,
+          "name": "셰프라인 모모 전기포트 1L, MCGF-EK401A",
+          "price": 15220,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8672520892.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8672520892",
+          "affiliate_url": "https://link.coupang.com/a/jA1Vs5QbOm"
+        },
+        {
+          "productId": 9796425879,
+          "name": "어반소소 1L전기포트 스텐레스 무선 전기주전자 1L",
+          "price": 134500.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9796425879.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9796425879",
+          "affiliate_url": "https://link.coupang.com/a/jA1VB4xnm8"
+        },
+        {
+          "productId": 7921334666,
+          "name": "키친아트 스테인리스 전기포트 1L",
+          "price": 21800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7921334666.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7921334666",
+          "affiliate_url": "https://link.coupang.com/a/jA1VMmgcma"
+        },
+        {
+          "productId": 6704394413,
+          "name": "키친아트 라팔 라면 멀티포트 1L 블랙",
+          "price": 14400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6704394413.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6704394413",
+          "affiliate_url": "https://link.coupang.com/a/jA1V0OyPW8"
+        },
+        {
+          "productId": 6701578030,
+          "name": "지티스 실리콘 접이식 전기포트",
+          "price": 38200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/6701578030.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6701578030",
+          "affiliate_url": "https://link.coupang.com/a/jA1V7Xd7Ia"
+        }
+      ]
+    },
+    "미니 전기밥솥 3인용": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6055407893,
+          "name": "제벤 디지털 마카롱 밥솥 2~3인용, EUR-RM300W, 화이트",
+          "price": 42900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/6055407893.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6055407893",
+          "affiliate_url": "https://link.coupang.com/a/jA1Ws1nukC"
+        },
+        {
+          "productId": 6124486935,
+          "name": "PN풍년 마이밀 미니 전기밥솥 1~2인용, PRAKA-200B, 단일 색상",
+          "price": 44900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6124486935.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6124486935",
+          "affiliate_url": "https://link.coupang.com/a/jA1Wzlinim"
+        },
+        {
+          "productId": 6470393386,
+          "name": "키친아트 미니 전기밥솥 앤 찜기 1~3인용, KRC-1230WS, 혼합색상",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6470393386.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6470393386",
+          "affiliate_url": "https://link.coupang.com/a/jA1WFSiaqa"
+        },
+        {
+          "productId": 1787382038,
+          "name": "에버튼하우스 미니 전기밥솥 3인용, EHLM-MR671A, 화이트",
+          "price": 26900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/1787382038.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1787382038",
+          "affiliate_url": "https://link.coupang.com/a/jA1WLqTcku"
+        },
+        {
+          "productId": 8327026885,
+          "name": "대웅 모닝컴 취사 보온 전기밥솥 4인용, DW-RC320, 혼합색상",
+          "price": 30900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8327026885.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8327026885",
+          "affiliate_url": "https://link.coupang.com/a/jA1WR9iJ88"
+        },
+        {
+          "productId": 9204683652,
+          "name": "키친아트 포이베 자동보온 전기밥솥 2~3인용",
+          "price": 33020,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9204683652.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9204683652",
+          "affiliate_url": "https://link.coupang.com/a/jA1W0bTjH2"
+        },
+        {
+          "productId": 8164968841,
+          "name": "필립스 미니 전기밥솥 3000 시리즈 2L 2~3인용",
+          "price": 55500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8164968841.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8164968841",
+          "affiliate_url": "https://link.coupang.com/a/jA1W9vagBU"
+        },
+        {
+          "productId": 7973103855,
+          "name": "쿠첸 멜로우 미니 보온 밥솥 3.5인용",
+          "price": 64000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 9,
+          "image": "assets/products/7973103855.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7973103855",
+          "affiliate_url": "https://link.coupang.com/a/jA1XlysfNQ"
+        },
+        {
+          "productId": 6431581965,
+          "name": "키친아트 전기보온밥솥 3~4인용",
+          "price": 36000.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 10,
+          "image": "assets/products/6431581965.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6431581965",
+          "affiliate_url": "https://link.coupang.com/a/jA1XrfQQKa"
+        }
+      ]
+    },
+    "무선 휴대용 블렌더": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9710126026,
+          "name": "블라우풍트 X 10 익스트림 무선 포터블 블렌더, BLP-BL700N(Space Charcoal)",
+          "price": 54900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9710126026.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9710126026",
+          "affiliate_url": "https://link.coupang.com/a/jA1XKJaHeu"
+        },
+        {
+          "productId": 7923483506,
+          "name": "닌자 블라스트 포터블 블렌더, BC151KRCR",
+          "price": 59310,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7923483506.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7923483506",
+          "affiliate_url": "https://link.coupang.com/a/jA1XRj0ecK"
+        },
+        {
+          "productId": 9711785572,
+          "name": "신일 휴대용 소형 미니 과일 주스 야채 얼음 무선 텀블러 블렌더, SMX-R580TB",
+          "price": 47900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9711785572.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9711785572",
+          "affiliate_url": "https://link.coupang.com/a/jA1XXhdcLk"
+        },
+        {
+          "productId": 9742442680,
+          "name": "휴대용 무선 믹서 텀블러 600ml USB 충전식 미니 블렌더 과일주스 믹서기",
+          "price": 39900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9742442680.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9742442680",
+          "affiliate_url": "https://link.coupang.com/a/jA1X4XZsZM"
+        },
+        {
+          "productId": 9504520177,
+          "name": "얼음3초컷 씨스영 텀블러 믹서기 무선 휴대용 미니 블렌더",
+          "price": 37250,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9504520177.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9504520177",
+          "affiliate_url": "https://link.coupang.com/a/jA1Ybf0jIq"
+        },
+        {
+          "productId": 9673185533,
+          "name": "헤이즈 충전식 소형 믹서기 무선 휴대용 미니 블렌더 프로틴 쉐이커",
+          "price": 26400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9673185533.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9673185533",
+          "affiliate_url": "https://link.coupang.com/a/jA1Yg36GBw"
+        },
+        {
+          "productId": 8974521500,
+          "name": "PYHO 무선  미니 믹서기 휴대용 믹서기 텀블러 12개 스테인리스칼 강력한 동력 블렌더",
+          "price": 19800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8974521500.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8974521500",
+          "affiliate_url": "https://link.coupang.com/a/jA1YrvImg8"
+        }
+      ]
+    },
+    "미니 음식물처리기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9418898530,
+          "name": "OKKID 음식물 처리기 가정용 건조 분쇄형 분리세척 활성탄 팩 1개 기본 제공 + 1개 추가 증정, 화이트-A, 식품 가공기",
+          "price": 388800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9418898530.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9418898530",
+          "affiliate_url": "https://link.coupang.com/a/jA1YKORKWO"
+        },
+        {
+          "productId": 9668427749,
+          "name": "TEEVOGO 음식물처리기 가정용 음식물 처리기 건조분쇄기 빠른 처리, 2시간, HQD-260C",
+          "price": 311900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9668427749.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9668427749",
+          "affiliate_url": "https://link.coupang.com/a/jA1YRpq8iq"
+        },
+        {
+          "productId": 9186056234,
+          "name": "BeGlory 음식물처리기 가정용 건조 분쇄 저소음 음식물 분쇄기 자동세척 2.5 L, HQD-260, 화이트",
+          "price": 218000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9186056234.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9186056234",
+          "affiliate_url": "https://link.coupang.com/a/jA1Y1ZSIYT"
+        },
+        {
+          "productId": 9566612948,
+          "name": "미닉스 더 플렌더 mini 건조분쇄 음식물처리기 가정용",
+          "price": 280000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9566612948.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9566612948",
+          "affiliate_url": "https://link.coupang.com/a/jA1Y7Urs4W"
+        },
+        {
+          "productId": 9089044385,
+          "name": "이노스 분쇄 건조 음식물처리기 가정용 2.5L",
+          "price": 179000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9089044385.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9089044385",
+          "affiliate_url": "https://link.coupang.com/a/jA1ZhWaQea"
+        },
+        {
+          "productId": 9692315468,
+          "name": "스마트카라 제로 음식물쓰레기 냉장고 가정용 3L",
+          "price": 109000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9692315468.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9692315468",
+          "affiliate_url": "https://link.coupang.com/a/jA1ZpZG3Fs"
+        },
+        {
+          "productId": 9513885596,
+          "name": "에코체 미니 음식물 처리기 분쇄기 2L 가정용",
+          "price": 226580,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9513885596.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9513885596",
+          "affiliate_url": "https://link.coupang.com/a/jA1Zv8X8Qm"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
