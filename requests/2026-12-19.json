@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "미니 온풍기", "limit": 10},
-  {"key": "A", "keyword": "USB 전기 무릎담요", "limit": 8},
-  {"key": "A", "keyword": "무선 전기포트 1L", "limit": 8},
-  {"key": "A", "keyword": "미니 전기밥솥 3인용", "limit": 10},
-  {"key": "A", "keyword": "무선 휴대용 블렌더", "limit": 8},
-  {"key": "A", "keyword": "미니 음식물처리기", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "미니 온풍기",
+   "limit": 10
+  },
+  {
+   "key": "A",
+   "keyword": "USB 전기 무릎담요",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "무선 전기포트 1L",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 전기밥솥 3인용",
+   "limit": 10
+  },
+  {
+   "key": "A",
+   "keyword": "무선 휴대용 블렌더",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 음식물처리기",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9004487196"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9288882986"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8672520892"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7973103855"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9711785572"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9566612948"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9004487196"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7973103855"
+  }
  ]
 }
