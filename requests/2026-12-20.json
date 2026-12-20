@@ -1,10 +1,69 @@
 {
  "searches": [
-  {"key": "A", "keyword": "USB 발열 슬리퍼", "limit": 8},
-  {"key": "A", "keyword": "온열 마우스 손난로", "limit": 8},
-  {"key": "A", "keyword": "전기 온열 목베개", "limit": 8},
-  {"key": "A", "keyword": "팥 찜질팩", "limit": 8},
-  {"key": "A", "keyword": "달 무드등", "limit": 8},
-  {"key": "A", "keyword": "USB 온열 안대", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "USB 발열 슬리퍼",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "온열 마우스 손난로",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "전기 온열 목베개",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "팥 찜질팩",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "달 무드등",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "USB 온열 안대",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "팥 온찜질팩 전자레인지",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9785759699"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9228078723"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9766707424"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8371757446"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9150848951"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9785759699"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8371757446"
+  }
  ]
 }
