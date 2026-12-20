@@ -513,7 +513,70 @@
           "affiliate_url": "https://link.coupang.com/a/jCGNHNMRVs"
         }
       ]
+    },
+    "팥 온찜질팩 전자레인지": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8374705438,
+          "name": "천연팥찜질팩 대한민국 좋은 제품 hit500 선정!! 슈가팜 천사의베개 팥찜질팩~!! 팥찜질팩 고전 맛집!! 천연약초 추가 선택~**",
+          "price": 34900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8374705438.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8374705438",
+          "affiliate_url": "https://link.coupang.com/a/jCGZjRmtSC"
+        },
+        {
+          "productId": 8901581601,
+          "name": "ALLILIO 손가락 손 찜질팩  냉찜질 온찜질 장갑 세트 장갑형 손가락 핑거 냉온 온열 찜질팩",
+          "price": 14500.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8901581601.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8901581601",
+          "affiliate_url": "https://link.coupang.com/a/jCGZuKmBb2"
+        }
+      ]
     }
   },
-  "urls": []
+  "urls": [
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9785759699",
+      "affiliate_url": "https://link.coupang.com/a/jCGZHpISCi"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9228078723",
+      "affiliate_url": "https://link.coupang.com/a/jCGZIA1bFc"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9766707424",
+      "affiliate_url": "https://link.coupang.com/a/jCGZJJlUqW"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/8371757446",
+      "affiliate_url": "https://link.coupang.com/a/jCGZK9UK04"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9150848951",
+      "affiliate_url": "https://link.coupang.com/a/jCGZMuv1RQ"
+    },
+    {
+      "key": "B",
+      "url": "https://www.coupang.com/vp/products/9785759699",
+      "affiliate_url": "https://link.coupang.com/a/jCGZNMqgzA"
+    },
+    {
+      "key": "B",
+      "url": "https://www.coupang.com/vp/products/8371757446",
+      "affiliate_url": "https://link.coupang.com/a/jCGZOReBjw"
+    }
+  ]
 }
