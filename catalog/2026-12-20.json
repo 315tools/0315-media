@@ -1,0 +1,519 @@
+{
+  "searches": {
+    "USB 발열 슬리퍼": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9785759699,
+          "name": "WAP 발난로 무선 온열 슬리퍼 충전식 발열신발 3단 온도조절 3000mAh, M(브라운), 무선 온열 실내화",
+          "price": 51300,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9785759699.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9785759699",
+          "affiliate_url": "https://link.coupang.com/a/jCGGJltXwW"
+        },
+        {
+          "productId": 8974619660,
+          "name": "러비쉬 BOOTS 온열 전기 풋워머, 라이트 베이지, SS02202(LFW-005)",
+          "price": 48370,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8974619660.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8974619660",
+          "affiliate_url": "https://link.coupang.com/a/jCGGOuakV2"
+        },
+        {
+          "productId": 9205132976,
+          "name": "티류으스 겨울 USB 발열 슬리퍼 풋워머 사무실 가정용 온도조절",
+          "price": 22940.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9205132976.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9205132976",
+          "affiliate_url": "https://link.coupang.com/a/jCGGYyx0N2"
+        },
+        {
+          "productId": 8487892065,
+          "name": "USB 발열 슬리퍼 발난로 발 찜질기 발열신발 사무실발난로 실내화 온열 방한슬리퍼",
+          "price": 18700.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8487892065.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8487892065",
+          "affiliate_url": "https://link.coupang.com/a/jCGHcjQgBE"
+        },
+        {
+          "productId": 7716113954,
+          "name": "VKKN 온열슬리퍼 발난로 usb발난로 온열발난로 발열실내화 usb온열발난로 usb발열발난로 발열슬리퍼 실내 옥외 집무 남녀공용",
+          "price": 31630.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/7716113954.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7716113954",
+          "affiliate_url": "https://link.coupang.com/a/jCGHssLGJo"
+        }
+      ]
+    },
+    "온열 마우스 손난로": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9228078723,
+          "name": "[KC인증] Luminex 3단 온열조절 데스크 전기 매트 디지털 온열 마우스 매트 사무실용 가정용",
+          "price": 27600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9228078723.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9228078723",
+          "affiliate_url": "https://link.coupang.com/a/jCGHPCzWi4"
+        },
+        {
+          "productId": 8457429804,
+          "name": "HULULU 3단 온열조절 데스크 전기 매트 사무실용 가정용 게임용 마우스패드",
+          "price": 28610,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8457429804.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8457429804",
+          "affiliate_url": "https://link.coupang.com/a/jCGH5BkBq0"
+        },
+        {
+          "productId": 8323315211,
+          "name": "모드에버 디지털 온열 데스크 마우스 매트",
+          "price": 28590,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8323315211.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8323315211",
+          "affiliate_url": "https://link.coupang.com/a/jCGIgVTRam"
+        },
+        {
+          "productId": 9756849785,
+          "name": "겨울용 온열 마우스 패드 26x52cm PU 가죽 히팅 데스크/테이블 워밍 매트 패드 손난로 스마트 2시간 타이머 자동 전원 차단 220V EU 플러그",
+          "price": 22000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9756849785.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9756849785",
+          "affiliate_url": "https://link.coupang.com/a/jCGIoYGSbY"
+        },
+        {
+          "productId": 9143717539,
+          "name": "미홀 D66 핸드 워밍 테이블 매트",
+          "price": 11360,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9143717539.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9143717539",
+          "affiliate_url": "https://link.coupang.com/a/jCGIyxaSjY"
+        },
+        {
+          "productId": 9858443717,
+          "name": "온열 마우스 커버 패드 USB 핸드워머 손목받침 겨울용 보온패드 발열 손난로",
+          "price": 11800.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9858443717.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9858443717",
+          "affiliate_url": "https://link.coupang.com/a/jCGIF1Feii"
+        },
+        {
+          "productId": 9767834592,
+          "name": "대형 발열 데스크매트 스마트 속열 다단 온도조절 전기 온열 마우스패드 겨울 사무용 손난로 테이블매트 내구성 좋고 방한보온",
+          "price": 18400.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9767834592.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9767834592",
+          "affiliate_url": "https://link.coupang.com/a/jCGINQWHxQ"
+        }
+      ]
+    },
+    "전기 온열 목베개": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9485353432,
+          "name": "슬룸 목 마사지 베개 V2, SL26EQ05, 혼합색상",
+          "price": 107000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9485353432.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9485353432",
+          "affiliate_url": "https://link.coupang.com/a/jCGI7flww8"
+        },
+        {
+          "productId": 8457466533,
+          "name": "[Wellthy]웰시 목 베개 마사지기 승모근 지압 안마기 안마베개 무선 온열기능 효도 선물용",
+          "price": 49000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8457466533.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8457466533",
+          "affiliate_url": "https://link.coupang.com/a/jCGJe9QniC"
+        },
+        {
+          "productId": 8810136718,
+          "name": "굿럭바디 목 안마 베개 무선 충전 온열 마사지기, GD-099, 그레이",
+          "price": 69000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8810136718.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8810136718",
+          "affiliate_url": "https://link.coupang.com/a/jCGJnavfga"
+        },
+        {
+          "productId": 9766707424,
+          "name": "카프 목 어깨 마사지기 충전식 무선 온열 지압 안마기 베개, 웜그레이 + 쿨블루, KF-WM110",
+          "price": 32900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9766707424.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9766707424",
+          "affiliate_url": "https://link.coupang.com/a/jCGJucu63g"
+        },
+        {
+          "productId": 9677789021,
+          "name": "피논 더 커진 도톰한 대용량 다용도 일회용 비닐 헤어캡",
+          "price": 4900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9677789021.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9677789021",
+          "affiliate_url": "https://link.coupang.com/a/jCGJDdcQHA"
+        },
+        {
+          "productId": 8140727270,
+          "name": "J-UNIVERSE 세탁가능한  목보호대",
+          "price": 5990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8140727270.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8140727270",
+          "affiliate_url": "https://link.coupang.com/a/jCGJQtnPmS"
+        },
+        {
+          "productId": 7830616996,
+          "name": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형",
+          "price": 29800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7830616996.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7830616996",
+          "affiliate_url": "https://link.coupang.com/a/jCGJYWLikC"
+        },
+        {
+          "productId": 7642102654,
+          "name": "곰도리 부착형 하루종일 장시간 고급형 핫팩",
+          "price": 9780,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7642102654.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7642102654",
+          "affiliate_url": "https://link.coupang.com/a/jCGJ4ZUo68"
+        }
+      ]
+    },
+    "팥 찜질팩": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8276935584,
+          "name": "다우니 초고농축 호텔 컬렉션 섬유유연제 미스티크 리필, 4.1L, 1개",
+          "price": 17900,
+          "isRocket": true,
+          "isFreeShipping": null,
+          "rank": 1,
+          "image": "assets/products/8276935584.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8276935584",
+          "affiliate_url": "https://link.coupang.com/a/jCGKk1OHts"
+        },
+        {
+          "productId": 8156855844,
+          "name": "크리넥스 4겹 천연펄프 울트라클린 고급롤화장지, 25m, 30개입, 1개",
+          "price": 17180,
+          "isRocket": true,
+          "isFreeShipping": null,
+          "rank": 2,
+          "image": "assets/products/8156855844.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8156855844",
+          "affiliate_url": "https://link.coupang.com/a/jCGKrmlTy0"
+        },
+        {
+          "productId": 9066311058,
+          "name": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
+          "price": 56900,
+          "isRocket": false,
+          "isFreeShipping": null,
+          "rank": 3,
+          "image": "assets/products/9066311058.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9066311058",
+          "affiliate_url": "https://link.coupang.com/a/jCGKzHH2vQ"
+        },
+        {
+          "productId": 10000011584517,
+          "name": "[평창] ★크리스마스기획전★ 모나용평 발왕산 관광케이블카 특가 (~3/31)",
+          "price": 16500,
+          "isRocket": false,
+          "isFreeShipping": null,
+          "rank": 4,
+          "image": "assets/products/10000011584517.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/10000011584517",
+          "affiliate_url": null
+        },
+        {
+          "productId": 9296060014,
+          "name": "덴마크산 우유로 만든 피자치즈, 900g, 1개, 1개입",
+          "price": 7990,
+          "isRocket": true,
+          "isFreeShipping": null,
+          "rank": 5,
+          "image": "assets/products/9296060014.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9296060014",
+          "affiliate_url": "https://link.coupang.com/a/jCGKLSirp6"
+        },
+        {
+          "productId": 9742795683,
+          "name": "하남쭈꾸미 로우슈가 보통매운맛 (냉동), 1개, 400g",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": null,
+          "rank": 6,
+          "image": "assets/products/9742795683.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9742795683",
+          "affiliate_url": "https://link.coupang.com/a/jCGKSizHIi"
+        },
+        {
+          "productId": 84360068,
+          "name": "[서귀포 중문] [본사직영] ★오늘만이가격!★ 롯데호텔제주 특가상품+최대혜택, 해온수영장 무료",
+          "price": 292720,
+          "isRocket": false,
+          "isFreeShipping": null,
+          "rank": 7,
+          "image": "assets/products/84360068.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/84360068",
+          "affiliate_url": null
+        },
+        {
+          "productId": 9775241239,
+          "name": "르까프 방한 소프트플리스 넥워머 LE6O004BLK, 블랙, 2개",
+          "price": 3750,
+          "isRocket": true,
+          "isFreeShipping": null,
+          "rank": 8,
+          "image": "assets/products/9775241239.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9775241239",
+          "affiliate_url": "https://link.coupang.com/a/jCGK5i83pc"
+        }
+      ]
+    },
+    "달 무드등": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7402703439,
+          "name": "HK.sell 달 크리스탈 3색 스탠드 무드등, 3컬러",
+          "price": 15220,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7402703439.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7402703439",
+          "affiliate_url": "https://link.coupang.com/a/jCGLlWWXdI"
+        },
+        {
+          "productId": 8026855234,
+          "name": "[바이오피스]달 무드등 꾸미기 재료 보름달 모양 조명 취침등 우주 행성 만들기 키트 캘리그라피 작품 감성 인테리어, 혼합색상, 1세트",
+          "price": 5000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8026855234.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8026855234",
+          "affiliate_url": "https://link.coupang.com/a/jCGLwpPYzc"
+        },
+        {
+          "productId": 8690798638,
+          "name": "연하 감성 달 무드등 수면등, 혼합색상",
+          "price": 14500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8690798638.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8690798638",
+          "affiliate_url": "https://link.coupang.com/a/jCGLF3Dcu4"
+        },
+        {
+          "productId": 8491155969,
+          "name": "앞날창창 감성 LED 모던 수정구슬 침실 수유등 무드등 8cm, 달",
+          "price": 7500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8491155969.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8491155969",
+          "affiliate_url": "https://link.coupang.com/a/jCGLL1jw1Q"
+        },
+        {
+          "productId": 8391949317,
+          "name": "SUNJIN 감성 달 무드등 + 리모컨",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8391949317.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8391949317",
+          "affiliate_url": "https://link.coupang.com/a/jCGLUpTRAa"
+        },
+        {
+          "productId": 8371757446,
+          "name": "SUNJIN 16색 감성 달 무드등 20cm + 리모컨 세트",
+          "price": 25440,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8371757446.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8371757446",
+          "affiliate_url": "https://link.coupang.com/a/jCGL1GKIqy"
+        },
+        {
+          "productId": 8266945034,
+          "name": "레나에너지 오로라 달 무드등",
+          "price": 20650,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8266945034.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8266945034",
+          "affiliate_url": "https://link.coupang.com/a/jCGL9jgZH2"
+        },
+        {
+          "productId": 9699857179,
+          "name": "크리스탈 구 우드 받침 무드등 수면등",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9699857179.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9699857179",
+          "affiliate_url": "https://link.coupang.com/a/jCGMp144GW"
+        }
+      ]
+    },
+    "USB 온열 안대": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7774618889,
+          "name": "비타그램 골드아이 USB 핫스팀 온열안대, VG-1002, 골드아이베이지",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7774618889.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7774618889",
+          "affiliate_url": "https://link.coupang.com/a/jCGMNrT9lA"
+        },
+        {
+          "productId": 7746645235,
+          "name": "RENPHO 렌포 눈찜질기 아이스파팟 냉온열 눈마사지, 화이트, R-G009",
+          "price": 142500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7746645235.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7746645235",
+          "affiliate_url": "https://link.coupang.com/a/jCGMU8Z3vM"
+        },
+        {
+          "productId": 9150848951,
+          "name": "휴비딕 무선 C타입 수면 온열찜질 아이 마스크",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9150848951.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9150848951",
+          "affiliate_url": "https://link.coupang.com/a/jCGM1ODpv2"
+        },
+        {
+          "productId": 9819415866,
+          "name": "Mankiw맨큐 가벼운 무선 온열 안대 진동 눈마사지기 눈 찜질 3단 온도조절 자동타이머 저온화상방지 피부친화 소재 선물용",
+          "price": 32800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9819415866.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9819415866",
+          "affiliate_url": "https://link.coupang.com/a/jCGNeDvpn2"
+        },
+        {
+          "productId": 9749378672,
+          "name": "USB 충전식 실크 온열 안대 온도 조절 타이머 블랙",
+          "price": 19330.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9749378672.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9749378672",
+          "affiliate_url": "https://link.coupang.com/a/jCGNoyILqC"
+        },
+        {
+          "productId": 5895522001,
+          "name": "맘스품 USB 라벤더 온열안대",
+          "price": 30960.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/5895522001.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5895522001",
+          "affiliate_url": "https://link.coupang.com/a/jCGNu1ypTo"
+        },
+        {
+          "productId": 9871978444,
+          "name": "비타그램 골드아이 USB 핫스팀 온열안대",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9871978444.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9871978444",
+          "affiliate_url": "https://link.coupang.com/a/jCGNA7ktdA"
+        },
+        {
+          "productId": 8462854749,
+          "name": "코지사이트 USB 충전식 무선 온열 수면 안대 찜질기",
+          "price": 33140,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8462854749.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8462854749",
+          "affiliate_url": "https://link.coupang.com/a/jCGNHNMRVs"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
