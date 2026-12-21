@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "신발 미끄럼방지 아이젠": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9161317197,
+          "name": "브레베네 미끄럼방지 아이젠 10핀 스파이크, 투명화이트",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9161317197.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9161317197",
+          "affiliate_url": "https://link.coupang.com/a/jElDEvISTQ"
+        },
+        {
+          "productId": 9636605513,
+          "name": "XtremeX 도시형 아이젠 등산 트래킹 생활 논슬립",
+          "price": 10000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9636605513.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9636605513",
+          "affiliate_url": "https://link.coupang.com/a/jElDPvUOKO"
+        },
+        {
+          "productId": 8378546299,
+          "name": "로라쉐 논슬립 3초착용 밴드 아이젠 7구 도시형",
+          "price": 13900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8378546299.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8378546299",
+          "affiliate_url": "https://link.coupang.com/a/jElD14Thlc"
+        },
+        {
+          "productId": 8471302534,
+          "name": "XtremeX 아이젠 등산 논슬립 체인 얼음낚시 겨울 19피크 아웃도어, 블랙",
+          "price": 18000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8471302534.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8471302534",
+          "affiliate_url": "https://link.coupang.com/a/jElEdFqCJg"
+        },
+        {
+          "productId": 9145443723,
+          "name": "에버리즈 미끄럼방지 도시형 여성 남성 아이젠 2+2",
+          "price": 4980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9145443723.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9145443723",
+          "affiliate_url": "https://link.coupang.com/a/jElEhdpKxg"
+        },
+        {
+          "productId": 8474991033,
+          "name": "윈드호버 도시형 아이젠 빙판길 미끄럼방지",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8474991033.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8474991033",
+          "affiliate_url": "https://link.coupang.com/a/jElEm2EvWC"
+        },
+        {
+          "productId": 9230751683,
+          "name": "도시형 신발 아이젠 얼음 미끄럼방지 경량 아이젠 2켤레 세트",
+          "price": 9150,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9230751683.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9230751683",
+          "affiliate_url": "https://link.coupang.com/a/jElEqzZhO8"
+        },
+        {
+          "productId": 6075355999,
+          "name": "도시형 아이젠 성인용",
+          "price": 4490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/6075355999.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6075355999",
+          "affiliate_url": "https://link.coupang.com/a/jElEuqdTCC"
+        }
+      ]
+    },
+    "스마트폰 터치 방한장갑": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9776762878,
+          "name": "K2 세이프티 히트플렉스 니트 장갑",
+          "price": 11900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9776762878.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9776762878",
+          "affiliate_url": "https://link.coupang.com/a/jElEIvuFHw"
+        },
+        {
+          "productId": 7728268992,
+          "name": "희야홈 겨울 스마트 터치 기모 털 장갑 3종세트",
+          "price": 10000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7728268992.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7728268992",
+          "affiliate_url": "https://link.coupang.com/a/jElENW3wQu"
+        },
+        {
+          "productId": 9167951131,
+          "name": "비크네 코지 남녀공용 니트 스마트폰 터치 장갑",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9167951131.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9167951131",
+          "affiliate_url": "https://link.coupang.com/a/jElEWHYknY"
+        },
+        {
+          "productId": 8422829512,
+          "name": "뮤롬 여성용 따스한 기모 방한 장갑 TM-1177",
+          "price": 13900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8422829512.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8422829512",
+          "affiliate_url": "https://link.coupang.com/a/jElE8lkUbQ"
+        },
+        {
+          "productId": 9793886458,
+          "name": "겨울 스마트폰 터치 기모 방한장갑",
+          "price": 5490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9793886458.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9793886458",
+          "affiliate_url": "https://link.coupang.com/a/jElFbSbDtA"
+        },
+        {
+          "productId": 8354359389,
+          "name": "라세르 스마트폰 터치 기모 스포츠 방한 장갑",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8354359389.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8354359389",
+          "affiliate_url": "https://link.coupang.com/a/jElFfH8D80"
+        },
+        {
+          "productId": 9018569129,
+          "name": "1+1 글램가드 따뜻한 겨울용 스마트폰 터치 기모 방한 장갑 2개",
+          "price": 7900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9018569129.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9018569129",
+          "affiliate_url": "https://link.coupang.com/a/jElFjrXLKm"
+        },
+        {
+          "productId": 9148364516,
+          "name": "노비에 스마트터치 겨울 방한 기모 장갑",
+          "price": 19390,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9148364516.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9148364516",
+          "affiliate_url": "https://link.coupang.com/a/jElFqJWkuq"
+        }
+      ]
+    },
+    "붙이는 핫팩": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7072250210,
+          "name": "리빙공식 부착형 난로 따뜻 발핫팩 29.9g, 200개",
+          "price": 45600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7072250210.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7072250210",
+          "affiliate_url": "https://link.coupang.com/a/jElFEWAFW0"
+        },
+        {
+          "productId": 6358010919,
+          "name": "아이리스 포카포카 핫팩 (붙이는타입), 120개",
+          "price": 32800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/6358010919.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6358010919",
+          "affiliate_url": "https://link.coupang.com/a/jElFKEY1q8"
+        },
+        {
+          "productId": 6107428361,
+          "name": "[국내생산] 충성 부착형 붙이는 핫팩 50g, 80개",
+          "price": 21900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/6107428361.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6107428361",
+          "affiliate_url": "https://link.coupang.com/a/jElFVMBkmi"
+        },
+        {
+          "productId": 8391768862,
+          "name": "하루온팩 30팩",
+          "price": 13500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8391768862.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8391768862",
+          "affiliate_url": "https://link.coupang.com/a/jElF1QQMRo"
+        },
+        {
+          "productId": 35338812,
+          "name": "레츠고  붙이는 핫팩",
+          "price": 14200,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/35338812.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/35338812",
+          "affiliate_url": "https://link.coupang.com/a/jElF5vQJfE"
+        }
+      ]
+    },
+    "창문 결로방지 시트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8523202188,
+          "name": "원데이홈 열반사단열재 은박단열재 보온재 온도리 접착식 창문 바닥 결로방지, 1mx10m",
+          "price": 41000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8523202188.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8523202188",
+          "affiliate_url": "https://link.coupang.com/a/jElGqLGrTh"
+        },
+        {
+          "productId": 9870412128,
+          "name": "단열 에어캡 10m 한파 대비 창문 뽁뽁이 결로방지 방풍 시트 보온 난방 외풍차단, 1개",
+          "price": 9800,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9870412128.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9870412128",
+          "affiliate_url": "https://link.coupang.com/a/jElGBSo9JI"
+        },
+        {
+          "productId": 9845317179,
+          "name": "YSHI결로테이프 2개세트 창문 유리 결로시트 곰팡이방지 결로대책 흡수테이프 붙이기만 하면 됨 가위 미포함, 2개",
+          "price": 18550,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9845317179.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9845317179",
+          "affiliate_url": "https://link.coupang.com/a/jElGHolXbw"
+        },
+        {
+          "productId": 9209186888,
+          "name": "플러스라인 결로수분흡수쿠션 2세대 수분직접흡수 결로현상방지 탈취 곰팡이방지 베란다 유리 창문 습기 물기 흡습 방습  실리카겔",
+          "price": 12900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9209186888.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9209186888",
+          "affiliate_url": "https://link.coupang.com/a/jElGNGX2XY"
+        },
+        {
+          "productId": 8599839412,
+          "name": "코멧 결로방지 물흡수 테이프 5cm x 5m",
+          "price": 5790,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8599839412.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8599839412",
+          "affiliate_url": "https://link.coupang.com/a/jElGVVT056"
+        },
+        {
+          "productId": 9227378967,
+          "name": "ZOZI 쉽게붙이는 곰팡이 습기방지 단열벽지",
+          "price": 8900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9227378967.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9227378967",
+          "affiliate_url": "https://link.coupang.com/a/jElG3YpqZE"
+        },
+        {
+          "productId": 9427598417,
+          "name": "ROYAI ONE 초강력 방수 부틸 테이프 접착 보수 테이프",
+          "price": 6500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9427598417.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9427598417",
+          "affiliate_url": "https://link.coupang.com/a/jElHbLTtaS"
+        }
+      ]
+    },
+    "옷장 제습제": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6673431100,
+          "name": "물먹는뽀송 매일매일이 뽀송한 스탠드형 제습제 빅 본품, 250g, 60개",
+          "price": 80700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/6673431100.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6673431100",
+          "affiliate_url": "https://link.coupang.com/a/jElHqqvsxo"
+        },
+        {
+          "productId": 8721919917,
+          "name": "습기제거제 블랙체리향, 27개, 280g",
+          "price": 25910,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8721919917.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8721919917",
+          "affiliate_url": "https://link.coupang.com/a/jElHtX1Zf2"
+        },
+        {
+          "productId": 6386250671,
+          "name": "물먹는뽀송 옷걸이형 제습제 본품, 200g, 50개",
+          "price": 58500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6386250671.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6386250671",
+          "affiliate_url": "https://link.coupang.com/a/jElHx1yDiS"
+        },
+        {
+          "productId": 2788452,
+          "name": "물먹는하마 습기제거제 옷장용",
+          "price": 11960,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/2788452.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2788452",
+          "affiliate_url": "https://link.coupang.com/a/jElHCQHNBc"
+        },
+        {
+          "productId": 7042979309,
+          "name": "스카트 사계절 습기제거제 옷장 쏙 본품 10P",
+          "price": 6480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7042979309.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7042979309",
+          "affiliate_url": "https://link.coupang.com/a/jElHIsssJU"
+        },
+        {
+          "productId": 9443235838,
+          "name": "리퀴드 물먹는 옷장 습기 제습제",
+          "price": 7900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9443235838.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9443235838",
+          "affiliate_url": "https://link.coupang.com/a/jElHN0JQIu"
+        }
+      ]
+    },
+    "디지털 온습도계": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9018761962,
+          "name": "브루마 온습도계 BT11 + 건전지, 화이트, 1개",
+          "price": 7110,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9018761962.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9018761962",
+          "affiliate_url": "https://link.coupang.com/a/jElH15T1CC"
+        },
+        {
+          "productId": 9642046260,
+          "name": "아이리버 디지털 미니 온습도계 ITH-100, 1개, ITH-100, 화이트",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9642046260.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9642046260",
+          "affiliate_url": "https://link.coupang.com/a/jElH5DjXau"
+        },
+        {
+          "productId": 8940203972,
+          "name": "AND 디지털 온습도계 AD56B 정확한 스마트 온도습도계 벽걸이 신생아 아기 온도계습도계, 화이트, 1개",
+          "price": 26630,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8940203972.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8940203972",
+          "affiliate_url": "https://link.coupang.com/a/jElIfTRzWK"
+        },
+        {
+          "productId": 72986941,
+          "name": "카스 디지털 온습도계 T023",
+          "price": 9870,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/72986941.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/72986941",
+          "affiliate_url": "https://link.coupang.com/a/jElIjoI7j2"
+        },
+        {
+          "productId": 7863265788,
+          "name": "카스 백라이트 초정밀 디지털 온습도계 T035",
+          "price": 22000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/7863265788.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7863265788",
+          "affiliate_url": "https://link.coupang.com/a/jElIm2Mp2a"
+        },
+        {
+          "productId": 9524923005,
+          "name": "3in1 온습도계 초정밀 디지털 미니 온도계 습도계",
+          "price": 4410,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9524923005.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9524923005",
+          "affiliate_url": "https://link.coupang.com/a/jElIsFlPLo"
+        },
+        {
+          "productId": 9824214426,
+          "name": "휴비딕 디지털 온습도계 실내 미니 신생아",
+          "price": 5900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9824214426.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9824214426",
+          "affiliate_url": "https://link.coupang.com/a/jElIAApSM0"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
