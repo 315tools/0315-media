@@ -1,0 +1,530 @@
+{
+  "searches": {
+    "즉석 단팥죽": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9456303413,
+          "name": "다림죽 국내산 우리단팥죽, 500g, 10개",
+          "price": 39920,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9456303413.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9456303413",
+          "affiliate_url": "https://link.coupang.com/a/jF0BSaV1si"
+        },
+        {
+          "productId": 7458528018,
+          "name": "[본죽] 냉장 통단팥죽 270g 6+1컵, 270g, 7개",
+          "price": 24950,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7458528018.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7458528018",
+          "affiliate_url": "https://link.coupang.com/a/jF0BXpjJDM"
+        },
+        {
+          "productId": 7771853074,
+          "name": "본죽 냉장죽 8종세트(전복, 소고기, 보양삼계, 누룽지닭죽, 야채, 통단팥, 단호박, 소고기버섯) (총), 270g, 16개",
+          "price": 49990,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7771853074.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7771853074",
+          "affiliate_url": "https://link.coupang.com/a/jF0B7o61Ke"
+        },
+        {
+          "productId": 8616954548,
+          "name": "동원 양반죽 간편식 7종 14개 전복죽+단호박죽+쇠고기죽+야채죽+밤단팥죽+누룽지닭죽+참치죽, 4.004kg, 1세트",
+          "price": 36800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8616954548.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8616954548",
+          "affiliate_url": "https://link.coupang.com/a/jF0CbePVAG"
+        },
+        {
+          "productId": 7510858809,
+          "name": "양반 밤단팥죽",
+          "price": 2500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7510858809.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7510858809",
+          "affiliate_url": "https://link.coupang.com/a/jF0Cl2ACAu"
+        },
+        {
+          "productId": 3558418,
+          "name": "오뚜기 통단팥죽 상온",
+          "price": 4320,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/3558418.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/3558418",
+          "affiliate_url": "https://link.coupang.com/a/jF0CAUGo2u"
+        },
+        {
+          "productId": 6885558395,
+          "name": "양반 밤단팥죽",
+          "price": 6330,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/6885558395.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6885558395",
+          "affiliate_url": "https://link.coupang.com/a/jF0CEREeia"
+        }
+      ]
+    },
+    "팥시루떡": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8048794416,
+          "name": "잇츠떡 팥카스테라설기 백설기 팥시루떡 떡주문 냉동 개별포장 어르신간식, 10개, 80g",
+          "price": 14800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8048794416.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8048794416",
+          "affiliate_url": "https://link.coupang.com/a/jF0C5iK4ui"
+        },
+        {
+          "productId": 9793858985,
+          "name": "대대손떡 100%국내산 팥 저당 팥시루떡 완두&호두 조합 식사대용 개별포장떡, 1개, 1kg",
+          "price": 24900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9793858985.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9793858985",
+          "affiliate_url": "https://link.coupang.com/a/jF0DcHKrOC"
+        },
+        {
+          "productId": 5142131372,
+          "name": "수원떡비 [전국배송] 식사대용떡 미니시루떡 개별포장 10개, 10개, 110g",
+          "price": 17000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/5142131372.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5142131372",
+          "affiliate_url": "https://link.coupang.com/a/jF0Dj7HdHU"
+        },
+        {
+          "productId": 7710901750,
+          "name": "무팥시루떡은 먹어보았니 개별포장 식사대용 농사지어 쪄낸 떡1.4kg, 1.4kg, 1개",
+          "price": 18000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7710901750.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7710901750",
+          "affiliate_url": "https://link.coupang.com/a/jF0DynkvCK"
+        },
+        {
+          "productId": 9878356677,
+          "name": "팥시루떡 100% 국산쌀 시루떡 개별포장(구매 판매 1위 도전)",
+          "price": 25140,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9878356677.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9878356677",
+          "affiliate_url": "https://link.coupang.com/a/jF0DFoNdXo"
+        },
+        {
+          "productId": 9745391108,
+          "name": "거북당 100%국산 팥 사용 찰팥시루 팥찰떡 팥찰편 개업떡 이사떡 고사떡 오픈떡 3켜 제사편 사이즈, 개별포장 가능",
+          "price": 22900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9745391108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9745391108",
+          "affiliate_url": "https://link.coupang.com/a/jF0DMJMaE8"
+        },
+        {
+          "productId": 8273036053,
+          "name": "농가살리기 30년 전통 통팥호박찰시루떡",
+          "price": 13020,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8273036053.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8273036053",
+          "affiliate_url": "https://link.coupang.com/a/jF0DYA8fvw"
+        }
+      ]
+    },
+    "연양갱": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9335368578,
+          "name": "해태 연양갱 55g",
+          "price": 21300.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9335368578.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9335368578",
+          "affiliate_url": "https://link.coupang.com/a/jF0EgpZEVo"
+        },
+        {
+          "productId": 8288951789,
+          "name": "크라운 팥 연양갱50g x 20개 영양간식,밤양갱, 60개, 50g",
+          "price": 34500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8288951789.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8288951789",
+          "affiliate_url": "https://link.coupang.com/a/jF0EnBOS5Y"
+        },
+        {
+          "productId": 8243621586,
+          "name": "크라운 밤양갱+팥양갱, 500g, 1개",
+          "price": 7260,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8243621586.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8243621586",
+          "affiliate_url": "https://link.coupang.com/a/jF0Ev3JfxI"
+        },
+        {
+          "productId": 9568022077,
+          "name": "300년 전통 일본 직수입 수제 고급 이와야도 양갱, 140g, 1개",
+          "price": 9990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9568022077.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9568022077",
+          "affiliate_url": "https://link.coupang.com/a/jF0EF4p8IS"
+        },
+        {
+          "productId": 9670814328,
+          "name": "일본 직수입 300년 전통 이와야도 한입양갱 6종, 210g, 1개",
+          "price": 19990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9670814328.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9670814328",
+          "affiliate_url": "https://link.coupang.com/a/jF0EObGWlg"
+        },
+        {
+          "productId": 8243615531,
+          "name": "해태제과 연양갱",
+          "price": 10060,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8243615531.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8243615531",
+          "affiliate_url": "https://link.coupang.com/a/jF0EUdZfJA"
+        },
+        {
+          "productId": 9732674900,
+          "name": "맛있는 연양갱 대용량 미니 양갱 100개(개별포장) 옛날 간식",
+          "price": 13950,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9732674900.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9732674900",
+          "affiliate_url": "https://link.coupang.com/a/jF0E0Nv4QS"
+        }
+      ]
+    },
+    "생딸기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7708594893,
+          "name": "설향 딸기 대과",
+          "price": 9990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7708594893.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7708594893",
+          "affiliate_url": "https://link.coupang.com/a/jF0FgcLrdk"
+        },
+        {
+          "productId": 9874181084,
+          "name": "[매일새벽수확] 딸기구매1위 설향 딸기 생딸기 대과 고당도 설향딸기 달콤한, 1박스, 500g 내외 (데코용 실속)",
+          "price": 25900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9874181084.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9874181084",
+          "affiliate_url": "https://link.coupang.com/a/jF0Fnk0tRQ"
+        },
+        {
+          "productId": 9834351324,
+          "name": "달콤팜 딸기 설향딸기, 1개, 중 700g(20~35과)",
+          "price": 19800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9834351324.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9834351324",
+          "affiliate_url": "https://link.coupang.com/a/jF0FvTOm6u"
+        },
+        {
+          "productId": 9867450664,
+          "name": "[제철특가] 초고당도 당일수확 설향딸기 당도선별 산지직송, 1세트, 350g한입과",
+          "price": 14950,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9867450664.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9867450664",
+          "affiliate_url": "https://link.coupang.com/a/jF0FGQBShw"
+        },
+        {
+          "productId": 9212258255,
+          "name": "딸기 설향 선별 신선과일 제철농산물, 1박스, 500g(설향딸기 4X5사이즈 중)",
+          "price": 17900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9212258255.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9212258255",
+          "affiliate_url": "https://link.coupang.com/a/jF0FNjI7Sm"
+        },
+        {
+          "productId": 9863700888,
+          "name": "[새벽수확] 무농약 프리미엄 설향딸기 생딸기",
+          "price": 21800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9863700888.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9863700888",
+          "affiliate_url": "https://link.coupang.com/a/jF0FUzMice"
+        },
+        {
+          "productId": 8785655895,
+          "name": "설향 딸기 중과",
+          "price": 9490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8785655895.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8785655895",
+          "affiliate_url": "https://link.coupang.com/a/jF0F0SMAhw"
+        },
+        {
+          "productId": 9851039756,
+          "name": "[산지직송] 한정수량 고당도 논산 설향 생딸기",
+          "price": 30900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9851039756.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9851039756",
+          "affiliate_url": "https://link.coupang.com/a/jF0F76p0pg"
+        }
+      ]
+    },
+    "연유 튜브": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 5446188,
+          "name": "서울우유 연유 튜브형",
+          "price": 6670,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/5446188.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5446188",
+          "affiliate_url": "https://link.coupang.com/a/jF0GnErzCC"
+        },
+        {
+          "productId": 6223698135,
+          "name": "설빙 순연유소스(10개입) x2박스, 250g, 2개",
+          "price": 8870,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/6223698135.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6223698135",
+          "affiliate_url": "https://link.coupang.com/a/jF0GuLPOSW"
+        },
+        {
+          "productId": 49569,
+          "name": "서강 크리밀 연유, 500g, 8개",
+          "price": 27370,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/49569.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/49569",
+          "affiliate_url": "https://link.coupang.com/a/jF0GywOHbE"
+        },
+        {
+          "productId": 150394496,
+          "name": "삼립)순우유연유요팡, 80g, 6개",
+          "price": 10990,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/150394496.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/150394496",
+          "affiliate_url": "https://link.coupang.com/a/jF0GLMQ1Su"
+        },
+        {
+          "productId": 8312789832,
+          "name": "(서울우유) 연유 200g 튜브형",
+          "price": 3300.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8312789832.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8312789832",
+          "affiliate_url": "https://link.coupang.com/a/jF0GQeOVNs"
+        },
+        {
+          "productId": 6137287622,
+          "name": "서울우유 연유",
+          "price": 3970,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6137287622.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6137287622",
+          "affiliate_url": "https://link.coupang.com/a/jF0GT52YXA"
+        },
+        {
+          "productId": 7158379673,
+          "name": "베트남 연유 튜브 비나밀크 옹토 연유165G Ong Tho",
+          "price": 18400.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/7158379673.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7158379673",
+          "affiliate_url": "https://link.coupang.com/a/jF0GYbOnfg"
+        },
+        {
+          "productId": 8518158259,
+          "name": "곰곰 슈가파우더",
+          "price": 3290,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8518158259.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8518158259",
+          "affiliate_url": "https://link.coupang.com/a/jF0G5jsaPY"
+        }
+      ]
+    },
+    "동물성 휘핑크림": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7273755517,
+          "name": "프레지던트 휘핑크림 35% 1L 동물성 (아이스박스 무료) 프레지덩",
+          "price": 11360,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7273755517.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7273755517",
+          "affiliate_url": "https://link.coupang.com/a/jF0HmTJrrM"
+        },
+        {
+          "productId": 5803499574,
+          "name": "서강 라미스 휘핑크림, 1L, 2개",
+          "price": 9230,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/5803499574.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5803499574",
+          "affiliate_url": "https://link.coupang.com/a/jF0HsU5NMy"
+        },
+        {
+          "productId": 9757973043,
+          "name": "앵클리 휘핑크림 1L, 2개 보냉포장 무가당 동물성 생크림, 2개, 1L",
+          "price": 26400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9757973043.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9757973043",
+          "affiliate_url": "https://link.coupang.com/a/jF0HDcy4rc"
+        },
+        {
+          "productId": 5803499619,
+          "name": "서강 카우밀, 1L, 2개",
+          "price": 10400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/5803499619.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5803499619",
+          "affiliate_url": "https://link.coupang.com/a/jF0HKfg5D2"
+        },
+        {
+          "productId": 9738757702,
+          "name": "밀락골드 휘핑크림 스프레이 250g, 1개, 250g",
+          "price": 4040,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9738757702.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9738757702",
+          "affiliate_url": "https://link.coupang.com/a/jF0HVpNbl6"
+        },
+        {
+          "productId": 205405469,
+          "name": "서울우유 신선한크림으로 만든 휘핑크림",
+          "price": 10480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/205405469.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/205405469",
+          "affiliate_url": "https://link.coupang.com/a/jF0H1vjGlU"
+        },
+        {
+          "productId": 7324647681,
+          "name": "[로켓프레시] 올덴버거 휘핑크림",
+          "price": 30200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/7324647681.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7324647681",
+          "affiliate_url": "https://link.coupang.com/a/jF0H7J66lU"
+        },
+        {
+          "productId": 5643862234,
+          "name": "서울우유 동물성 생크림 500g",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/5643862234.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5643862234",
+          "affiliate_url": "https://link.coupang.com/a/jF0IjPzX2a"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
