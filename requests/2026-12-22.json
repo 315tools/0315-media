@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "즉석 단팥죽", "limit": 8},
-  {"key": "A", "keyword": "팥시루떡", "limit": 8},
-  {"key": "A", "keyword": "연양갱", "limit": 8},
-  {"key": "A", "keyword": "생딸기", "limit": 8},
-  {"key": "A", "keyword": "연유 튜브", "limit": 8},
-  {"key": "A", "keyword": "동물성 휘핑크림", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "즉석 단팥죽",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "팥시루떡",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "연양갱",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "생딸기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "연유 튜브",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "동물성 휘핑크림",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7458528018"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8273036053"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8243615531"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7708594893"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6137287622"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/205405469"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7458528018"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7708594893"
+  }
  ]
 }
