@@ -5,7 +5,7 @@ on:
   schedule:
     - cron: "0 23 * * 0"   # 매주 월요일 08:00 KST
   push:
-    paths: [".github/workflows/check.yml", "scripts/check_accounts.py"]
+    paths: [".github/workflows/check.yml", "scripts/check_accounts.py", "scripts/audit.py"]
 
 permissions:
   contents: write
@@ -27,7 +27,7 @@ jobs:
           IG_USER_ID_ZZAL: ${{ secrets.IG_USER_ID_ZZAL }}
           IG_TOKEN_PICK: ${{ secrets.IG_TOKEN_PICK }}
           IG_USER_ID_PICK: ${{ secrets.IG_USER_ID_PICK }}
-        run: python check_accounts.py
+        run: python check_accounts.py; python audit.py
       - if: always()
         run: |
           git config user.name "0315-media bot"
