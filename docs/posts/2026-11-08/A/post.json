@@ -7,19 +7,22 @@
       "no": 1,
       "name": "이지유 2세대 도시형 원터치 경량 아이젠 10핀 (파우치 포함)",
       "coupang_url": "https://www.coupang.com/vp/products/9288511975",
-      "affiliate_url": "https://link.coupang.com/a/iuYSIFOCeO"
+      "affiliate_url": "https://link.coupang.com/a/iuYSIFOCeO",
+      "code": "0100"
     },
     {
       "no": 2,
       "name": "오브린 극세사 대형 김서림방지 안경닦이 10p",
       "coupang_url": "https://www.coupang.com/vp/products/9616489040",
-      "affiliate_url": "https://link.coupang.com/a/iuYSKiAdpI"
+      "affiliate_url": "https://link.coupang.com/a/iuYSKiAdpI",
+      "code": "0101"
     },
     {
       "no": 3,
       "name": "윤이네 털 장갑형 성에제거기 스크래퍼",
       "coupang_url": "https://www.coupang.com/vp/products/8189924302",
-      "affiliate_url": "https://link.coupang.com/a/iuYSLLHsaq"
+      "affiliate_url": "https://link.coupang.com/a/iuYSLLHsaq",
+      "code": "0102"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-08T14:24:03+09:00"
+    "media_id": "18231350551335625",
+    "published_at": "2026-11-08T03:23:28+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

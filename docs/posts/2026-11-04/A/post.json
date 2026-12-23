@@ -7,19 +7,22 @@
       "no": 1,
       "name": "LOMESO 자동 디스펜서 젤/거품 420ml 충전식",
       "coupang_url": "https://www.coupang.com/vp/products/9640305791",
-      "affiliate_url": "https://link.coupang.com/a/ioljbWRiBo"
+      "affiliate_url": "https://link.coupang.com/a/ioljbWRiBo",
+      "code": "0076"
     },
     {
       "no": 2,
       "name": "투비뉴 휴대용 UVC LED 무선 칫솔살균기 TO-TB25",
       "coupang_url": "https://www.coupang.com/vp/products/9668475716",
-      "affiliate_url": "https://link.coupang.com/a/ioljd7vNyS"
+      "affiliate_url": "https://link.coupang.com/a/ioljd7vNyS",
+      "code": "0077"
     },
     {
       "no": 3,
       "name": "플르부아 그린 플로럴 하트 키링 새니타이저",
       "coupang_url": "https://www.coupang.com/vp/products/9640148209",
-      "affiliate_url": "https://link.coupang.com/a/ioljfqG4Ll"
+      "affiliate_url": "https://link.coupang.com/a/ioljfqG4Ll",
+      "code": "0078"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-04T14:56:46+09:00"
+    "media_id": "18029047574861589",
+    "published_at": "2026-11-04T03:50:32+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

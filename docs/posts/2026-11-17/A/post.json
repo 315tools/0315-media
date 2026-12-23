@@ -7,19 +7,22 @@
       "no": 1,
       "name": "산지직송 고당도 가정용 부사 사과 5kg",
       "coupang_url": "https://www.coupang.com/vp/products/9795359305",
-      "affiliate_url": "https://link.coupang.com/a/iJU3NE3RrU"
+      "affiliate_url": "https://link.coupang.com/a/iJU3NE3RrU",
+      "code": "0154"
     },
     {
       "no": 2,
       "name": "고당도 선별 제주 노지 감귤 5kg",
       "coupang_url": "https://www.coupang.com/vp/products/9750353182",
-      "affiliate_url": "https://link.coupang.com/a/iJU3PMaauO"
+      "affiliate_url": "https://link.coupang.com/a/iJU3PMaauO",
+      "code": "0155"
     },
     {
       "no": 3,
       "name": "꼼꼼선별 국산 진영 단감 중대과 5kg",
       "coupang_url": "https://www.coupang.com/vp/products/9805900315",
-      "affiliate_url": "https://link.coupang.com/a/iJU3R1KnzU"
+      "affiliate_url": "https://link.coupang.com/a/iJU3R1KnzU",
+      "code": "0156"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-18T09:16:54+09:00"
+    "media_id": "18656932357043135",
+    "published_at": "2026-11-17T08:24:57+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

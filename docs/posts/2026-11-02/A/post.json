@@ -7,19 +7,22 @@
       "no": 1,
       "name": "아텍스 실리콘 문풍지 테이프 45mm x 5m",
       "coupang_url": "https://www.coupang.com/vp/products/9287063502",
-      "affiliate_url": "https://link.coupang.com/a/ik1D38EkeW"
+      "affiliate_url": "https://link.coupang.com/a/ik1D38EkeW",
+      "code": "0003"
     },
     {
       "no": 2,
       "name": "뽁순이 3중 뽁뽁이 단열에어캡",
       "coupang_url": "https://www.coupang.com/vp/products/34357682",
-      "affiliate_url": "https://link.coupang.com/a/ik1D5t6otU"
+      "affiliate_url": "https://link.coupang.com/a/ik1D5t6otU",
+      "code": "0065"
     },
     {
       "no": 3,
       "name": "마지온 틈새차단 현관문 창문 고무 패킹 6M",
       "coupang_url": "https://www.coupang.com/vp/products/9243340974",
-      "affiliate_url": "https://link.coupang.com/a/ik1D6HFdwi"
+      "affiliate_url": "https://link.coupang.com/a/ik1D6HFdwi",
+      "code": "0066"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-02T15:00:05+09:00"
+    "media_id": "18672749335045719",
+    "published_at": "2026-11-02T03:53:17+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

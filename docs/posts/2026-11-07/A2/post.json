@@ -7,19 +7,22 @@
       "no": 1,
       "name": "한일의료기 탄소열선 고급 전기요 HL-D205",
       "coupang_url": "https://www.coupang.com/vp/products/9150828084",
-      "affiliate_url": "https://link.coupang.com/a/itjUSUPnWu"
+      "affiliate_url": "https://link.coupang.com/a/itjUSUPnWu",
+      "code": "0097"
     },
     {
       "no": 2,
       "name": "신일 원적외선 카본히터 4단 SEH-PC260PW",
       "coupang_url": "https://www.coupang.com/vp/products/335473675",
-      "affiliate_url": "https://link.coupang.com/a/itjUUIOAsC"
+      "affiliate_url": "https://link.coupang.com/a/itjUUIOAsC",
+      "code": "0098"
     },
     {
       "no": 3,
       "name": "니코 미니 오일 라디에이터 WH-M07",
       "coupang_url": "https://www.coupang.com/vp/products/1195421",
-      "affiliate_url": "https://link.coupang.com/a/itjUWBB4Mu"
+      "affiliate_url": "https://link.coupang.com/a/itjUWBB4Mu",
+      "code": "0099"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-07T20:35:47+09:00"
+    "media_id": "18182009374434114",
+    "published_at": "2026-11-07T09:44:51+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

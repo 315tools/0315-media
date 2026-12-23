@@ -22,11 +22,13 @@ def main() -> int:
     now = now_kst()
     best = None
     for _, post in iter_posts():
-        if post.get("status") in ("published", "hold") or post.get("attempts", 0) >= MAX_ATTEMPTS:
+        if post.get("status") in ("published", "hold", "missed") or post.get("attempts", 0) >= MAX_ATTEMPTS:
             continue
         if missing_links(post):
             continue
         sec = (publish_time(post, cfg) - now).total_seconds()
+        if -4 * 3600 < sec <= 0:
+            sec = 900  # 시간이 지났는데 아직 못 올린 글: 15분 뒤 다시 시도
         if 0 < sec <= HORIZON and (best is None or sec < best):
             best = sec
     print(int(min(best + 30, MAX_WAIT)) if best else 0)  # 30초 여유

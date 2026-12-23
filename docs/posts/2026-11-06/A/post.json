@@ -7,19 +7,22 @@
       "no": 1,
       "name": "폰타나 컵수프 머쉬룸·콘·브로콜리·어니언 각 2p",
       "coupang_url": "https://www.coupang.com/vp/products/8169306605",
-      "affiliate_url": "https://link.coupang.com/a/irFcsTbijQ"
+      "affiliate_url": "https://link.coupang.com/a/irFcsTbijQ",
+      "code": "0088"
     },
     {
       "no": 2,
       "name": "오뚜기 옛날 구수한 누룽지 컵형",
       "coupang_url": "https://www.coupang.com/vp/products/8989662831",
-      "affiliate_url": "https://link.coupang.com/a/irFcuyxRu0"
+      "affiliate_url": "https://link.coupang.com/a/irFcuyxRu0",
+      "code": "0089"
     },
     {
       "no": 3,
       "name": "동원 양반죽 간편식 파우치 6종",
       "coupang_url": "https://www.coupang.com/vp/products/8616947721",
-      "affiliate_url": "https://link.coupang.com/a/irFcwbP46m"
+      "affiliate_url": "https://link.coupang.com/a/irFcwbP46m",
+      "code": "0090"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-06T14:56:39+09:00"
+    "media_id": "17985406295897829",
+    "published_at": "2026-11-06T03:51:25+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

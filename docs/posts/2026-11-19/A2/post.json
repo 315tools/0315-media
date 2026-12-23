@@ -7,19 +7,22 @@
       "no": 1,
       "name": "에버리즈 미끄럼방지 도시형 아이젠 2+2",
       "coupang_url": "https://www.coupang.com/vp/products/9145443723",
-      "affiliate_url": "https://link.coupang.com/a/iNe6ptLlzE"
+      "affiliate_url": "https://link.coupang.com/a/iNe6ptLlzE",
+      "code": "0169"
     },
     {
       "no": 2,
       "name": "고릴라몰 미끄럼방지 신발 방수 커버",
       "coupang_url": "https://www.coupang.com/vp/products/9016200408",
-      "affiliate_url": "https://link.coupang.com/a/iNe6rgT4WO"
+      "affiliate_url": "https://link.coupang.com/a/iNe6rgT4WO",
+      "code": "0170"
     },
     {
       "no": 3,
       "name": "접이식 경량 눈삽 제설도구",
       "coupang_url": "https://www.coupang.com/vp/products/9576518715",
-      "affiliate_url": "https://link.coupang.com/a/iNe6sPab2y"
+      "affiliate_url": "https://link.coupang.com/a/iNe6sPab2y",
+      "code": "0171"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-20T09:19:38+09:00"
+    "media_id": "18146269435611168",
+    "published_at": "2026-11-19T16:46:32+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

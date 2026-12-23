@@ -7,19 +7,22 @@
       "no": 1,
       "name": "삼립 단팥호빵 10봉",
       "coupang_url": "https://www.coupang.com/vp/products/7165408021",
-      "affiliate_url": "https://link.coupang.com/a/if2QXT8ac0"
+      "affiliate_url": "https://link.coupang.com/a/if2QXT8ac0",
+      "code": "0046"
     },
     {
       "no": 2,
       "name": "가든클래식스 고구마공장 아이스 군고구마 1kg (냉동)",
       "coupang_url": "https://www.coupang.com/vp/products/7308154285",
-      "affiliate_url": "https://link.coupang.com/a/if2NHm6Mua"
+      "affiliate_url": "https://link.coupang.com/a/if2NHm6Mua",
+      "code": "0047"
     },
     {
       "no": 3,
       "name": "삼진어묵 오동통 모듬어묵 + 스프",
       "coupang_url": "https://www.coupang.com/vp/products/7324843040",
-      "affiliate_url": "https://link.coupang.com/a/if2NJ8mCKy"
+      "affiliate_url": "https://link.coupang.com/a/if2NJ8mCKy",
+      "code": "0048"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-10-30T14:43:00+09:00"
+    "media_id": "18229450489330504",
+    "published_at": "2026-10-30T03:44:51+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

@@ -7,19 +7,22 @@
       "no": 1,
       "name": "신일 가열식 가습기",
       "coupang_url": "https://www.coupang.com/vp/products/9136176625",
-      "affiliate_url": "https://link.coupang.com/a/itjUNjf0Sa"
+      "affiliate_url": "https://link.coupang.com/a/itjUNjf0Sa",
+      "code": "0094"
     },
     {
       "no": 2,
       "name": "블랙앤데커 무드등 대용량 듀얼 초음파 가습기 5L",
       "coupang_url": "https://www.coupang.com/vp/products/8457552215",
-      "affiliate_url": "https://link.coupang.com/a/itjUOVaOES"
+      "affiliate_url": "https://link.coupang.com/a/itjUOVaOES",
+      "code": "0095"
     },
     {
       "no": 3,
       "name": "에어보나 자동습도조절 복합식 가습기 5L",
       "coupang_url": "https://www.coupang.com/vp/products/8389642536",
-      "affiliate_url": "https://link.coupang.com/a/itjURyDDr2"
+      "affiliate_url": "https://link.coupang.com/a/itjURyDDr2",
+      "code": "0096"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-07T14:45:50+09:00"
+    "media_id": "18149737996604760",
+    "published_at": "2026-11-07T03:47:21+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

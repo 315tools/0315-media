@@ -7,19 +7,22 @@
       "no": 1,
       "name": "헬로앤코 무봉제 다용도 김장매트",
       "coupang_url": "https://www.coupang.com/vp/products/8429418365",
-      "affiliate_url": "https://link.coupang.com/a/iGBfFirsl2"
+      "affiliate_url": "https://link.coupang.com/a/iGBfFirsl2",
+      "code": "0145"
     },
     {
       "no": 2,
       "name": "쿠팸-M2 무선 전동 마늘 다지기 350ml",
       "coupang_url": "https://www.coupang.com/vp/products/8512946878",
-      "affiliate_url": "https://link.coupang.com/a/iGBfGE2UU0"
+      "affiliate_url": "https://link.coupang.com/a/iGBfGE2UU0",
+      "code": "0146"
     },
     {
       "no": 3,
       "name": "살리미템 김장용 긴 위생장갑 60cm",
       "coupang_url": "https://www.coupang.com/vp/products/8326356395",
-      "affiliate_url": "https://link.coupang.com/a/iGBfIbNpVk"
+      "affiliate_url": "https://link.coupang.com/a/iGBfIbNpVk",
+      "code": "0147"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-16T08:55:58+09:00"
+    "media_id": "17920180764531399",
+    "published_at": "2026-11-15T14:16:32+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

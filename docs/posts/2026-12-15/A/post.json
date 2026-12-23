@@ -7,19 +7,22 @@
       "no": 1,
       "name": "본가 안흥찐빵 2봉 20입 1kg",
       "coupang_url": "https://www.coupang.com/vp/products/5498846415",
-      "affiliate_url": "https://link.coupang.com/a/jun9klOQIS"
+      "affiliate_url": "https://link.coupang.com/a/jun9klOQIS",
+      "code": "0175"
     },
     {
       "no": 2,
       "name": "가든클래식스 고구마공장 아이스 군고구마 (냉동) 1kg",
       "coupang_url": "https://www.coupang.com/vp/products/7308154285",
-      "affiliate_url": "https://link.coupang.com/a/jun92OsCFE"
+      "affiliate_url": "https://link.coupang.com/a/jun92OsCFE",
+      "code": "0047"
     },
     {
       "no": 3,
       "name": "백설 찹쌀 호떡믹스",
       "coupang_url": "https://www.coupang.com/vp/products/8636235689",
-      "affiliate_url": "https://link.coupang.com/a/juobdQ21QW"
+      "affiliate_url": "https://link.coupang.com/a/juobdQ21QW",
+      "code": "0324"
     }
   ],
   "channel": "A",

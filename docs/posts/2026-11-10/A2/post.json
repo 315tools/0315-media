@@ -7,19 +7,22 @@
       "no": 1,
       "name": "농협식품 통가래떡",
       "coupang_url": "https://www.coupang.com/vp/products/8771531346",
-      "affiliate_url": "https://link.coupang.com/a/iyiQYFLf1o"
+      "affiliate_url": "https://link.coupang.com/a/iyiQYFLf1o",
+      "code": "0115"
     },
     {
       "no": 2,
       "name": "청정원 조청쌀엿",
       "coupang_url": "https://www.coupang.com/vp/products/8202492933",
-      "affiliate_url": "https://link.coupang.com/a/iyiQ0oL13I"
+      "affiliate_url": "https://link.coupang.com/a/iyiQ0oL13I",
+      "code": "0116"
     },
     {
       "no": 3,
       "name": "미정당 가래떡 쌀떡볶이 (냉동)",
       "coupang_url": "https://www.coupang.com/vp/products/9580732566",
-      "affiliate_url": "https://link.coupang.com/a/iyiQ1YFwR2"
+      "affiliate_url": "https://link.coupang.com/a/iyiQ1YFwR2",
+      "code": "0117"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-10T20:49:37+09:00"
+    "media_id": "18119575019277938",
+    "published_at": "2026-11-10T09:54:37+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

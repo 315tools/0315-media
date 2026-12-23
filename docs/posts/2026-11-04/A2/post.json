@@ -7,19 +7,22 @@
       "no": 1,
       "name": "모란카노 마그네틱 듀얼 손난로 6000mAh",
       "coupang_url": "https://www.coupang.com/vp/products/9207288847",
-      "affiliate_url": "https://link.coupang.com/a/ioljgOY8iW"
+      "affiliate_url": "https://link.coupang.com/a/ioljgOY8iW",
+      "code": "0079"
     },
     {
       "no": 2,
       "name": "스토렐라 곰발바닥 USB 발열쿠션 발난로",
       "coupang_url": "https://www.coupang.com/vp/products/9063031376",
-      "affiliate_url": "https://link.coupang.com/a/ioljh518YS"
+      "affiliate_url": "https://link.coupang.com/a/ioljh518YS",
+      "code": "0080"
     },
     {
       "no": 3,
       "name": "USB 발열목도리 충전식 온열 넥워머",
       "coupang_url": "https://www.coupang.com/vp/products/9306852022",
-      "affiliate_url": "https://link.coupang.com/a/ioljlmZkY0"
+      "affiliate_url": "https://link.coupang.com/a/ioljlmZkY0",
+      "code": "0081"
     }
   ],
   "channel": "A",
@@ -31,9 +34,11 @@
     "04.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-04T22:43:33+09:00"
+    "media_id": "18099231332352518",
+    "published_at": "2026-11-04T09:58:58+0000",
+    "copies": 4,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

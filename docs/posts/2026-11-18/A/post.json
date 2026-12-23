@@ -7,19 +7,22 @@
       "no": 1,
       "name": "지빈 남녀공용 방한 끈없는 귀덮개",
       "coupang_url": "https://www.coupang.com/vp/products/8409328867",
-      "affiliate_url": "https://link.coupang.com/a/iLzXMRDN4m"
+      "affiliate_url": "https://link.coupang.com/a/iLzXMRDN4m",
+      "code": "0160"
     },
     {
       "no": 2,
       "name": "몬타라 두꺼운 기모 넥워머",
       "coupang_url": "https://www.coupang.com/vp/products/8354669597",
-      "affiliate_url": "https://link.coupang.com/a/iLzXOi1l2O"
+      "affiliate_url": "https://link.coupang.com/a/iLzXOi1l2O",
+      "code": "0161"
     },
     {
       "no": 3,
       "name": "윈터블락 기모 스마트폰 터치 방한 장갑",
       "coupang_url": "https://www.coupang.com/vp/products/9739268745",
-      "affiliate_url": "https://link.coupang.com/a/iLzXPH0pBQ"
+      "affiliate_url": "https://link.coupang.com/a/iLzXPH0pBQ",
+      "code": "0162"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-19T08:34:20+09:00"
+    "media_id": "18129065560858435",
+    "published_at": "2026-11-18T08:26:41+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

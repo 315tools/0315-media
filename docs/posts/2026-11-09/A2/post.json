@@ -7,19 +7,22 @@
       "no": 1,
       "name": "아이푸룸 국내생산 창문 단열필름 (결로방지)",
       "coupang_url": "https://www.coupang.com/vp/products/9785790149",
-      "affiliate_url": "https://link.coupang.com/a/iwDPCVxJuK"
+      "affiliate_url": "https://link.coupang.com/a/iwDPCVxJuK",
+      "code": "0109"
     },
     {
       "no": 2,
       "name": "욕실 거울·유리창 물기제거 청소 스퀴지",
       "coupang_url": "https://www.coupang.com/vp/products/4323766671",
-      "affiliate_url": "https://link.coupang.com/a/iwDPGhVPBA"
+      "affiliate_url": "https://link.coupang.com/a/iwDPGhVPBA",
+      "code": "0110"
     },
     {
       "no": 3,
       "name": "청정세상 붓으로 바르는 곰팡이 제거제 (붓 포함)",
       "coupang_url": "https://www.coupang.com/vp/products/4590711585",
-      "affiliate_url": "https://link.coupang.com/a/iwDPIqJzQi"
+      "affiliate_url": "https://link.coupang.com/a/iwDPIqJzQi",
+      "code": "0111"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-09T20:56:09+09:00"
+    "media_id": "18146385829606985",
+    "published_at": "2026-11-09T09:57:49+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

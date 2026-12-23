@@ -3,7 +3,7 @@ name: 연결 확인
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 23 * * 0"   # 매주 월요일 08:00 KST
+    - cron: "10 23 * * *"   # 매일 08:10 KST(늦게 돌 수 있음)
   push:
     paths: [".github/workflows/check.yml", "scripts/check_accounts.py", "scripts/audit.py"]
 

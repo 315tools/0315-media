@@ -7,19 +7,22 @@
       "no": 1,
       "name": "에버튼하우스 스텐 대야 + 채반 세트 53cm",
       "coupang_url": "https://www.coupang.com/vp/products/9337195897",
-      "affiliate_url": "https://link.coupang.com/a/iNe6lpY9cq"
+      "affiliate_url": "https://link.coupang.com/a/iNe6lpY9cq",
+      "code": "0166"
     },
     {
       "no": 2,
       "name": "대한명도 4세대 3단 두께조절 채칼 슬라이서",
       "coupang_url": "https://www.coupang.com/vp/products/9489736746",
-      "affiliate_url": "https://link.coupang.com/a/iNe6mMYuS4"
+      "affiliate_url": "https://link.coupang.com/a/iNe6mMYuS4",
+      "code": "0167"
     },
     {
       "no": 3,
       "name": "두껍고 질긴 김장봉투 소·중·대",
       "coupang_url": "https://www.coupang.com/vp/products/9334827505",
-      "affiliate_url": "https://link.coupang.com/a/iNe6obgyqG"
+      "affiliate_url": "https://link.coupang.com/a/iNe6obgyqG",
+      "code": "0168"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-20T08:29:25+09:00"
+    "media_id": "18156691351527753",
+    "published_at": "2026-11-19T07:07:54+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

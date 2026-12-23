@@ -7,19 +7,22 @@
       "no": 1,
       "name": "홈스타 바르는 곰팡이 싹 세정제",
       "coupang_url": "https://www.coupang.com/vp/products/7506301128",
-      "affiliate_url": "https://link.coupang.com/a/iBCF4qKHCu"
+      "affiliate_url": "https://link.coupang.com/a/iBCF4qKHCu",
+      "code": "0127"
     },
     {
       "no": 2,
       "name": "테일스타 창문 틈새·창틀 청소 브러시 2세트",
       "coupang_url": "https://www.coupang.com/vp/products/8151323896",
-      "affiliate_url": "https://link.coupang.com/a/iBCF6oOdye"
+      "affiliate_url": "https://link.coupang.com/a/iBCF6oOdye",
+      "code": "0128"
     },
     {
       "no": 3,
       "name": "펑크린 울트라겔 배수관 세정제",
       "coupang_url": "https://www.coupang.com/vp/products/7196702728",
-      "affiliate_url": "https://link.coupang.com/a/iBCF7Zi1GC"
+      "affiliate_url": "https://link.coupang.com/a/iBCF7Zi1GC",
+      "code": "0129"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-12T20:59:32+09:00"
+    "media_id": "18082884038433610",
+    "published_at": "2026-11-12T09:57:12+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

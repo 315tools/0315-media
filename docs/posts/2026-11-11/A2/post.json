@@ -7,19 +7,22 @@
       "no": 1,
       "name": "슈페르바 저소음 큰숫자 아날로그 수능시계",
       "coupang_url": "https://www.coupang.com/vp/products/8366678245",
-      "affiliate_url": "https://link.coupang.com/a/izXIW7ZPjw"
+      "affiliate_url": "https://link.coupang.com/a/izXIW7ZPjw",
+      "code": "0121"
     },
     {
       "no": 2,
       "name": "옛다합격 행운합격엿 + 페레로로쉐 세트",
       "coupang_url": "https://www.coupang.com/vp/products/7623011291",
-      "affiliate_url": "https://link.coupang.com/a/izXIYNYh2W"
+      "affiliate_url": "https://link.coupang.com/a/izXIYNYh2W",
+      "code": "0122"
     },
     {
       "no": 3,
       "name": "양털 안감 체크 망토 담요 (무릎담요 겸용)",
       "coupang_url": "https://www.coupang.com/vp/products/9798276856",
-      "affiliate_url": "https://link.coupang.com/a/izXI0Ciz0f"
+      "affiliate_url": "https://link.coupang.com/a/izXI0Ciz0f",
+      "code": "0123"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-11T20:57:04+09:00"
+    "media_id": "17907144510602602",
+    "published_at": "2026-11-11T09:56:50+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

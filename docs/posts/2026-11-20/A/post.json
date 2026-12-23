@@ -7,19 +7,22 @@
       "no": 1,
       "name": "곰곰 2026년산 햅쌀 소중한 우리쌀 상등급",
       "coupang_url": "https://www.coupang.com/vp/products/166996432",
-      "affiliate_url": "https://link.coupang.com/a/iOTJqCXz2q"
+      "affiliate_url": "https://link.coupang.com/a/iOTJqCXz2q",
+      "code": "0172"
     },
     {
       "no": 2,
       "name": "젊은 닭 유정란 특대란 30구 (무항생제·난각번호 2번)",
       "coupang_url": "https://www.coupang.com/vp/products/9594066206",
-      "affiliate_url": "https://link.coupang.com/a/iOTJsboG5s"
+      "affiliate_url": "https://link.coupang.com/a/iOTJsboG5s",
+      "code": "0173"
     },
     {
       "no": 3,
       "name": "하림 친환경 프레쉬업 무항생제 닭볶음탕용 900g",
       "coupang_url": "https://www.coupang.com/vp/products/9752054562",
-      "affiliate_url": "https://link.coupang.com/a/iOTJtv4s68"
+      "affiliate_url": "https://link.coupang.com/a/iOTJtv4s68",
+      "code": "0174"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-21T06:31:14+09:00"
+    "media_id": "18125066975290464",
+    "published_at": "2026-11-20T04:14:53+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

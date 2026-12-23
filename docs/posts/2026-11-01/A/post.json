@@ -7,19 +7,22 @@
       "no": 1,
       "name": "슈렌다 미끄럼방지 실리콘 신발방수커버",
       "coupang_url": "https://www.coupang.com/vp/products/9452930886",
-      "affiliate_url": "https://link.coupang.com/a/ijmCW8Ae96"
+      "affiliate_url": "https://link.coupang.com/a/ijmCW8Ae96",
+      "code": "0058"
     },
     {
       "no": 2,
       "name": "스코라 물흡수 테이프 10cm x 5m",
       "coupang_url": "https://www.coupang.com/vp/products/7707999407",
-      "affiliate_url": "https://link.coupang.com/a/ijmCYCbYdg"
+      "affiliate_url": "https://link.coupang.com/a/ijmCYCbYdg",
+      "code": "0059"
     },
     {
       "no": 3,
       "name": "HANNAL 접이식 미니 우산 물기흡수 파우치",
       "coupang_url": "https://www.coupang.com/vp/products/9558071037",
-      "affiliate_url": "https://link.coupang.com/a/ijmCZ1hiHQ"
+      "affiliate_url": "https://link.coupang.com/a/ijmCZ1hiHQ",
+      "code": "0060"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-01T14:43:20+09:00"
+    "media_id": "17975794914140538",
+    "published_at": "2026-11-01T03:49:26+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

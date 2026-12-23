@@ -33,6 +33,9 @@ def build(date: str, out: str) -> None:
             im.save(b, "JPEG", quality=80)
             imgs.append("data:image/jpeg;base64," + base64.b64encode(b.getvalue()).decode())
         slides = "".join(f'<img src="{u}" alt="{key} {i + 1}장">' for i, u in enumerate(imgs))
+        if p.get("video"):
+            v = "data:video/mp4;base64," + base64.b64encode((d / p["video"]).read_bytes()).decode()
+            slides, imgs = f'<video src="{v}" controls playsinline loop style="width:100%;aspect-ratio:9/16;background:#000"></video>', []
         prods = "".join(
             f'<li><span class="n">{x["no"]}</span><span class="pn">{html.escape(x["name"])}</span>'
             f'<a href="{html.escape(x.get("affiliate_url") or x["coupang_url"])}" target="_blank" rel="noopener">링크 확인</a></li>'
@@ -41,7 +44,7 @@ def build(date: str, out: str) -> None:
         secs.append(f'''<article class="post">
 <header class="ph"><div class="av">{key}</div><div><b>@{ch["ig_username"]}</b><small>{html.escape(ch["title"])}</small></div><span class="time">{status} {t}</span></header>
 <div class="car" tabindex="0" aria-label="슬라이드 {len(imgs)}장, 옆으로 넘겨 보기">{slides}</div>
-<p class="cnt">{len(imgs)}장 · 옆으로 넘겨 보세요</p>
+<p class="cnt">{f"{len(imgs)}장 · 옆으로 넘겨 보세요" if imgs else "릴스 영상"}</p>
 <pre class="cap">{html.escape(p["caption"])}</pre>
 <h3>연결 상품</h3><ol class="pl">{prods}</ol>
 </article>''')

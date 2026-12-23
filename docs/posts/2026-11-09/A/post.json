@@ -7,19 +7,22 @@
       "no": 1,
       "name": "코멧 홈 건조기 양모 울드라이어볼 6p (파우치 포함)",
       "coupang_url": "https://www.coupang.com/vp/products/7871746353",
-      "affiliate_url": "https://link.coupang.com/a/iwDPwy3tCK"
+      "affiliate_url": "https://link.coupang.com/a/iwDPwy3tCK",
+      "code": "0106"
     },
     {
       "no": 2,
       "name": "필립스 보풀제거기",
       "coupang_url": "https://www.coupang.com/vp/products/4947594003",
-      "affiliate_url": "https://link.coupang.com/a/iwDPyZKPoO"
+      "affiliate_url": "https://link.coupang.com/a/iwDPyZKPoO",
+      "code": "0043"
     },
     {
       "no": 3,
       "name": "쉬슬러 구스다운워시 전용 액상세제 650ml",
       "coupang_url": "https://www.coupang.com/vp/products/2322706995",
-      "affiliate_url": "https://link.coupang.com/a/iwDPBmW9ka"
+      "affiliate_url": "https://link.coupang.com/a/iwDPBmW9ka",
+      "code": "0045"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-09T15:00:52+09:00"
+    "media_id": "18113258732335905",
+    "published_at": "2026-11-09T03:20:55+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

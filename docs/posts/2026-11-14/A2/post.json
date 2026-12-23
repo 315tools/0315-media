@@ -7,19 +7,22 @@
       "no": 1,
       "name": "카프 충전식 양면 발열 손난로 보조배터리 10000mAh KF-HW1",
       "coupang_url": "https://www.coupang.com/vp/products/9121607800",
-      "affiliate_url": "https://link.coupang.com/a/iEWhFvRGBE"
+      "affiliate_url": "https://link.coupang.com/a/iEWhFvRGBE",
+      "code": "0139"
     },
     {
       "no": 2,
       "name": "한일메디컬 네모 USB 전기담요 (1인용 극세사)",
       "coupang_url": "https://www.coupang.com/vp/products/9042228033",
-      "affiliate_url": "https://link.coupang.com/a/iEWhIKVWyO"
+      "affiliate_url": "https://link.coupang.com/a/iEWhIKVWyO",
+      "code": "0140"
     },
     {
       "no": 3,
       "name": "카프 PTC 공기순환 미니 온풍기 KF-FH01",
       "coupang_url": "https://www.coupang.com/vp/products/7030236539",
-      "affiliate_url": "https://link.coupang.com/a/iEWhKYSZMa"
+      "affiliate_url": "https://link.coupang.com/a/iEWhKYSZMa",
+      "code": "0141"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-15T08:49:39+09:00"
+    "media_id": "18114389240600006",
+    "published_at": "2026-11-14T14:58:50+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

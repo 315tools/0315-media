@@ -7,19 +7,22 @@
       "no": 1,
       "name": "키친9단 국산 무봉제 원형 접이식 김장매트",
       "coupang_url": "https://www.coupang.com/vp/products/9779540438",
-      "affiliate_url": "https://link.coupang.com/a/ip0d1vUPn2"
+      "affiliate_url": "https://link.coupang.com/a/ip0d1vUPn2",
+      "code": "0085"
     },
     {
       "no": 2,
       "name": "모스트픽 기모안감 목 긴 고무장갑 3개 세트",
       "coupang_url": "https://www.coupang.com/vp/products/6199242647",
-      "affiliate_url": "https://link.coupang.com/a/ip0d4HMka4"
+      "affiliate_url": "https://link.coupang.com/a/ip0d4HMka4",
+      "code": "0086"
     },
     {
       "no": 3,
       "name": "까사베니 연마제 없는 스테인레스 김치통",
       "coupang_url": "https://www.coupang.com/vp/products/7115546499",
-      "affiliate_url": "https://link.coupang.com/a/ip0d6jG7XM"
+      "affiliate_url": "https://link.coupang.com/a/ip0d6jG7XM",
+      "code": "0087"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-05T21:27:22+09:00"
+    "media_id": "18102434807650187",
+    "published_at": "2026-11-05T09:58:48+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

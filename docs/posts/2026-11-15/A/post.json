@@ -7,19 +7,22 @@
       "no": 1,
       "name": "브리즈문 포켓 방수 피크닉 돗자리",
       "coupang_url": "https://www.coupang.com/vp/products/9216944059",
-      "affiliate_url": "https://link.coupang.com/a/iGBfA6XyPA"
+      "affiliate_url": "https://link.coupang.com/a/iGBfA6XyPA",
+      "code": "0142"
     },
     {
       "no": 2,
       "name": "실리만 국내생산 하모니 접이식 휴대컵",
       "coupang_url": "https://www.coupang.com/vp/products/7288013604",
-      "affiliate_url": "https://link.coupang.com/a/iGBfCwSkxg"
+      "affiliate_url": "https://link.coupang.com/a/iGBfCwSkxg",
+      "code": "0143"
     },
     {
       "no": 3,
       "name": "다인네 접이식 휴대용 4단 방석 2p + 파우치 2p 세트",
       "coupang_url": "https://www.coupang.com/vp/products/7330431138",
-      "affiliate_url": "https://link.coupang.com/a/iGBfDUrZKe"
+      "affiliate_url": "https://link.coupang.com/a/iGBfDUrZKe",
+      "code": "0039"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-16T04:56:06+09:00"
+    "media_id": "18127594729957471",
+    "published_at": "2026-11-15T06:08:58+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

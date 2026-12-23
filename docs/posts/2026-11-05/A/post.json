@@ -7,19 +7,22 @@
       "no": 1,
       "name": "쏘핫 장시간 프리미엄 붙이는 핫팩",
       "coupang_url": "https://www.coupang.com/vp/products/9389565227",
-      "affiliate_url": "https://link.coupang.com/a/ip0dUH6T6a"
+      "affiliate_url": "https://link.coupang.com/a/ip0dUH6T6a",
+      "code": "0082"
     },
     {
       "no": 2,
       "name": "ZOZI 손넣는 퍼커버 2L 온수찜질팩 물주머니",
       "coupang_url": "https://www.coupang.com/vp/products/9682116990",
-      "affiliate_url": "https://link.coupang.com/a/ip0dWorQzY"
+      "affiliate_url": "https://link.coupang.com/a/ip0dWorQzY",
+      "code": "0083"
     },
     {
       "no": 3,
       "name": "DS 액정 온도 표시 원터치 진공 스테인리스 텀블러",
       "coupang_url": "https://www.coupang.com/vp/products/9131039021",
-      "affiliate_url": "https://link.coupang.com/a/ip0dZ7VwmO"
+      "affiliate_url": "https://link.coupang.com/a/ip0dZ7VwmO",
+      "code": "0084"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-05T14:35:22+09:00"
+    "media_id": "17916524793509426",
+    "published_at": "2026-11-05T03:21:36+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

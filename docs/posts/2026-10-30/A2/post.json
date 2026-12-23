@@ -7,19 +7,22 @@
       "no": 1,
       "name": "매일우유 멸균 오리지널",
       "coupang_url": "https://www.coupang.com/vp/products/9736556263",
-      "affiliate_url": "https://link.coupang.com/a/if2NMgViuG"
+      "affiliate_url": "https://link.coupang.com/a/if2NMgViuG",
+      "code": "0049"
     },
     {
       "no": 2,
       "name": "매일바이오 드링킹 플레인",
       "coupang_url": "https://www.coupang.com/vp/products/7183750807",
-      "affiliate_url": "https://link.coupang.com/a/if2NNSP6ho"
+      "affiliate_url": "https://link.coupang.com/a/if2NNSP6ho",
+      "code": "0050"
     },
     {
       "no": 3,
       "name": "포스트 크랜베리 아몬드 그래놀라",
       "coupang_url": "https://www.coupang.com/vp/products/257055522",
-      "affiliate_url": "https://link.coupang.com/a/if2NRaUFVY"
+      "affiliate_url": "https://link.coupang.com/a/if2NRaUFVY",
+      "code": "0051"
     }
   ],
   "channel": "A",
@@ -31,9 +34,11 @@
     "04.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-10-30T20:36:39+09:00"
+    "media_id": "17914386684499733",
+    "published_at": "2026-10-30T09:49:09+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

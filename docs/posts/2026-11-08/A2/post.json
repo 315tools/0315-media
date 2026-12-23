@@ -7,19 +7,22 @@
       "no": 1,
       "name": "오늘의생활 밴드형 정전기방지팔찌 1+1",
       "coupang_url": "https://www.coupang.com/vp/products/9067034374",
-      "affiliate_url": "https://link.coupang.com/a/iuYSMZBQtM"
+      "affiliate_url": "https://link.coupang.com/a/iuYSMZBQtM",
+      "code": "0103"
     },
     {
       "no": 2,
       "name": "메탈 정전기 제거 키링 (LED 표시등)",
       "coupang_url": "https://www.coupang.com/vp/products/9770783565",
-      "affiliate_url": "https://link.coupang.com/a/iuYSOymxci"
+      "affiliate_url": "https://link.coupang.com/a/iuYSOymxci",
+      "code": "0104"
     },
     {
       "no": 3,
       "name": "하시 정전기 방지 스프레이",
       "coupang_url": "https://www.coupang.com/vp/products/9438134263",
-      "affiliate_url": "https://link.coupang.com/a/iuYSP6UF3I"
+      "affiliate_url": "https://link.coupang.com/a/iuYSP6UF3I",
+      "code": "0105"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-08T20:36:34+09:00"
+    "media_id": "17917435701544203",
+    "published_at": "2026-11-08T09:44:42+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

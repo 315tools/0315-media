@@ -7,19 +7,22 @@
       "no": 1,
       "name": "설향 딸기 대과",
       "coupang_url": "https://www.coupang.com/vp/products/7708594893",
-      "affiliate_url": "https://link.coupang.com/a/jF0FgcLrdk"
+      "affiliate_url": "https://link.coupang.com/a/jF0FgcLrdk",
+      "code": "0367"
     },
     {
       "no": 2,
       "name": "서울우유 연유",
       "coupang_url": "https://www.coupang.com/vp/products/6137287622",
-      "affiliate_url": "https://link.coupang.com/a/jF0GT52YXA"
+      "affiliate_url": "https://link.coupang.com/a/jF0GT52YXA",
+      "code": "0368"
     },
     {
       "no": 3,
       "name": "서울우유 신선한크림으로 만든 휘핑크림",
       "coupang_url": "https://www.coupang.com/vp/products/205405469",
-      "affiliate_url": "https://link.coupang.com/a/jF0H1vjGlU"
+      "affiliate_url": "https://link.coupang.com/a/jF0H1vjGlU",
+      "code": "0369"
     }
   ],
   "channel": "A",

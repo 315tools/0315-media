@@ -7,19 +7,22 @@
       "no": 1,
       "name": "사계농산 국내산 흙당근 상 5kg",
       "coupang_url": "https://www.coupang.com/vp/products/9683692850",
-      "affiliate_url": "https://link.coupang.com/a/imGhRpnPsC"
+      "affiliate_url": "https://link.coupang.com/a/imGhRpnPsC",
+      "code": "0070"
     },
     {
       "no": 2,
       "name": "국내산 아삭한 양배추 특품 2kg 3개",
       "coupang_url": "https://www.coupang.com/vp/products/9429896552",
-      "affiliate_url": "https://link.coupang.com/a/imGhSMxutX"
+      "affiliate_url": "https://link.coupang.com/a/imGhSMxutX",
+      "code": "0071"
     },
     {
       "no": 3,
       "name": "국내산 햇 다발무 가을무 5kg 내외(무청 포함)",
       "coupang_url": "https://www.coupang.com/vp/products/9786650353",
-      "affiliate_url": "https://link.coupang.com/a/imGhUiVGou"
+      "affiliate_url": "https://link.coupang.com/a/imGhUiVGou",
+      "code": "0072"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-03T14:52:24+09:00"
+    "media_id": "17876641326636263",
+    "published_at": "2026-11-03T03:49:52+0000",
+    "copies": 2,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

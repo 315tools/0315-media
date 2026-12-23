@@ -7,19 +7,22 @@
       "no": 1,
       "name": "비비고 사골곰탕",
       "coupang_url": "https://www.coupang.com/vp/products/7527803282",
-      "affiliate_url": "https://link.coupang.com/a/iJU3VrRaEL"
+      "affiliate_url": "https://link.coupang.com/a/iJU3VrRaEL",
+      "code": "0157"
     },
     {
       "no": 2,
       "name": "한만두 푸짐한 왕만두 1.4kg (냉동)",
       "coupang_url": "https://www.coupang.com/vp/products/2341738091",
-      "affiliate_url": "https://link.coupang.com/a/iJU3WDiQqO"
+      "affiliate_url": "https://link.coupang.com/a/iJU3WDiQqO",
+      "code": "0158"
     },
     {
       "no": 3,
       "name": "오뚜기 가쓰오 사누끼 우동 4인",
       "coupang_url": "https://www.coupang.com/vp/products/116679285",
-      "affiliate_url": "https://link.coupang.com/a/iJU3YBzhE4"
+      "affiliate_url": "https://link.coupang.com/a/iJU3YBzhE4",
+      "code": "0159"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-18T09:54:08+09:00"
+    "media_id": "18189547147423829",
+    "published_at": "2026-11-17T17:51:20+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

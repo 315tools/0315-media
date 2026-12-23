@@ -6,19 +6,22 @@
       "no": 1,
       "name": "담터 꿀유자차",
       "coupang_url": "https://www.coupang.com/vp/products/96760",
-      "affiliate_url": "https://link.coupang.com/a/h4jJhY49My"
+      "affiliate_url": "https://link.coupang.com/a/h4jJhY49My",
+      "code": "0007"
     },
     {
       "no": 2,
       "name": "선비비책 100% 국산 생강청",
       "coupang_url": "https://www.coupang.com/vp/products/9392103490",
-      "affiliate_url": "https://link.coupang.com/a/h4jJkgFtfw"
+      "affiliate_url": "https://link.coupang.com/a/h4jJkgFtfw",
+      "code": "0008"
     },
     {
       "no": 3,
       "name": "백설 찹쌀 호떡믹스",
       "coupang_url": "https://www.coupang.com/vp/products/1369157",
-      "affiliate_url": "https://link.coupang.com/a/h4jJlLNAk0"
+      "affiliate_url": "https://link.coupang.com/a/h4jJlLNAk0",
+      "code": "0009"
     }
   ],
   "channel": "A",

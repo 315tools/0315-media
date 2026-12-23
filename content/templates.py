@@ -1,9 +1,12 @@
 """카드 디자인 공용 틀 (make_<날짜>.py 에서 import)"""
 import base64
 import json
+import sys
 from pathlib import Path
 
-ROOT = Path("/home/claude/0315-media")
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from codes import code_for  # noqa: E402,F401  상품번호 → 품번(세 채널 공통, 없으면 다음 번호를 새로 만듦)
 AD = "광고 · 쿠팡 파트너스 활동으로 수수료를 제공받습니다"
 DISC = "[광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다."
 FONT = "'Noto Sans CJK KR','Noto Color Emoji',sans-serif"
@@ -22,8 +25,8 @@ def page(css, body):
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{BASE}{css}</style></head><body>{body}</body></html>'
 
 
-def write(date, folder, slides, post):
-    """folder: A·B·C(점심, slot 1) / A2·B2·C2(퇴근길, slot 2)"""
+def write(date, folder, slides, post, reel=None):
+    """folder: A·B·C(점심, slot 1) / A2·B2·C2(퇴근길, slot 2). reel: 릴스 장면(scripts/reel.py 설명 참고), 퇴근길은 필수"""
     d = ROOT / "docs" / "posts" / date / folder
     (d / "slides").mkdir(parents=True, exist_ok=True)
     for old in (d / "slides").glob("*.html"):
@@ -31,6 +34,8 @@ def write(date, folder, slides, post):
     for i, html in enumerate(slides, 1):
         (d / "slides" / f"{i:02d}.html").write_text(html, encoding="utf-8")
     post.update({"channel": folder[0], "slot": 2 if folder.endswith("2") else 1, "date": date, "slides": [], "result": {}})
+    if reel:
+        (d / "reel.json").write_text(json.dumps(reel, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (d / "post.json").write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 

@@ -7,19 +7,22 @@
       "no": 1,
       "name": "MYCHEF 놀부 부대찌개 밀키트 2인분",
       "coupang_url": "https://www.coupang.com/vp/products/7387532866",
-      "affiliate_url": "https://link.coupang.com/a/irFcxPMEDc"
+      "affiliate_url": "https://link.coupang.com/a/irFcxPMEDc",
+      "code": "0091"
     },
     {
       "no": 2,
       "name": "프레시지 장칼국수 밀키트 2인분",
       "coupang_url": "https://www.coupang.com/vp/products/1546636258",
-      "affiliate_url": "https://link.coupang.com/a/irFcy1kTrU"
+      "affiliate_url": "https://link.coupang.com/a/irFcy1kTrU",
+      "code": "0092"
     },
     {
       "no": 3,
       "name": "채선당 모둠 샤브 전골",
       "coupang_url": "https://www.coupang.com/vp/products/8308733382",
-      "affiliate_url": "https://link.coupang.com/a/irFcAcOR0C"
+      "affiliate_url": "https://link.coupang.com/a/irFcAcOR0C",
+      "code": "0093"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-06T21:24:19+09:00"
+    "media_id": "18119227661051399",
+    "published_at": "2026-11-06T09:59:32+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

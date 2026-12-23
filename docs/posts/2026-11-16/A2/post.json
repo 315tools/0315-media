@@ -7,19 +7,22 @@
       "no": 1,
       "name": "코멧 베이직 자동 장우산 2p",
       "coupang_url": "https://www.coupang.com/vp/products/7355599561",
-      "affiliate_url": "https://link.coupang.com/a/iIgbNjIt9o"
+      "affiliate_url": "https://link.coupang.com/a/iIgbNjIt9o",
+      "code": "0151"
     },
     {
       "no": 2,
       "name": "맑은 코일 현관매트 100x135cm 두께 20mm",
       "coupang_url": "https://www.coupang.com/vp/products/7505237596",
-      "affiliate_url": "https://link.coupang.com/a/iIgbPH2h7A"
+      "affiliate_url": "https://link.coupang.com/a/iIgbPH2h7A",
+      "code": "0152"
     },
     {
       "no": 3,
       "name": "홈플래닛 대용량 옷걸이형 제습제",
       "coupang_url": "https://www.coupang.com/vp/products/1744895218",
-      "affiliate_url": "https://link.coupang.com/a/iIgbSjX3jU"
+      "affiliate_url": "https://link.coupang.com/a/iIgbSjX3jU",
+      "code": "0153"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-17T09:25:55+09:00"
+    "media_id": "18393056011224074",
+    "published_at": "2026-11-16T16:20:21+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

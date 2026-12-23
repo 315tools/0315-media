@@ -7,19 +7,22 @@
       "no": 1,
       "name": "본가 안흥찐빵 500g x 2봉 (20입)",
       "coupang_url": "https://www.coupang.com/vp/products/5498846415",
-      "affiliate_url": "https://link.coupang.com/a/iOTUYeQTcG"
+      "affiliate_url": "https://link.coupang.com/a/iOTUYeQTcG",
+      "code": "0175"
     },
     {
       "no": 2,
       "name": "삼진어묵 오동통 모듬어묵 + 스프",
       "coupang_url": "https://www.coupang.com/vp/products/7324843040",
-      "affiliate_url": "https://link.coupang.com/a/iOTJwENilo"
+      "affiliate_url": "https://link.coupang.com/a/iOTJwENilo",
+      "code": "0048"
     },
     {
       "no": 3,
       "name": "우리차 쌍화차 110T",
       "coupang_url": "https://www.coupang.com/vp/products/7300051253",
-      "affiliate_url": "https://link.coupang.com/a/iOTJx9kwKq"
+      "affiliate_url": "https://link.coupang.com/a/iOTJx9kwKq",
+      "code": "0177"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-21T09:17:13+09:00"
+    "media_id": "17955605940323312",
+    "published_at": "2026-11-20T13:31:18+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

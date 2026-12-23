@@ -6,25 +6,29 @@
       "no": 1,
       "name": "탐사 국내생산 3중 단열뽁뽁이 에어캡",
       "coupang_url": "https://www.coupang.com/vp/products/320451654",
-      "affiliate_url": "https://link.coupang.com/a/h2ZA76DMiG"
+      "affiliate_url": "https://link.coupang.com/a/h2ZA76DMiG",
+      "code": "0001"
     },
     {
       "no": 2,
       "name": "끌리온 20m 신소재 대용량 문풍지",
       "coupang_url": "https://www.coupang.com/vp/products/9192743442",
-      "affiliate_url": "https://link.coupang.com/a/h20AUG8vOC"
+      "affiliate_url": "https://link.coupang.com/a/h20AUG8vOC",
+      "code": "0002"
     },
     {
       "no": 3,
       "name": "홈플래닛 초음파 가습기 4L",
       "coupang_url": "https://www.coupang.com/vp/products/324788226",
-      "affiliate_url": "https://link.coupang.com/a/h2ZDxjaWGq"
+      "affiliate_url": "https://link.coupang.com/a/h2ZDxjaWGq",
+      "code": "0376"
     },
     {
       "no": 4,
       "name": "한일 탄소열선 전기요 (싱글)",
       "coupang_url": "https://www.coupang.com/vp/products/9150828084",
-      "affiliate_url": "https://link.coupang.com/a/h2ZEMU6Smy"
+      "affiliate_url": "https://link.coupang.com/a/h2ZEMU6Smy",
+      "code": "0097"
     }
   ],
   "channel": "A",

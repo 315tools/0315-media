@@ -7,19 +7,22 @@
       "no": 1,
       "name": "마이데이즈 고흥 꿀 유자차 스틱 (휴대용)",
       "coupang_url": "https://www.coupang.com/vp/products/8610547094",
-      "affiliate_url": "https://link.coupang.com/a/iyi8g2hmM0"
+      "affiliate_url": "https://link.coupang.com/a/iyi8g2hmM0",
+      "code": "0112"
     },
     {
       "no": 2,
       "name": "CJ 맛밤",
       "coupang_url": "https://www.coupang.com/vp/products/6855917521",
-      "affiliate_url": "https://link.coupang.com/a/iyiQWiGVz2"
+      "affiliate_url": "https://link.coupang.com/a/iyiQWiGVz2",
+      "code": "0113"
     },
     {
       "no": 3,
       "name": "국내산 꿀고구마 베니하루카 (26년 햇고구마)",
       "coupang_url": "https://www.coupang.com/vp/products/9801632833",
-      "affiliate_url": "https://link.coupang.com/a/iyiQXsfXqe"
+      "affiliate_url": "https://link.coupang.com/a/iyiQXsfXqe",
+      "code": "0114"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-10T14:52:29+09:00"
+    "media_id": "18121979468076367",
+    "published_at": "2026-11-10T03:49:26+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

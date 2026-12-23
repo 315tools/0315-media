@@ -7,19 +7,22 @@
       "no": 1,
       "name": "더클래스 안티포그 김서림 방지제 120ml 2개",
       "coupang_url": "https://www.coupang.com/vp/products/6976280145",
-      "affiliate_url": "https://link.coupang.com/a/izXIScm7lQ"
+      "affiliate_url": "https://link.coupang.com/a/izXIScm7lQ",
+      "code": "0118"
     },
     {
       "no": 2,
       "name": "누띤 김서림 방지 사이드미러·창문 방수필름 세트",
       "coupang_url": "https://www.coupang.com/vp/products/9062665363",
-      "affiliate_url": "https://link.coupang.com/a/izXITMM3VZ"
+      "affiliate_url": "https://link.coupang.com/a/izXITMM3VZ",
+      "code": "0119"
     },
     {
       "no": 3,
       "name": "변색 확인 차량용 고흡습 제습백 (재사용)",
       "coupang_url": "https://www.coupang.com/vp/products/9811887422",
-      "affiliate_url": "https://link.coupang.com/a/izXIVrcC3E"
+      "affiliate_url": "https://link.coupang.com/a/izXIVrcC3E",
+      "code": "0120"
     }
   ],
   "channel": "A",
@@ -32,9 +35,11 @@
     "05.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-11-11T14:57:28+09:00"
+    "media_id": "18098408564555838",
+    "published_at": "2026-11-11T03:52:30+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }

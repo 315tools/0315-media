@@ -7,19 +7,22 @@
       "no": 1,
       "name": "홈플래닛 에어프라이어 2L",
       "coupang_url": "https://www.coupang.com/vp/products/7405872679",
-      "affiliate_url": "https://link.coupang.com/a/ihHCgBCBLo"
+      "affiliate_url": "https://link.coupang.com/a/ihHCgBCBLo",
+      "code": "0055"
     },
     {
       "no": 2,
       "name": "대우어플라이언스 3in1 와플메이커 DEW-D220",
       "coupang_url": "https://www.coupang.com/vp/products/7615116735",
-      "affiliate_url": "https://link.coupang.com/a/ihHCkWqJWu"
+      "affiliate_url": "https://link.coupang.com/a/ihHCkWqJWu",
+      "code": "0056"
     },
     {
       "no": 3,
       "name": "보아르 혼요 멀티 전골 전기냄비 VO-KI006",
       "coupang_url": "https://www.coupang.com/vp/products/305643272",
-      "affiliate_url": "https://link.coupang.com/a/ihHCqMDUMC"
+      "affiliate_url": "https://link.coupang.com/a/ihHCqMDUMC",
+      "code": "0057"
     }
   ],
   "channel": "A",
@@ -31,9 +34,11 @@
     "04.jpg"
   ],
   "result": {
-    "error": "HTTP 403: Application request limit reached",
-    "at": "2026-10-31T20:32:15+09:00"
+    "media_id": "18016458287971045",
+    "published_at": "2026-10-31T09:36:47+0000",
+    "copies": 3,
+    "note": "인스타 오류 응답 뒤 실제로는 올라가 있어 상태를 바로잡음"
   },
-  "status": "failed",
+  "status": "published",
   "attempts": 3
 }
