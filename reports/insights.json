@@ -1,0 +1,36 @@
+{
+ "at": "2026-12-23T13:54:03.619580+09:00",
+ "A": {
+  "username": "0315news",
+  "followers": 0,
+  "posts": 266,
+  "days30": {
+   "views": 0,
+   "reach": 0,
+   "total_interactions": 0,
+   "profile_links_taps": 0
+  }
+ },
+ "B": {
+  "username": "0315_zzal",
+  "followers": 0,
+  "posts": 192,
+  "days30": {
+   "views": 1,
+   "reach": 0,
+   "total_interactions": 0,
+   "profile_links_taps": 0
+  }
+ },
+ "C": {
+  "username": "0315_pick",
+  "followers": 0,
+  "posts": 199,
+  "days30": {
+   "views": 6,
+   "reach": 2,
+   "total_interactions": 0,
+   "profile_links_taps": 0
+  }
+ }
+}
