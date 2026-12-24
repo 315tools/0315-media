@@ -1,0 +1,541 @@
+{
+  "searches": {
+    "현관 방풍 비닐 커튼": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7714556785,
+          "name": "Life Rhythm 외풍차단 EVA 방문 현관문 방풍비닐 투명 문풍지 벨크로 포함",
+          "price": 9800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7714556785.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7714556785",
+          "affiliate_url": "https://link.coupang.com/a/jJkeh3JA6u"
+        },
+        {
+          "productId": 9185157768,
+          "name": "자석 비닐커튼 현관 베란다 바람막이 외풍 우풍 차단 맞춤제작 테라스",
+          "price": 41960,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9185157768.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9185157768",
+          "affiliate_url": "https://link.coupang.com/a/jJkesRrV7s"
+        },
+        {
+          "productId": 7478149090,
+          "name": "코네마인 매장 바람막이 방풍 비닐커튼 PVC 출입구비닐커튼 업소용 HACCP 산업용 출입문 방풍 방한 방충, 1개",
+          "price": 77750,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7478149090.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7478149090",
+          "affiliate_url": "https://link.coupang.com/a/jJkeH2ertc"
+        },
+        {
+          "productId": 6159710310,
+          "name": "다샵 투명 방풍 바람막이, 1개",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/6159710310.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6159710310",
+          "affiliate_url": "https://link.coupang.com/a/jJkeT4QDee"
+        },
+        {
+          "productId": 2052358724,
+          "name": "금동이 EVA 자석 현관문 방문용 방풍비닐",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/2052358724.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2052358724",
+          "affiliate_url": "https://link.coupang.com/a/jJke7QF2ui"
+        },
+        {
+          "productId": 9127532527,
+          "name": "편안한42 비대칭 투명 현관문 방풍비닐 자석 바람막이",
+          "price": 10900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9127532527.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9127532527",
+          "affiliate_url": "https://link.coupang.com/a/jJkfl8z7rF"
+        },
+        {
+          "productId": 9738899241,
+          "name": "일상조각 외풍차단 벨크로 방풍비닐 자석 현관 자동닫힘",
+          "price": 15180,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9738899241.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9738899241",
+          "affiliate_url": "https://link.coupang.com/a/jJkfANoygS"
+        },
+        {
+          "productId": 8401213913,
+          "name": "창문 방풍비닐 PEVA 보온 필수템 외풍차단 간편설치 벨크로 현관 바람박이 베란다 카페 식당 겸용",
+          "price": 32720,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8401213913.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8401213913",
+          "affiliate_url": "https://link.coupang.com/a/jJkfH54Xfw"
+        }
+      ]
+    },
+    "문틈 바람막이 쿠션": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9614787060,
+          "name": "마켓플랜 소프트 쿠션 더블유 문틈 틈새막이",
+          "price": 7900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9614787060.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9614787060",
+          "affiliate_url": "https://link.coupang.com/a/jJkf55TA7g"
+        },
+        {
+          "productId": 8427724410,
+          "name": "엔더 초강력 실리콘 틈새차단 방수 단면 테이프",
+          "price": 4900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8427724410.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8427724410",
+          "affiliate_url": "https://link.coupang.com/a/jJkgczPBiC"
+        },
+        {
+          "productId": 8301704105,
+          "name": "코멧 국내생산 사계절 우레탄 문풍지 3M",
+          "price": 5890,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8301704105.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8301704105",
+          "affiliate_url": "https://link.coupang.com/a/jJkggQ3xXE"
+        },
+        {
+          "productId": 5449910664,
+          "name": "도브 화이트피치 리밸런싱 바디워시",
+          "price": 14200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/5449910664.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5449910664",
+          "affiliate_url": "https://link.coupang.com/a/jJkgsEPrhY"
+        },
+        {
+          "productId": 9587552325,
+          "name": "쇼파 밑 틈새막이 침대 가림막",
+          "price": 7800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9587552325.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9587552325",
+          "affiliate_url": "https://link.coupang.com/a/jJkgyu1Bgi"
+        },
+        {
+          "productId": 9158116462,
+          "name": "Perfectforyou 스탭핏 멀티커버 틈막이 문풍지",
+          "price": 3000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9158116462.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9158116462",
+          "affiliate_url": "https://link.coupang.com/a/jJkgGrvDWe"
+        },
+        {
+          "productId": 9354878846,
+          "name": "아가드 스마트 회전 타원형 도어스토퍼",
+          "price": 8800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9354878846.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9354878846",
+          "affiliate_url": "https://link.coupang.com/a/jJkgMlzAyG"
+        },
+        {
+          "productId": 7253542085,
+          "name": "헬스와미 도어 스토퍼 문닫힘방지",
+          "price": 5790,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/7253542085.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7253542085",
+          "affiliate_url": "https://link.coupang.com/a/jJkgXSHKnY"
+        }
+      ]
+    },
+    "입는 담요 극세사 망토": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9210355900,
+          "name": "다미온 테디 곰돌이 후드 담요 극세사 망토",
+          "price": 36900,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9210355900.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9210355900",
+          "affiliate_url": "https://link.coupang.com/a/jJkhgk0DZY"
+        },
+        {
+          "productId": 9136887506,
+          "name": "Moteur KC인증 입는 온열담요 전기담요 조끼 두꺼운 극세사 3단 조절 전기망토 USB 발열 담요 숄 지퍼형 쿠션 변신 겨울 사무실 캠핑 전기 무릎담요 난방비 절약, 베이지단품",
+          "price": 106800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9136887506.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9136887506",
+          "affiliate_url": "https://link.coupang.com/a/jJkhm63a1c"
+        },
+        {
+          "productId": 9181900035,
+          "name": "엠엔피 플리스 극세사 입는 담요 포근한 똑딱이 망토",
+          "price": 12500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9181900035.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9181900035",
+          "affiliate_url": "https://link.coupang.com/a/jJkhyidCEK"
+        },
+        {
+          "productId": 9883500166,
+          "name": "입는 극세사 체크 망토담요 똑딱이 무릎담요 사무실 캠핑 6컬러",
+          "price": 10900.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9883500166.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9883500166",
+          "affiliate_url": "https://link.coupang.com/a/jJkhFUYHnM"
+        },
+        {
+          "productId": 9400113911,
+          "name": "똑딱이 무릎담요 극세사 양털블랭킷 캠핑담요 입는망토 차박 보온",
+          "price": 21820.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9400113911.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9400113911",
+          "affiliate_url": "https://link.coupang.com/a/jJkhL04oDI"
+        },
+        {
+          "productId": 7684934629,
+          "name": "똑딱이 어깨 무릎 담요 망토 극세사 수면용 차량용 캠핑 학교 학원 사무실 이불",
+          "price": 11390,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/7684934629.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7684934629",
+          "affiliate_url": "https://link.coupang.com/a/jJkhSGdoR2"
+        },
+        {
+          "productId": 9156289828,
+          "name": "LUNOO 보드라운 프리미엄 극세사담요 무름담요 차량 갬핑 소파 밍크 담요 담요 블랭킷 대형",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9156289828.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9156289828",
+          "affiliate_url": "https://link.coupang.com/a/jJkh0V0aom"
+        }
+      ]
+    },
+    "플라스틱 와인잔 세트": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8814688603,
+          "name": "이로울생활 플라스틱 와인잔, 240ml, 6개",
+          "price": 6900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8814688603.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8814688603",
+          "affiliate_url": "https://link.coupang.com/a/jJkinHBmfc"
+        },
+        {
+          "productId": 9691201253,
+          "name": "생활센스 홈파티 일회용 플라스틱 와인잔(국내생산), 8개, 240ml",
+          "price": 8900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9691201253.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9691201253",
+          "affiliate_url": "https://link.coupang.com/a/jJkiwgENOe"
+        },
+        {
+          "productId": 9676234089,
+          "name": "생활센스 홈파티 일회용 플라스틱 와인잔(국내생산), 12개, 240ml",
+          "price": 11900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9676234089.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9676234089",
+          "affiliate_url": "https://link.coupang.com/a/jJkiJ0F068"
+        },
+        {
+          "productId": 1734294987,
+          "name": "착한살림 휴대용 플라스틱 와인잔 5p 세트 핑크",
+          "price": 8280,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/1734294987.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1734294987",
+          "affiliate_url": "https://link.coupang.com/a/jJkiRLUHLg"
+        },
+        {
+          "productId": 9200571750,
+          "name": "코지테이블 캠핑 피크닉 휴대용 보틀형 플라스틱 조립식 와인잔 투명 세트",
+          "price": 8890.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9200571750.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9200571750",
+          "affiliate_url": "https://link.coupang.com/a/jJkiYOedt7"
+        },
+        {
+          "productId": 8955692563,
+          "name": "탐사 플라스틱 와인잔",
+          "price": 11880,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8955692563.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8955692563",
+          "affiliate_url": "https://link.coupang.com/a/jJki4OVxgQ"
+        },
+        {
+          "productId": 9198832079,
+          "name": "코지테이블 캠핑 피크닉 휴대용 플라스틱 와인잔 10p + 투명보틀 2p 세트",
+          "price": 18250.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9198832079.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9198832079",
+          "affiliate_url": "https://link.coupang.com/a/jJkjb8uuke"
+        }
+      ]
+    },
+    "크리스마스 냅킨": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9865646208,
+          "name": "오릴리 레드 바탕 메리크리스마스 레터링 캔디케인 크리스마스 냅킨, 2세트, 20개입, 25cm x 25cm",
+          "price": 12000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9865646208.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9865646208",
+          "affiliate_url": "https://link.coupang.com/a/jJkjtnWrgy"
+        },
+        {
+          "productId": 8442465306,
+          "name": "도톰한 4겹 Christmas 냅킨 테이블웨어 파티 행사 이벤트 식탁 냅킨, 1세트, 50개, 크리스마스",
+          "price": 18500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8442465306.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8442465306",
+          "affiliate_url": "https://link.coupang.com/a/jJkjDyE8hU"
+        },
+        {
+          "productId": 9808196155,
+          "name": "Mexholin 크리스마스 테마 녹엽홍과 프린트 테이블냅킨 일회용 파티 식탁 장식 사진 촬영 소품, 20개, 5개, 홍과 프린트 일회용 냅킨33cm",
+          "price": 20800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9808196155.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9808196155",
+          "affiliate_url": "https://link.coupang.com/a/jJkjPArYaa"
+        },
+        {
+          "productId": 9742101885,
+          "name": "BestStar 인스타 감성 크리스마스 간편하게 뜯어쓰는 주방 롤행주 물기 흡수 건습겸용, 혼합 색상 20장, 2세트",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9742101885.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9742101885",
+          "affiliate_url": "https://link.coupang.com/a/jJkj2Hz8Ee"
+        },
+        {
+          "productId": 9803520179,
+          "name": "파리스 크리스마스 테이블 파티용 종이냅킨",
+          "price": 4500,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9803520179.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9803520179",
+          "affiliate_url": "https://link.coupang.com/a/jJkkbSZtzE"
+        },
+        {
+          "productId": 8413008937,
+          "name": "크리스마스 냅킨 20매 세트",
+          "price": 3980,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8413008937.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8413008937",
+          "affiliate_url": "https://link.coupang.com/a/jJkkjst0Im"
+        },
+        {
+          "productId": 9844933480,
+          "name": "연말 식탁 디자인 냅킨 크리스마스냅킨 홈파티 장식",
+          "price": 2000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9844933480.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9844933480",
+          "affiliate_url": "https://link.coupang.com/a/jJkky2U0WG"
+        },
+        {
+          "productId": 9803781881,
+          "name": "크리스마스장식냅킨 파티용 선물용",
+          "price": 6880,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9803781881.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9803781881",
+          "affiliate_url": "https://link.coupang.com/a/jJkkGZcB9U"
+        }
+      ]
+    },
+    "LED 촛불 캔들": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6188088680,
+          "name": "모던홀릭 캔들 티라이트 LED 양초 20cm + 리모컨 세트, 화이트",
+          "price": 7250,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/6188088680.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6188088680",
+          "affiliate_url": "https://link.coupang.com/a/jJkkYTaNUW"
+        },
+        {
+          "productId": 6168346692,
+          "name": "머레이 LED 흔들리는 촛불 무드등 5개 세트, 베이지",
+          "price": 21890,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6168346692.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6168346692",
+          "affiliate_url": "https://link.coupang.com/a/jJklfm2Kbc"
+        },
+        {
+          "productId": 6843169398,
+          "name": "(건전지포함)LED캔들 파라핀 전자양초 티라이트 이벤트 프로포즈 촛불 성당초 크리스마스 용품 무드등",
+          "price": 6500.0,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/6843169398.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6843169398",
+          "affiliate_url": "https://link.coupang.com/a/jJklm0jUiG"
+        },
+        {
+          "productId": 8438944262,
+          "name": "LED촛불 1개 + 건전지 2개 포함 촛불집회 무드등 캔들",
+          "price": 1800,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8438944262.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8438944262",
+          "affiliate_url": "https://link.coupang.com/a/jJklw9qac0"
+        },
+        {
+          "productId": 6738685875,
+          "name": "벨레메종 LED 캔들 촛불 흔들리는 미니양초 티라이트 이벤트 전자초",
+          "price": 1500,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6738685875.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6738685875",
+          "affiliate_url": "https://link.coupang.com/a/jJklC30W6K"
+        },
+        {
+          "productId": 8371117252,
+          "name": "조이파티 흔들리는 LED 슬림 캔들 12.5cm",
+          "price": 5460.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8371117252.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8371117252",
+          "affiliate_url": "https://link.coupang.com/a/jJklJMLTxI"
+        },
+        {
+          "productId": 9832366562,
+          "name": "준비끝 크리스마스 데코 LED 캔들 2종 세트",
+          "price": 19800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9832366562.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9832366562",
+          "affiliate_url": "https://link.coupang.com/a/jJklQfNiQC"
+        },
+        {
+          "productId": 7523204854,
+          "name": "코멧 원형 LED 티라이트 캔들 전자초 24p",
+          "price": 4180,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/7523204854.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7523204854",
+          "affiliate_url": "https://link.coupang.com/a/jJklXAMfym"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
