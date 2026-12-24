@@ -1,12 +1,12 @@
 {
- "at": "2026-12-23T19:21:35.743073+09:00",
+ "at": "2026-12-24T12:11:43.858077+09:00",
  "A": {
   "username": "0315news",
   "followers": 0,
-  "posts": 267,
+  "posts": 268,
   "days30": {
-   "views": 0,
-   "reach": 0,
+   "views": 4,
+   "reach": 4,
    "total_interactions": 0,
    "profile_links_taps": 0
   }
@@ -27,8 +27,8 @@
   "followers": 0,
   "posts": 200,
   "days30": {
-   "views": 6,
-   "reach": 2,
+   "views": 8,
+   "reach": 4,
    "total_interactions": 0,
    "profile_links_taps": 0
   }
