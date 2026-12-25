@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "A", "keyword": "삼립 호빵", "limit": 8},
+  {"key": "A", "keyword": "냉동 호떡", "limit": 8},
+  {"key": "A", "keyword": "미니 붕어빵 냉동", "limit": 8},
+  {"key": "A", "keyword": "노지 감귤 5kg", "limit": 8},
+  {"key": "A", "keyword": "부사 사과 가정용", "limit": 8},
+  {"key": "A", "keyword": "한라봉", "limit": 8}
+ ]
+}
