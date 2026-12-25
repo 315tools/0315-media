@@ -482,5 +482,46 @@
       ]
     }
   },
-  "urls": []
+  "urls": [
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9141856844",
+      "affiliate_url": "https://link.coupang.com/a/jKZxFk5zIO"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9795446418",
+      "affiliate_url": "https://link.coupang.com/a/jKZxINuzds"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9592526675",
+      "affiliate_url": "https://link.coupang.com/a/jKZxN5y35M"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9742388618",
+      "affiliate_url": "https://link.coupang.com/a/jKZxQnJ3sq"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9854263272",
+      "affiliate_url": "https://link.coupang.com/a/jKZxTa4mK4"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9876612164",
+      "affiliate_url": "https://link.coupang.com/a/jKZxV8IPUO"
+    },
+    {
+      "key": "B",
+      "url": "https://www.coupang.com/vp/products/9592526675",
+      "affiliate_url": "https://link.coupang.com/a/jKZxXSiOdg"
+    },
+    {
+      "key": "B",
+      "url": "https://www.coupang.com/vp/products/9742388618",
+      "affiliate_url": "https://link.coupang.com/a/jKZxZyRNfM"
+    }
+  ]
 }
