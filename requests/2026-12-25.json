@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "A", "keyword": "삼립 호빵", "limit": 8},
-  {"key": "A", "keyword": "냉동 호떡", "limit": 8},
-  {"key": "A", "keyword": "미니 붕어빵 냉동", "limit": 8},
-  {"key": "A", "keyword": "노지 감귤 5kg", "limit": 8},
-  {"key": "A", "keyword": "부사 사과 가정용", "limit": 8},
-  {"key": "A", "keyword": "한라봉", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "삼립 호빵",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "냉동 호떡",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "미니 붕어빵 냉동",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "노지 감귤 5kg",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "부사 사과 가정용",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "한라봉",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9141856844"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9795446418"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9592526675"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9742388618"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9854263272"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9876612164"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9592526675"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9742388618"
+  }
  ]
 }
