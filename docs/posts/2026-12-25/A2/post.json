@@ -1,0 +1,40 @@
+{
+  "title": "귤값 1년 전보다 17.4% 내렸다, 사과도 안정",
+  "caption": "[광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n귤 박스째 먹는 친구한테 보내주세요 🍊 [생활뉴스] 올겨울 귤값, 작년보다 17.4% 내렸다\n\n· 노지감귤 10개 소비자 평균 3,577원 — 1년 전보다 17.4% 저렴 (aT, 12/7 기준)\n· 노지감귤 생산량 43만3천t, 작년보다 5.6%↑ / 12월 출하량 5.2%↑ 전망\n· 사과 생산량 49만6천t, 작년보다 10.8%↑ / 후지 10개 평균 2만1,571원, 1년 전보다 21.0%↓ (11/3 기준)\n· 딸기 이달 출하량도 지난해보다 7.7%↑\n\n✔ 모양 덜 예쁜 가정용·못난이 과일로 더 알뜰하게\n\n🔗 값 내린 겨울 과일: 품번 0387 · 0388 · 0389 → 프로필 링크에서 번호 검색\n\n출처: 뉴스1(2026.12.9) · SBS Biz(2026.11.5)\n\n#광고 #생활뉴스 #귤 #겨울과일 #물가",
+  "products": [
+    {
+      "no": 1,
+      "name": "고당도 제주 감귤 로얄과 5kg",
+      "code": "0387",
+      "coupang_url": "https://www.coupang.com/vp/products/9742388618",
+      "affiliate_url": "https://link.coupang.com/a/jKZnMKJGAm"
+    },
+    {
+      "no": 2,
+      "name": "고당도 부사 못난이사과 5kg 가정용",
+      "code": "0388",
+      "coupang_url": "https://www.coupang.com/vp/products/9854263272",
+      "affiliate_url": "https://link.coupang.com/a/jKZovrBhbo"
+    },
+    {
+      "no": 3,
+      "name": "고당도 제주 한라봉 2kg",
+      "code": "0389",
+      "coupang_url": "https://www.coupang.com/vp/products/9876612164",
+      "affiliate_url": "https://link.coupang.com/a/jKZpBCJGea"
+    }
+  ],
+  "channel": "A",
+  "slot": 2,
+  "date": "2026-12-25",
+  "slides": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "result": {},
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}

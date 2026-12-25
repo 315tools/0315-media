@@ -1,0 +1,40 @@
+{
+  "title": "값 내린 겨울 과일 BEST3",
+  "caption": "[광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n과일 좋아하는 친구한테 보내주세요 🍊 값 내린 겨울 과일 BEST3\n\n❤️구매 방법❤️\n프로필 링크 클릭 → 품번 검색\n\n1. 고당도 제주 감귤 로얄과 5kg 💛 품번 0387\n고당도 제주 감귤 로얄과 5kg 박스. 무료배송.\n\n2. 고당도 부사 못난이사과 5kg 가정용 💛 품번 0388\n고당도 부사 가정용 못난이사과 5kg. 무료배송.\n\n3. 고당도 제주 한라봉 2kg 💛 품번 0389\n고당도 제주 한라봉 2kg. 무료배송.\n\n✔ 노지감귤 10개 3,577원, 1년 전보다 17.4% 저렴 (aT 12/7 기준)\n✔ 사과 생산량 10.8%↑, 후지 10개 값 1년 전보다 21.0%↓ (11/3 기준)\n\n※ 뉴스1(12/9) · SBS Biz(11/5)\n※ 12/25 쿠팡 검색 기준 · 가격은 바뀔 수 있어요\n\n#광고 #쿠팡추천템 #겨울과일 #귤 #제철과일",
+  "products": [
+    {
+      "no": 1,
+      "name": "고당도 제주 감귤 로얄과 5kg",
+      "code": "0387",
+      "coupang_url": "https://www.coupang.com/vp/products/9742388618",
+      "affiliate_url": "https://link.coupang.com/a/jKZxQnJ3sq"
+    },
+    {
+      "no": 2,
+      "name": "고당도 부사 못난이사과 5kg 가정용",
+      "code": "0388",
+      "coupang_url": "https://www.coupang.com/vp/products/9854263272",
+      "affiliate_url": "https://link.coupang.com/a/jKZxTa4mK4"
+    },
+    {
+      "no": 3,
+      "name": "고당도 제주 한라봉 2kg",
+      "code": "0389",
+      "coupang_url": "https://www.coupang.com/vp/products/9876612164",
+      "affiliate_url": "https://link.coupang.com/a/jKZxV8IPUO"
+    }
+  ],
+  "channel": "C",
+  "slot": 2,
+  "date": "2026-12-25",
+  "slides": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "result": {},
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}
