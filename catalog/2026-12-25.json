@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "삼립 호빵": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7165408021,
+          "name": "[보아스몰] 삼립호빵 정통 단팥호빵 4개입 380g, 380g, 2개",
+          "price": 11800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7165408021.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7165408021",
+          "affiliate_url": "https://link.coupang.com/a/jKZlvzWHWS"
+        },
+        {
+          "productId": 7623478303,
+          "name": "굿픽샵 코스트코 SAMLIP 호빵 1+1 겨울간식 && 사탕증정, 2.28kg, 1세트",
+          "price": 35980,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/7623478303.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7623478303",
+          "affiliate_url": "https://link.coupang.com/a/jKZlzctpPU"
+        },
+        {
+          "productId": 9829203125,
+          "name": "굿픽샵 GOODPICKSHOP 코스트코 SAMLIP 삼립 우리밀 야채호빵 찐빵 간식 + 유럽수입사탕20g세트, 1.14kg, 1개",
+          "price": 19980,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9829203125.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9829203125",
+          "affiliate_url": "https://link.coupang.com/a/jKZlIupwKO"
+        },
+        {
+          "productId": 9854562697,
+          "name": "굿픽샵쇼핑 코스트코 Samlip 통단팥호빵 12개 + 야채호빵 12개 혼합세트 총 24개입 & 사탕증정, 2.28kg, 4개",
+          "price": 105980,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9854562697.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9854562697",
+          "affiliate_url": "https://link.coupang.com/a/jKZlOkvQrc"
+        },
+        {
+          "productId": 7623482798,
+          "name": "삼립호빵 2026 단팥 고구마 야채 피자 4종 세트",
+          "price": 18960,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/7623482798.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7623482798",
+          "affiliate_url": "https://link.coupang.com/a/jKZlR8H9sy"
+        },
+        {
+          "productId": 9141856844,
+          "name": "삼립 삼립호빵 정통단팥1봉+야채1봉+피자1봉",
+          "price": 12880,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9141856844.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9141856844",
+          "affiliate_url": "https://link.coupang.com/a/jKZlVHG1Om"
+        }
+      ]
+    },
+    "냉동 호떡": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6993574807,
+          "name": "[호떡당] 줄서서먹는 호떡! 꿀호떡! 영양간식 아이간식 식사대용 겨울간식, 350g, 5개",
+          "price": 30740,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/6993574807.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6993574807",
+          "affiliate_url": "https://link.coupang.com/a/jKZl96NGb6"
+        },
+        {
+          "productId": 8250406893,
+          "name": "꿀 호떡 씨앗꾸떡 땅콩 300g 무궁화푸드 부산명물 씨앗호떡 아이들간식, 4개, 300g",
+          "price": 13000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8250406893.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8250406893",
+          "affiliate_url": "https://link.coupang.com/a/jKZmjQ9IU8"
+        },
+        {
+          "productId": 8885691370,
+          "name": "[로켓프레시] 사옹원 옛날꿀호떡 (냉동)",
+          "price": 7110,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8885691370.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8885691370",
+          "affiliate_url": "https://link.coupang.com/a/jKZmnmrOz6"
+        },
+        {
+          "productId": 6281480996,
+          "name": "곰곰 달달 꿀호떡",
+          "price": 11990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6281480996.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6281480996",
+          "affiliate_url": "https://link.coupang.com/a/jKZmxh2B2G"
+        },
+        {
+          "productId": 9795446418,
+          "name": "[로켓프레시] 안흥식품 수제 얇은피 왕호떡 (냉동)",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9795446418.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9795446418",
+          "affiliate_url": "https://link.coupang.com/a/jKZmIA51PM"
+        },
+        {
+          "productId": 7007257756,
+          "name": "사옹원 씨앗호떡 100gX10입 1kg 즉석 아이들간식 추억의 길거리간식 만들기",
+          "price": 11290,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/7007257756.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7007257756",
+          "affiliate_url": "https://link.coupang.com/a/jKZmL7lv3I"
+        }
+      ]
+    },
+    "미니 붕어빵 냉동": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9091826106,
+          "name": "새마원 냉동 미니붕어빵 (슈크림1kg+단팥1kg) 우리쌀 들어간 꼬마 한입 추억 붕어빵, 1kg, 8개",
+          "price": 94000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9091826106.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9091826106",
+          "affiliate_url": "https://link.coupang.com/a/jKZm0Pf5Oe"
+        },
+        {
+          "productId": 9592526675,
+          "name": "숙미언니네 미니붕어빵 단팥 1kg 냉동간식 디저트 아이간식, 1개, 1kg",
+          "price": 16900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9592526675.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9592526675",
+          "affiliate_url": "https://link.coupang.com/a/jKZm4l6O5Y"
+        },
+        {
+          "productId": 9628520756,
+          "name": "숙미언니네 미니붕어빵 단팥 5kg 냉동붕어빵 대용량간식 업소용 식자재, 5개, 1kg",
+          "price": 51900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9628520756.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9628520756",
+          "affiliate_url": "https://link.coupang.com/a/jKZncVGl3s"
+        },
+        {
+          "productId": 7516299670,
+          "name": "대림선 옛날 붕어빵 단팥 (냉동)",
+          "price": 6600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7516299670.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7516299670",
+          "affiliate_url": "https://link.coupang.com/a/jKZngtzDzw"
+        },
+        {
+          "productId": 1445053272,
+          "name": "명장 미니붕어빵 카스타드크림 (냉동)",
+          "price": 15230,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/1445053272.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1445053272",
+          "affiliate_url": "https://link.coupang.com/a/jKZnj39clM"
+        },
+        {
+          "productId": 1362193690,
+          "name": "[로켓프레시] 대림선 옛날 붕어빵 슈크림 (냉동)",
+          "price": 6600.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/1362193690.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1362193690",
+          "affiliate_url": "https://link.coupang.com/a/jKZnqaFrTo"
+        }
+      ]
+    },
+    "노지 감귤 5kg": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9838470870,
+          "name": "[맛없으면 환불보장] 제주 햇귤 초고당도 15brix이상 제주 노지 감귤, 1박스, 노지감귤 로얄과 5kg",
+          "price": 27810,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9838470870.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9838470870",
+          "affiliate_url": "https://link.coupang.com/a/jKZnE3FPdQ"
+        },
+        {
+          "productId": 9801070307,
+          "name": "[품질보장] 새콤달콤 제주 노지 귤 신선한 제주 감귤",
+          "price": 17800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9801070307.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9801070307",
+          "affiliate_url": "https://link.coupang.com/a/jKZnIIYIVg"
+        },
+        {
+          "productId": 9742388618,
+          "name": "고당도 귤 제주 감귤, 1개, 로얄과)_5kg 인기추천",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9742388618.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9742388618",
+          "affiliate_url": "https://link.coupang.com/a/jKZnMKJGAm"
+        },
+        {
+          "productId": 153770361,
+          "name": "귤담원 제주 제철 감귤, 06.감귤 5kg 소과(2S), 1박스",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/153770361.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/153770361",
+          "affiliate_url": "https://link.coupang.com/a/jKZnQryqd2"
+        },
+        {
+          "productId": 9750353182,
+          "name": "고당도 선별 새콤달콤 제주 노지 감귤",
+          "price": 9170,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9750353182.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9750353182",
+          "affiliate_url": "https://link.coupang.com/a/jKZnT4kGrs"
+        },
+        {
+          "productId": 9856718613,
+          "name": "제주노지감귤 신선선별  극조생감귤 로얄과 엄선특품 산지직송",
+          "price": 8750.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9856718613.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9856718613",
+          "affiliate_url": "https://link.coupang.com/a/jKZnXCuOcK"
+        },
+        {
+          "productId": 9866505347,
+          "name": "[100박스특가] 타이벡 제주감귤 고당도 노지조생귤",
+          "price": 8200,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9866505347.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9866505347",
+          "affiliate_url": "https://link.coupang.com/a/jKZn3mVPUq"
+        },
+        {
+          "productId": 9874143646,
+          "name": "[26년마지막특가] 하루60박스만 고당도 제주 감귤",
+          "price": 8950,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9874143646.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9874143646",
+          "affiliate_url": "https://link.coupang.com/a/jKZoelx8kS"
+        }
+      ]
+    },
+    "부사 사과 가정용": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9854263272,
+          "name": "[알뜰특가] 고당도 부사 아삭달콤 못난이사과, 1박스, 5kg 가정용",
+          "price": 20900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9854263272.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9854263272",
+          "affiliate_url": "https://link.coupang.com/a/jKZovrBhbo"
+        },
+        {
+          "productId": 9695760742,
+          "name": "깨비네 [특상품] 제철사과 당도선별 홍로감홍부사, 1박스, 10kg 특상품 대과",
+          "price": 113000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9695760742.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9695760742",
+          "affiliate_url": "https://link.coupang.com/a/jKZoAqfQKj"
+        },
+        {
+          "productId": 7786388385,
+          "name": "주왕산털보네 하늘사과, 9kg 가정용 흠과, 1개",
+          "price": 44900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/7786388385.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7786388385",
+          "affiliate_url": "https://link.coupang.com/a/jKZoKEYYoe"
+        },
+        {
+          "productId": 9851646578,
+          "name": "[깐깐한 선별] 고당도 가정용 부사사과 못난이사과, 1박스, 가정용_10kg",
+          "price": 34900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9851646578.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9851646578",
+          "affiliate_url": "https://link.coupang.com/a/jKZoQuBV6q"
+        },
+        {
+          "productId": 9795387826,
+          "name": "26년 햇사과 고당도 아삭한 가정용 부사사과 꿀사과 실속형",
+          "price": 23000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9795387826.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9795387826",
+          "affiliate_url": "https://link.coupang.com/a/jKZo0TFwMC"
+        },
+        {
+          "productId": 9795359305,
+          "name": "[이루네 초특가] 산지직송 고당도 가정용 부사 사과",
+          "price": 11700.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9795359305.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9795359305",
+          "affiliate_url": "https://link.coupang.com/a/jKZo4qniUK"
+        },
+        {
+          "productId": 9854207379,
+          "name": "국내산 청송 부사사과 초특가",
+          "price": 18800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9854207379.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9854207379",
+          "affiliate_url": "https://link.coupang.com/a/jKZo97PHlk"
+        }
+      ]
+    },
+    "한라봉": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 7410604254,
+          "name": "[맛없음반품] 새콤달콤한 한라봉 산지직송 선물용 가정용, 가정용포장, 한라봉 대과 5kg(15~22과), 1박스",
+          "price": 54000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7410604254.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7410604254",
+          "affiliate_url": "https://link.coupang.com/a/jKZpvs9DJ6"
+        },
+        {
+          "productId": 9876612164,
+          "name": "[제철초특가] 당일수확 고당도 제주 한라봉, 1박스, 2kg",
+          "price": 11800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9876612164.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9876612164",
+          "affiliate_url": "https://link.coupang.com/a/jKZpBCJGea"
+        },
+        {
+          "productId": 9293710312,
+          "name": "[제주의맛] 맛있는 최고급 황금향 산지직송, {\"상품선택\":\"황금향 가정용 대과 5kg(19~24과)\"}, 1박스",
+          "price": 43000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9293710312.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9293710312",
+          "affiliate_url": "https://link.coupang.com/a/jKZpG6qnf2"
+        },
+        {
+          "productId": 9873977924,
+          "name": "[산지직송] 하루50박스특가 당도가득 제주 한라봉, 1박스, 5kg",
+          "price": 38650,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9873977924.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9873977924",
+          "affiliate_url": "https://link.coupang.com/a/jKZpRQ6hvE"
+        },
+        {
+          "productId": 9881211026,
+          "name": "[마지막초특가] 당도선별 제주 한라봉 특품",
+          "price": 25900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9881211026.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9881211026",
+          "affiliate_url": "https://link.coupang.com/a/jKZp6isX24"
+        },
+        {
+          "productId": 9876488256,
+          "name": "[3일초특가] 최대 15brix 제주도 한라봉 산지직송",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9876488256.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9876488256",
+          "affiliate_url": "https://link.coupang.com/a/jKZqfLK2az"
+        },
+        {
+          "productId": 9874593144,
+          "name": "[당도선별] 제주 한라봉 당일발송",
+          "price": 29980,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9874593144.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9874593144",
+          "affiliate_url": "https://link.coupang.com/a/jKZqsCfs9A"
+        },
+        {
+          "productId": 9842502388,
+          "name": "[프리미엄] 한라봉 초고당도 제주한라봉 산지직송",
+          "price": 26900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9842502388.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9842502388",
+          "affiliate_url": "https://link.coupang.com/a/jKZqBqjTVs"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
