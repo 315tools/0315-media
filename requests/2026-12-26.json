@@ -30,5 +30,39 @@
    "keyword": "복합식 가습기",
    "limit": 8
   }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6285419828"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8209129102"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6647620977"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/6781092371"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9172341319"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9794062803"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/6647620977"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/6781092371"
+  }
  ]
 }
