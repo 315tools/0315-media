@@ -1,0 +1,34 @@
+{
+ "searches": [
+  {
+   "key": "A",
+   "keyword": "전기 멀티쿠커 1인용",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "두유제조기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "전기 우유거품기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "가열식 가습기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "무선 미니 가습기",
+   "limit": 8
+  },
+  {
+   "key": "A",
+   "keyword": "복합식 가습기",
+   "limit": 8
+  }
+ ]
+}
