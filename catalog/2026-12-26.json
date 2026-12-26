@@ -1,0 +1,541 @@
+{
+  "searches": {
+    "전기 멀티쿠커 1인용": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9711577994,
+          "name": "지티스 올스텐 FOLD 접이식 프리볼트 여행용 전기포트, GT-115037KR",
+          "price": 65800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9711577994.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9711577994",
+          "affiliate_url": "https://link.coupang.com/a/jMD5vEQxmm"
+        },
+        {
+          "productId": 6285419828,
+          "name": "키친아트 사각 전기 멀티쿠커, KNG-440NK",
+          "price": 88900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6285419828.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6285419828",
+          "affiliate_url": "https://link.coupang.com/a/jMD5zqspps"
+        },
+        {
+          "productId": 8987510525,
+          "name": "독일 NEW 프리미엄 2in1 멀티쿠커 전기 냄비 찜기, ZM-1525STM",
+          "price": 40900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8987510525.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8987510525",
+          "affiliate_url": "https://link.coupang.com/a/jMD5GKNBtY"
+        },
+        {
+          "productId": 9663109281,
+          "name": "키친아트 멀티쿠커 무선포트 겸용 라면포트 1L, KANP-1026V",
+          "price": 11900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9663109281.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9663109281",
+          "affiliate_url": "https://link.coupang.com/a/jMD5MK4D12"
+        },
+        {
+          "productId": 9572223666,
+          "name": "멀티쿠커 전기냄비 1-2인용 기숙사 자취생 간편식 라면 볶음 삶기 다기능 휴대용 소형 전기포트",
+          "price": 16500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9572223666.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9572223666",
+          "affiliate_url": "https://link.coupang.com/a/jMD5WJJgzc"
+        },
+        {
+          "productId": 8618339263,
+          "name": "3in1 다용도 멀티쿠커 1인용 소형 전기 냄비 포트 계란삶는 그릴",
+          "price": 33000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8618339263.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8618339263",
+          "affiliate_url": "https://link.coupang.com/a/jMD55lLlpk"
+        },
+        {
+          "productId": 9513421721,
+          "name": "키친아트 스테인리스 멀티 포트 1.5L",
+          "price": 13890,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9513421721.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9513421721",
+          "affiliate_url": "https://link.coupang.com/a/jMD6bzkskS"
+        },
+        {
+          "productId": 9866482658,
+          "name": "[TV홈쇼핑] 1/1+1 멀티쿠커 전기 라면포트 1인용 미니쿠커 기숙사 자취생 간편식 전기냄비 다기능 휴대용 소형 필터 전기포트",
+          "price": 25900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9866482658.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9866482658",
+          "affiliate_url": "https://link.coupang.com/a/jMD6h8hozs"
+        }
+      ]
+    },
+    "두유제조기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9266390879,
+          "name": "쿠진 푸드스타일러 마스터 1.5L 두유제조기, 블랙",
+          "price": 199000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9266390879.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9266390879",
+          "affiliate_url": "https://link.coupang.com/a/jMD6DFhc9A"
+        },
+        {
+          "productId": 8059915259,
+          "name": "쿠진 푸드스타일러 플러스 1.2L 두유제조기 죽제조기 ABC 건강식, 딥그린, Deep green",
+          "price": 159000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8059915259.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8059915259",
+          "affiliate_url": "https://link.coupang.com/a/jMD6MbRPMW"
+        },
+        {
+          "productId": 9136512349,
+          "name": "프랑스 톰슨 소음차단 고온자동세척 대용량 두유제조기 LED 컬러패널 2025년 최신 1200ml, TMS-FP2121IVRB",
+          "price": 143100,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9136512349.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9136512349",
+          "affiliate_url": "https://link.coupang.com/a/jMD6WtlnuC"
+        },
+        {
+          "productId": 7713562081,
+          "name": "에버홈 두유제조기 1.2L",
+          "price": 107900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7713562081.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7713562081",
+          "affiliate_url": "https://link.coupang.com/a/jMD611WpoW"
+        },
+        {
+          "productId": 8209129102,
+          "name": "키친아트 대용량 두유제조기 1L",
+          "price": 43900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8209129102.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8209129102",
+          "affiliate_url": "https://link.coupang.com/a/jMD7eD5YRg"
+        },
+        {
+          "productId": 8549533368,
+          "name": "원터치 대용량 자동세척 가열 두유제조기 보온 저소음 가정용 믹서 메이커 건강식",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8549533368.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8549533368",
+          "affiliate_url": "https://link.coupang.com/a/jMD7kr7WXQ"
+        },
+        {
+          "productId": 9031354521,
+          "name": "키친플라워 쿠킨 모닝 타임 스텐 304 두유 제조기 1.2L",
+          "price": 36300,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9031354521.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9031354521",
+          "affiliate_url": "https://link.coupang.com/a/jMD7qxErXE"
+        }
+      ]
+    },
+    "전기 우유거품기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 6647620977,
+          "name": "알로꼬 전동 라떼 우유거품기 커피 거품 제조기",
+          "price": 11450,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/6647620977.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6647620977",
+          "affiliate_url": "https://link.coupang.com/a/jMD7IH9L2W"
+        },
+        {
+          "productId": 9650523639,
+          "name": "[고급스텐] 전동 거품기 우유 거품기 미니 휘핑기 휘핑기 계란 거품기, 스텐실버, MK-X2",
+          "price": 10800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9650523639.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9650523639",
+          "affiliate_url": "https://link.coupang.com/a/jMD7QS2cGO"
+        },
+        {
+          "productId": 9531125956,
+          "name": "[출시특가] 일상부엌 우유거품기 휘핑기 블랜더 전동거품기 미니거품기, 흰색, 휘핑기",
+          "price": 6480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9531125956.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9531125956",
+          "affiliate_url": "https://link.coupang.com/a/jMD7WUfciq"
+        },
+        {
+          "productId": 1430662305,
+          "name": "마켓비 FROTHER 우유거품기 실버, F-016",
+          "price": 4900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/1430662305.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1430662305",
+          "affiliate_url": "https://link.coupang.com/a/jMD77iSeGW"
+        },
+        {
+          "productId": 8708926811,
+          "name": "ROYAI ONE 미니 무선 전동 휘핑기 우유 거품기",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8708926811.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8708926811",
+          "affiliate_url": "https://link.coupang.com/a/jMD8cTp8E0"
+        },
+        {
+          "productId": 7216511597,
+          "name": "홈플래닛 핸디형 전동 우유거품기, KC인증 AA건전지 포함",
+          "price": 6170,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7216511597.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7216511597",
+          "affiliate_url": "https://link.coupang.com/a/jMD8kd2VRA"
+        },
+        {
+          "productId": 8524370181,
+          "name": "투데이리빙 미니 전동 우유 거품기 계란 카페 라떼 커피 자동 휘핑 무선 핸드 충전식 휘핑기 휴대용 블랜더 베이킹 머랭기",
+          "price": 10800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8524370181.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8524370181",
+          "affiliate_url": "https://link.coupang.com/a/jMD8tns4Sy"
+        },
+        {
+          "productId": 9736652903,
+          "name": "마술사 스텐 무선 우유거품기 충전식 다단 속도조절 전동 밀크포머 라떼 거품기",
+          "price": 12600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9736652903.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9736652903",
+          "affiliate_url": "https://link.coupang.com/a/jMD8ztZih2"
+        }
+      ]
+    },
+    "가열식 가습기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8323957108,
+          "name": "[백화점 입점] 풀라스 7L 대용량 100도 가열 살균 무소음 복합식 가습기 자동 습도조절 가정용 사무실 대형 통세척 온열 무드등 신생아 아기 가열식 초음파 humidifier, 화이트, FL-HF5000",
+          "price": 141880,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8323957108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8323957108",
+          "affiliate_url": "https://link.coupang.com/a/jMD8N6Xdjo"
+        },
+        {
+          "productId": 6781092371,
+          "name": "아이리스 가열식 가습기, SHM-260R1, 화이트",
+          "price": 29900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/6781092371.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6781092371",
+          "affiliate_url": "https://link.coupang.com/a/jMD8RNO3OK"
+        },
+        {
+          "productId": 9743119856,
+          "name": "뉴스타 가열식 가습기 대용량 10L 복합식 냉온습 듀얼 저소음 타이머 안전 잠금",
+          "price": 53910,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9743119856.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9743119856",
+          "affiliate_url": "https://link.coupang.com/a/jMD8YYCuDQ"
+        },
+        {
+          "productId": 9743225679,
+          "name": "[2026 NEW 안심살균] 한경희 가정용 가습기 가열식 복합식 사무실 대용량 5L 무드등 통세척 상부급수",
+          "price": 54800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9743225679.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9743225679",
+          "affiliate_url": "https://link.coupang.com/a/jMD86UXRdc"
+        },
+        {
+          "productId": 9826396693,
+          "name": "살균 통세척 스텐 가열식 가습기",
+          "price": 43900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9826396693.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9826396693",
+          "affiliate_url": "https://link.coupang.com/a/jMD9aAB9wW"
+        },
+        {
+          "productId": 8438962784,
+          "name": "KLIFE 가열식 초음파 가습기 무소음 UV살균 5L 대용량 통세척",
+          "price": 39800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8438962784.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8438962784",
+          "affiliate_url": "https://link.coupang.com/a/jMD9godBtY"
+        },
+        {
+          "productId": 9136176625,
+          "name": "신일 가열식 가습기",
+          "price": 59000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9136176625.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9136176625",
+          "affiliate_url": "https://link.coupang.com/a/jMD9khiTcG"
+        }
+      ]
+    },
+    "무선 미니 가습기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9156272560,
+          "name": "[백화점 입점] 풀라스 UV 살균 대용량 무선 미니 가습기 무소음 책상 사무실 탁상용 휴대용 여행용 차량용 가정용 원룸 소형 무드등 통세척 초음파 room humidifier, 민트, FL-HF1000",
+          "price": 45990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9156272560.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9156272560",
+          "affiliate_url": "https://link.coupang.com/a/jMD9yQTfTo"
+        },
+        {
+          "productId": 9172341319,
+          "name": "포른 올스텐 미니 가습기 무선 초음파 사무실 탁상용 400ml, 화이트, SMH001",
+          "price": 34800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9172341319.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9172341319",
+          "affiliate_url": "https://link.coupang.com/a/jMD9GTCtqK"
+        },
+        {
+          "productId": 9754779968,
+          "name": "포른 UV 살균 올스텐 듀얼 미니 가습기 초음파 무선 사무실 탁상용 700ml, 크림화이트, SURH001",
+          "price": 47800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9754779968.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9754779968",
+          "affiliate_url": "https://link.coupang.com/a/jMD9LpByQ8"
+        },
+        {
+          "productId": 9135398723,
+          "name": "포른 초음파 미니 가습기 듀얼 멀티 사무실 탁상용 무선 1.5L, 화이트, DMWH001",
+          "price": 19500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9135398723.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9135398723",
+          "affiliate_url": "https://link.coupang.com/a/jMD9O6LG68"
+        },
+        {
+          "productId": 9701082549,
+          "name": "Mankiw 미니 가습기 듀얼미스트 500ml 무선 저소음 차량용 사무실 탁상용 무드등 수면등 겸용",
+          "price": 9900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9701082549.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9701082549",
+          "affiliate_url": "https://link.coupang.com/a/jMD9SNaWw8"
+        },
+        {
+          "productId": 8994002212,
+          "name": "SUNGOD 미니 가습기 듀얼미스트 500ml 무소음 무선 무드등 가정용 차량용 사무실 탁상용",
+          "price": 18800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8994002212.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8994002212",
+          "affiliate_url": "https://link.coupang.com/a/jMD9WrMGCy"
+        },
+        {
+          "productId": 9192441559,
+          "name": "PERFFIER 미니 무선 가습기 950ml 사무실 탁상용 초음파 휴대용 저소음 수면 무드등 겸용",
+          "price": 15900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9192441559.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9192441559",
+          "affiliate_url": "https://link.coupang.com/a/jMD90dXKVM"
+        },
+        {
+          "productId": 9550323501,
+          "name": "Frokom  미니 무선 가습기 사무실용 탁상용 휴대용 차량용 무소음 가습기",
+          "price": 7680,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9550323501.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9550323501",
+          "affiliate_url": "https://link.coupang.com/a/jMD96b296H"
+        }
+      ]
+    },
+    "복합식 가습기": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 8323957108,
+          "name": "[백화점 입점] 풀라스 7L 대용량 100도 가열 살균 무소음 복합식 가습기 자동 습도조절 가정용 사무실 대형 통세척 온열 무드등 신생아 아기 가열식 초음파 humidifier, 화이트, FL-HF5000",
+          "price": 141880,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8323957108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8323957108",
+          "affiliate_url": "https://link.coupang.com/a/jMEakRhSay"
+        },
+        {
+          "productId": 9794062803,
+          "name": "모리츠 퓨어블럭 손세척 복합식 가습기 4L",
+          "price": 30000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9794062803.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9794062803",
+          "affiliate_url": "https://link.coupang.com/a/jMEatN7PaK"
+        },
+        {
+          "productId": 8341842299,
+          "name": "디오프X듀플렉스 복합식 타워 가습기 6L, 화이트, THF01",
+          "price": 99800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8341842299.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8341842299",
+          "affiliate_url": "https://link.coupang.com/a/jMEaCWpzFs"
+        },
+        {
+          "productId": 6949996388,
+          "name": "신일 하이브리드 복합식가습기 SUH-SS304K 살균 가열식 가습기 4L 대용량 가정용, (BLACK&WHITE), 3단계 Suh-Ss304K",
+          "price": 129800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/6949996388.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6949996388",
+          "affiliate_url": "https://link.coupang.com/a/jMEaKVC0tg"
+        },
+        {
+          "productId": 9743119856,
+          "name": "뉴스타 가열식 가습기 대용량 10L 복합식 냉온습 듀얼 저소음 타이머 안전 잠금",
+          "price": 53910,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9743119856.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9743119856",
+          "affiliate_url": "https://link.coupang.com/a/jMEaOAllJs"
+        },
+        {
+          "productId": 9743225679,
+          "name": "[2026 NEW 안심살균] 한경희 가정용 가습기 가열식 복합식 사무실 대용량 5L 무드등 통세척 상부급수",
+          "price": 54800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9743225679.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9743225679",
+          "affiliate_url": "https://link.coupang.com/a/jMEaSo4Odg"
+        },
+        {
+          "productId": 9099620718,
+          "name": "[2027년 최신형] 신일 복합식 하이브리드 대용량 4L 저소음 가습기",
+          "price": 53390,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9099620718.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9099620718",
+          "affiliate_url": "https://link.coupang.com/a/jMEa1Qj9Y4"
+        },
+        {
+          "productId": 9069482340,
+          "name": "니코 상부급수 복합식 가습기",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9069482340.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9069482340",
+          "affiliate_url": "https://link.coupang.com/a/jMEa91zlqm"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
