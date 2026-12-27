@@ -535,7 +535,125 @@
           "affiliate_url": "https://link.coupang.com/a/jOi2T1ZZgO"
         }
       ]
+    },
+    "양 모양 쿠션": {
+      "key": "A",
+      "items": [
+        {
+          "productId": 9884971029,
+          "name": "양 모양 바디필로우 안고 자는 대형 롱쿠션 120cm 긴베개, 양 (화이트)",
+          "price": 24800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9884971029.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9884971029",
+          "affiliate_url": "https://link.coupang.com/a/jOjbcUTCNM"
+        },
+        {
+          "productId": 9842938256,
+          "name": "포근한 양 모양 바디필로우 안고 자는 대형 인형 롱쿠션 침대 소파 쿠션, 핑크 양",
+          "price": 39000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9842938256.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9842938256",
+          "affiliate_url": "https://link.coupang.com/a/jOjbmiGIhg"
+        },
+        {
+          "productId": 6960079410,
+          "name": "부드러운 촉감 북유럽 패브릭 쇼파 쿠션 감성 인테리어 카페 정사각 직사각 (솜포함), 02직사각_옐로우",
+          "price": 28700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/6960079410.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6960079410",
+          "affiliate_url": "https://link.coupang.com/a/jOjbrFQDjE"
+        },
+        {
+          "productId": 9876090251,
+          "name": "귀여운 부드러운 양 인형 캐릭터 롱 쿠션 대형 봉제 바디필로우 긴 베개",
+          "price": 20900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9876090251.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9876090251",
+          "affiliate_url": "https://link.coupang.com/a/jOjbBdGhwa"
+        },
+        {
+          "productId": 9867600260,
+          "name": "양 모양 쿠션 60cm 소프트 원단 등쿠션 거실 침실 홈 데코",
+          "price": 16000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9867600260.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9867600260",
+          "affiliate_url": "https://link.coupang.com/a/jOjbJTnHxI"
+        },
+        {
+          "productId": 9872988454,
+          "name": "사각 양모양 캐릭터 쿠션 귀여운 동물 디자인 부드러운 봉제 소파 침대 등쿠션",
+          "price": 17900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9872988454.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9872988454",
+          "affiliate_url": "https://link.coupang.com/a/jOjbPnlZHE"
+        },
+        {
+          "productId": 1249977614,
+          "name": "양 동물 바디필로우 긴 베개 양인형 대형쿠션",
+          "price": 19000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/1249977614.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1249977614",
+          "affiliate_url": "https://link.coupang.com/a/jOjbU66xlQ"
+        }
+      ]
     }
   },
-  "urls": []
+  "urls": [
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9653172152",
+      "affiliate_url": "https://link.coupang.com/a/jOjb7NeJxY"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/8384555460",
+      "affiliate_url": "https://link.coupang.com/a/jOjb86bV3A"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/7728268992",
+      "affiliate_url": "https://link.coupang.com/a/jOjcawbAnA"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9876212428",
+      "affiliate_url": "https://link.coupang.com/a/jOjcbNQ1DM"
+    },
+    {
+      "key": "C",
+      "url": "https://www.coupang.com/vp/products/9455099333",
+      "affiliate_url": "https://link.coupang.com/a/jOjcc6mvpk"
+    },
+    {
+      "key": "B",
+      "url": "https://www.coupang.com/vp/products/7728268992",
+      "affiliate_url": "https://link.coupang.com/a/jOjceswGVU"
+    },
+    {
+      "key": "B",
+      "url": "https://www.coupang.com/vp/products/9455099333",
+      "affiliate_url": "https://link.coupang.com/a/jOjcfETA0O"
+    }
+  ]
 }
