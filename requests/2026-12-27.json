@@ -1,10 +1,39 @@
 {
  "searches": [
-  {"key": "A", "keyword": "실리콘 신발 방수커버", "limit": 8},
-  {"key": "A", "keyword": "눈 벽돌 블록 만들기 틀", "limit": 8},
-  {"key": "A", "keyword": "스마트폰 터치 방한장갑", "limit": 8},
-  {"key": "A", "keyword": "양 인형 애착인형", "limit": 8},
-  {"key": "A", "keyword": "양 무드등", "limit": 8},
-  {"key": "A", "keyword": "양 모양 머그컵", "limit": 8}
+  {
+   "key": "A",
+   "keyword": "양 모양 쿠션",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9653172152"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/8384555460"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/7728268992"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9876212428"
+  },
+  {
+   "key": "C",
+   "url": "https://www.coupang.com/vp/products/9455099333"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/7728268992"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9455099333"
+  }
  ]
 }
