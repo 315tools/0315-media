@@ -1,9 +1,9 @@
 {
- "at": "2026-12-26T11:55:52.000954+09:00",
+ "at": "2026-12-27T11:29:27.276042+09:00",
  "A": {
   "username": "0315news",
   "followers": 0,
-  "posts": 271,
+  "posts": 273,
   "days30": {
    "views": 4,
    "reach": 4,
@@ -14,7 +14,7 @@
  "B": {
   "username": "0315_zzal",
   "followers": 0,
-  "posts": 197,
+  "posts": 199,
   "days30": {
    "views": 2,
    "reach": 0,
@@ -25,10 +25,10 @@
  "C": {
   "username": "0315_pick",
   "followers": 0,
-  "posts": 204,
+  "posts": 206,
   "days30": {
-   "views": 8,
-   "reach": 4,
+   "views": 36,
+   "reach": 31,
    "total_interactions": 0,
    "profile_links_taps": 0
   }
