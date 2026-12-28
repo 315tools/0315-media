@@ -28,7 +28,11 @@
   "slot": 2,
   "date": "2026-12-28",
   "slides": [],
-  "result": {},
+  "result": {
+    "media_id": "17909191035674552",
+    "published_at": "2026-12-28T18:02:53+09:00"
+  },
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": "published"
 }
