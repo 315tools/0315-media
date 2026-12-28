@@ -28,5 +28,10 @@
   "slot": 1,
   "date": "2026-12-28",
   "slides": [],
-  "result": {}
+  "result": {
+    "error": "HTTP 500: An unknown error has occurred.",
+    "at": "2026-12-28T12:01:22+09:00"
+  },
+  "status": "failed",
+  "attempts": 1
 }
