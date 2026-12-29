@@ -1,0 +1,40 @@
+{
+  "title": "사흘 뒤 새해, 떡국 떡이 딱딱한 건 실력 탓 아니다",
+  "caption": "[광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n새해 떡국 끓일 친구한테 보내주세요 🥣 [생활정보] 떡국 떡이 딱딱한 건 실력 탓이 아니다\n\n· 떡의 전분은 0~4도에서 빨리 굳음 — 냉장고에 두면 금방 딱딱 (경향신문 12/27, 농촌진흥청 자료)\n· 남은 떡은 지퍼백에 공기 빼고 펼쳐서 냉동, 되도록 2~3개월 안에\n· 녹은 떡은 다시 얼리지 않기, 곰팡이 보이면 떼어내지 말고 통째로 버리기 (위키트리 12/18)\n· 굳은 떡은 찬물에 10~20분, 뜨거운 물에 불리면 겉만 풀어짐\n· 육수가 끓은 뒤 넣고 중불에 2~4분, 말랑해지면 바로 불 끄기\n\n🔗 새해 첫 떡국 재료: 품번 0411 · 0412 · 0413 → 프로필 링크에서 번호 검색\n\n출처: 경향신문(2026.12.27) · 위키트리(2026.12.18)\n\n#광고 #생활정보 #떡국 #새해 #집밥",
+  "products": [
+    {
+      "no": 1,
+      "name": "풀무원 순쌀 떡국떡",
+      "code": "0411",
+      "coupang_url": "https://www.coupang.com/vp/products/1278087108",
+      "affiliate_url": "https://link.coupang.com/a/jRC3ape3JA"
+    },
+    {
+      "no": 2,
+      "name": "양반 한우사골곰탕 460g 5개",
+      "code": "0412",
+      "coupang_url": "https://www.coupang.com/vp/products/6258501948",
+      "affiliate_url": "https://link.coupang.com/a/jRC3bO2Xds"
+    },
+    {
+      "no": 3,
+      "name": "해태 고향만두 300g 6봉",
+      "code": "0413",
+      "coupang_url": "https://www.coupang.com/vp/products/6077848680",
+      "affiliate_url": "https://link.coupang.com/a/jRC3dKaDyC"
+    }
+  ],
+  "channel": "A",
+  "slot": 2,
+  "date": "2026-12-29",
+  "slides": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "result": {},
+  "video": "reel.mp4",
+  "cover": "cover.jpg"
+}
