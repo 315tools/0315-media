@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "호박고구마": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9240520620,
+          "name": "해남 달망 호박고구마, 1박스, 3kg 특상",
+          "price": 26900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9240520620.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9240520620",
+          "affiliate_url": "https://link.coupang.com/a/jRCNqYA9Lg"
+        },
+        {
+          "productId": 9811629534,
+          "name": "[산지직송] 달콤촉촉 호박고구마 고급 호풍미 해남 고구마, 1개, 10kg 대",
+          "price": 24900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9811629534.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9811629534",
+          "affiliate_url": "https://link.coupang.com/a/jRCNGJfIFU"
+        },
+        {
+          "productId": 9882581085,
+          "name": "[100박스특가]촉촉달콤 국내산 26년 햇 호박고구마, 1개, 3kg",
+          "price": 9770,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9882581085.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9882581085",
+          "affiliate_url": "https://link.coupang.com/a/jRCNS3BXwq"
+        },
+        {
+          "productId": 9750747116,
+          "name": "국내산 울팜 고당도 명품 세척 호풍미 호박고구마, 1개, 중 10kg",
+          "price": 24900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9750747116.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9750747116",
+          "affiliate_url": "https://link.coupang.com/a/jRCOb1XcY0"
+        },
+        {
+          "productId": 9880775587,
+          "name": "[오픈초특가행사] 딱50박스만 최대37brix 당도폭발 호풍미 호박고구마",
+          "price": 9600,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9880775587.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9880775587",
+          "affiliate_url": "https://link.coupang.com/a/jRCOkCpayO"
+        },
+        {
+          "productId": 9711037891,
+          "name": "[산지직송] 꿀고당도 호박고구마 해남 국내산 고구마",
+          "price": 19800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9711037891.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9711037891",
+          "affiliate_url": "https://link.coupang.com/a/jRCOvUlFtc"
+        },
+        {
+          "productId": 9881533384,
+          "name": "[타임특가] 국내산 해남 호박고구마",
+          "price": 7900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9881533384.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9881533384",
+          "affiliate_url": "https://link.coupang.com/a/jRCOEvKgI8"
+        },
+        {
+          "productId": 9876300820,
+          "name": "[타임초특가]큰한입크기 하루50박스 최상brix 당도폭발 호박고구마",
+          "price": 17900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9876300820.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9876300820",
+          "affiliate_url": "https://link.coupang.com/a/jRCO4Mx7wy"
+        }
+      ]
+    },
+    "냉동 군고구마": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 7308154285,
+          "name": "[로켓프레시] 가든클래식스 고구마공장 아이스 군고구마 (냉동), 1kg, 2개",
+          "price": 27200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7308154285.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7308154285",
+          "affiliate_url": "https://link.coupang.com/a/jRCPq6TOTc"
+        },
+        {
+          "productId": 5938785691,
+          "name": "불로구마 직화 아이스 군고구마 개별포장 꿀고구마 (냉동), 90g, 10개",
+          "price": 17920,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/5938785691.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5938785691",
+          "affiliate_url": "https://link.coupang.com/a/jRCPwqVsSi"
+        },
+        {
+          "productId": 6576944081,
+          "name": "곰곰 달콤 군고구마 (냉동)",
+          "price": 13770,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6576944081.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6576944081",
+          "affiliate_url": "https://link.coupang.com/a/jRCPPJVUom"
+        },
+        {
+          "productId": 8609257898,
+          "name": "[로켓프레시] 팜조아 노랑 군고구마 (냉동)",
+          "price": 6900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8609257898.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8609257898",
+          "affiliate_url": "https://link.coupang.com/a/jRCPTIpzAi"
+        },
+        {
+          "productId": 2022027957,
+          "name": "화덕에 구운 냉동 통고구마 (냉동)",
+          "price": 14730,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/2022027957.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2022027957",
+          "affiliate_url": "https://link.coupang.com/a/jRCPX5IzuK"
+        }
+      ]
+    },
+    "고구마말랭이": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 1082876317,
+          "name": "한울 촉촉 고구마 스틱",
+          "price": 22000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/1082876317.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1082876317",
+          "affiliate_url": "https://link.coupang.com/a/jRCQg520RM"
+        },
+        {
+          "productId": 9386030241,
+          "name": "트루나 3번찌고 3번구운 군고구마바 고구마말랭이",
+          "price": 14900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9386030241.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9386030241",
+          "affiliate_url": "https://link.coupang.com/a/jRCQn9Weho"
+        },
+        {
+          "productId": 9658173482,
+          "name": "[오그링] 리얼 고구마 말랭이 100, 10개, 60g",
+          "price": 17070,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9658173482.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9658173482",
+          "affiliate_url": "https://link.coupang.com/a/jRCQyvk44q"
+        },
+        {
+          "productId": 9502450984,
+          "name": "고구마말랭이 무첨가 100%고구마 개별포장 쫀득촉촉 천연간식, 1개, 1000g",
+          "price": 22800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9502450984.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9502450984",
+          "affiliate_url": "https://link.coupang.com/a/jRCQLDfEaa"
+        },
+        {
+          "productId": 25815283,
+          "name": "츄앤 리얼 고구마츄",
+          "price": 22880,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/25815283.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/25815283",
+          "affiliate_url": "https://link.coupang.com/a/jRCQSSAE4i"
+        },
+        {
+          "productId": 6261606176,
+          "name": "해남고구마 해남에서 만든 반시 고구마",
+          "price": 21800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/6261606176.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6261606176",
+          "affiliate_url": "https://link.coupang.com/a/jRCQ7ZtWgu"
+        },
+        {
+          "productId": 9830620005,
+          "name": "1+1 [개별포장] 100% 천연 무설탕 고구마 육포 찜 구운 0설탕 고구마말랭이 고구마 스틱 다이어트 간식 군고구마빠 군고구마 말랭이 천연 무설탕 고구마 육포 사은품 랜덤 증정",
+          "price": 20900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9830620005.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9830620005",
+          "affiliate_url": "https://link.coupang.com/a/jRCRiC4yS4"
+        }
+      ]
+    },
+    "떡국떡": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9294386884,
+          "name": "미농식품(주) 떡국세트 1Kg x 6ea, 6개",
+          "price": 17230,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9294386884.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9294386884",
+          "affiliate_url": "https://link.coupang.com/a/jRCRAQblSu"
+        },
+        {
+          "productId": 4848488307,
+          "name": "우리쌀 떡국떡, 1kg, 3개",
+          "price": 11900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/4848488307.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4848488307",
+          "affiliate_url": "https://link.coupang.com/a/jRCRMJDdN8"
+        },
+        {
+          "productId": 9217320499,
+          "name": "[입점특가] 명가삼대떡집 국내산 재료로 빚은 오색 빛깔 꽃 떡국떡, 1개, 700g",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9217320499.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9217320499",
+          "affiliate_url": "https://link.coupang.com/a/jRCRU4wLFA"
+        },
+        {
+          "productId": 9807961133,
+          "name": "국내산 쌀로 만든 삼색 꽃 떡국떡, 2개, 1kg",
+          "price": 12900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9807961133.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9807961133",
+          "affiliate_url": "https://link.coupang.com/a/jRCR2PWsg0"
+        },
+        {
+          "productId": 7718451619,
+          "name": "[로켓프레시] 풀무원 쌀 떡국떡",
+          "price": 2500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7718451619.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7718451619",
+          "affiliate_url": "https://link.coupang.com/a/jRCR9bMLM4"
+        },
+        {
+          "productId": 1278087108,
+          "name": "풀무원 순쌀 떡국떡",
+          "price": 5590,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/1278087108.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1278087108",
+          "affiliate_url": "https://link.coupang.com/a/jRCSfamdyK"
+        },
+        {
+          "productId": 8180871413,
+          "name": "칠갑농산 우리쌀 떡국 2kg(국산 살 99%) (하루 배송 99%) Haccp 인증",
+          "price": 7050,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8180871413.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8180871413",
+          "affiliate_url": "https://link.coupang.com/a/jRCSmpbyDY"
+        },
+        {
+          "productId": 161269604,
+          "name": "칠갑 쫄깃한 순쌀떡 2Kg",
+          "price": 5500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/161269604.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/161269604",
+          "affiliate_url": "https://link.coupang.com/a/jRCSvmGyce"
+        }
+      ]
+    },
+    "사골곰탕 육수": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 7432618299,
+          "name": "팔복 사골진국 10-30팩 사골곰탕 사골국 사골국물 팔복도가니탕 30년 직화방식 무첨가, 350g, 20개",
+          "price": 55890,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7432618299.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7432618299",
+          "affiliate_url": "https://link.coupang.com/a/jRCSKDyRGe"
+        },
+        {
+          "productId": 6258501948,
+          "name": "양반 한우사골곰탕, 460g, 5개",
+          "price": 9200,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/6258501948.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6258501948",
+          "affiliate_url": "https://link.coupang.com/a/jRCSOrYpbg"
+        },
+        {
+          "productId": 5849943317,
+          "name": "대상 사골육수베이스 2kg 아이스박스+아이스팩, 1개, 2kg",
+          "price": 14620,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/5849943317.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5849943317",
+          "affiliate_url": "https://link.coupang.com/a/jRCSUU5VO8"
+        },
+        {
+          "productId": 7527803282,
+          "name": "비비고 사골곰탕",
+          "price": 10900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7527803282.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7527803282",
+          "affiliate_url": "https://link.coupang.com/a/jRCSYJdSb6"
+        },
+        {
+          "productId": 7675260700,
+          "name": "양반 진국 사골곰탕",
+          "price": 20330,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/7675260700.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7675260700",
+          "affiliate_url": "https://link.coupang.com/a/jRCS3fnXzM"
+        },
+        {
+          "productId": 8107064523,
+          "name": "오뚜기옛날 사골곰탕",
+          "price": 21220,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8107064523.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8107064523",
+          "affiliate_url": "https://link.coupang.com/a/jRCS69GNt6"
+        }
+      ]
+    },
+    "냉동 만두": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 7908521180,
+          "name": "비비고 왕교자 찐만두 가용비 1.4KG x2",
+          "price": 24660,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/7908521180.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7908521180",
+          "affiliate_url": "https://link.coupang.com/a/jRCTprA8su"
+        },
+        {
+          "productId": 9196886539,
+          "name": "비비고 냉동 왕교자 315g (새우왕교자+왕교자+김치왕교자+군만두) 1개씩, 1세트, 1.26kg",
+          "price": 20900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9196886539.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9196886539",
+          "affiliate_url": "https://link.coupang.com/a/jRCTwgfQ8y"
+        },
+        {
+          "productId": 9884262400,
+          "name": "아하 양짓말 고기왕만두, 1.4kg, 1개",
+          "price": 13500,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9884262400.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9884262400",
+          "affiliate_url": "https://link.coupang.com/a/jRCTCXILg4"
+        },
+        {
+          "productId": 9735902990,
+          "name": "토박이 쪼랭이만두 고기만두, 1.2kg, 1개",
+          "price": 18090,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9735902990.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9735902990",
+          "affiliate_url": "https://link.coupang.com/a/jRCTTEPftA"
+        },
+        {
+          "productId": 8243912765,
+          "name": "아무때나 먹기 좋은 맛있는 김치손만두 푸드짱, 2개, 1.2kg",
+          "price": 19900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/8243912765.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8243912765",
+          "affiliate_url": "https://link.coupang.com/a/jRCT5o6NzM"
+        },
+        {
+          "productId": 8279397760,
+          "name": "삼양교자만두 1350g x 3개",
+          "price": 14440,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8279397760.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8279397760",
+          "affiliate_url": "https://link.coupang.com/a/jRCUhFMfJs"
+        },
+        {
+          "productId": 6077848680,
+          "name": "해태 고향만두기획(300gx3봉)x2개 총6봉 무료배송/간편식 만두국 군만두 찐만두",
+          "price": 13700,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/6077848680.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6077848680",
+          "affiliate_url": "https://link.coupang.com/a/jRCUwXhhUO"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
