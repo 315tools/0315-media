@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "C", "keyword": "호박고구마", "limit": 8},
+  {"key": "C", "keyword": "냉동 군고구마", "limit": 8},
+  {"key": "C", "keyword": "고구마말랭이", "limit": 8},
+  {"key": "C", "keyword": "떡국떡", "limit": 8},
+  {"key": "C", "keyword": "사골곰탕 육수", "limit": 8},
+  {"key": "C", "keyword": "냉동 만두", "limit": 8}
+ ]
+}
