@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "C", "keyword": "충전식 손난로 보조배터리", "limit": 8},
-  {"key": "C", "keyword": "휴대용 발열 방석", "limit": 8},
-  {"key": "C", "keyword": "충전식 발열 깔창", "limit": 8},
-  {"key": "C", "keyword": "디지털 카운팅 저금통", "limit": 8},
-  {"key": "C", "keyword": "챌린지 저금통", "limit": 8},
-  {"key": "C", "keyword": "가계부 2027", "limit": 8}
+  {
+   "key": "C",
+   "keyword": "충전식 손난로 보조배터리",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "휴대용 발열 방석",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "충전식 발열 깔창",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "디지털 카운팅 저금통",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "챌린지 저금통",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "가계부 2027",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/9225845510"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/8401698390"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/8510773255"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/8580250283"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/9667514549"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/9785970219"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/8401698390"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9667514549"
+  }
  ]
 }
