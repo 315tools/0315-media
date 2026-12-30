@@ -1,0 +1,38 @@
+{
+  "title": "해돋이 따뜻템 BEST3",
+  "caption": "[광고] 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.\n\n해돋이 보러 가는 친구한테 보내주세요 🌅 새해 첫날 아침 영하 15도 — 해돋이 따뜻템 BEST3\n\n❤️구매 방법❤️\n프로필 링크 클릭 → 품번 검색\n\n1. 핫뜨하트 오로라 듀얼 충전식 손난로 보조배터리 💛 품번 0414\n손난로와 보조배터리를 한 번에. 로켓배송.\n\n2. 아이리버 휴대용 엉뜨 USB 온열 방석 💛 품번 0415\n차가운 벤치·바위 위에 깔고 앉는 USB 온열 방석. 로켓배송.\n\n3. 홈스타 카본 USB 충전형 온열깔창 💛 품번 0416\n신발 크기에 맞게 잘라 쓰는 온열깔창. 로켓배송.\n\n✔ 1월 1일 아침 -15~-2도, 낮에도 -9~0도\n✔ 첫 해 독도 7시 26분 · 정동진 7시 39분 · 서울 7시 47분\n\n※ 톱스타뉴스(12/29) — 기상청 · 국제뉴스(12/24) — 한국천문연구원\n※ 12/30 쿠팡 검색 기준 · 가격은 바뀔 수 있어요\n\n#광고 #쿠팡추천템 #해돋이 #방한용품 #특이템",
+  "products": [
+    {
+      "no": 1,
+      "name": "핫뜨하트 오로라 듀얼 충전식 손난로 보조배터리",
+      "code": "0414",
+      "coupang_url": "https://www.coupang.com/vp/products/9225845510",
+      "affiliate_url": "https://link.coupang.com/a/jThB9Kzycm"
+    },
+    {
+      "no": 2,
+      "name": "아이리버 휴대용 엉뜨 USB 온열 방석",
+      "code": "0415",
+      "coupang_url": "https://www.coupang.com/vp/products/8401698390",
+      "affiliate_url": "https://link.coupang.com/a/jThDmwskx2"
+    },
+    {
+      "no": 3,
+      "name": "홈스타 카본 USB 충전형 온열깔창",
+      "code": "0416",
+      "coupang_url": "https://www.coupang.com/vp/products/8510773255",
+      "affiliate_url": "https://link.coupang.com/a/jThEWXviwK"
+    }
+  ],
+  "channel": "C",
+  "slot": 1,
+  "date": "2026-12-30",
+  "slides": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg"
+  ],
+  "result": {}
+}
