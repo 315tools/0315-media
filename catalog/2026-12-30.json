@@ -1,0 +1,541 @@
+{
+  "searches": {
+    "충전식 손난로 보조배터리": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9225845510,
+          "name": "핫뜨하트 오로라 듀얼 휴대용 충전식 손난로 전기 핫팩 보조배터리, 터콰이즈 오션, HOTHEART-GP",
+          "price": 31800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9225845510.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9225845510",
+          "affiliate_url": "https://link.coupang.com/a/jThB9Kzycm"
+        },
+        {
+          "productId": 9136800404,
+          "name": "보바 온도조절 빵빵이 보조배터리 손난로 9600mAh, IN-28F, 샌드",
+          "price": 41900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9136800404.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9136800404",
+          "affiliate_url": "https://link.coupang.com/a/jThCf1Tivc"
+        },
+        {
+          "productId": 9160663334,
+          "name": "알로코리아 휴대용 전기 전자 핫팩 보조배터리 듀얼 충전식 손난로, WM501T, 베이지",
+          "price": 31900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9160663334.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9160663334",
+          "affiliate_url": "https://link.coupang.com/a/jThCjJwMJo"
+        },
+        {
+          "productId": 7690182981,
+          "name": "마농 트윈 충전식 보조배터리 손난로 휴대용 대용량 양면발열 미니 핫팩 5000Mah, 네이비+네이비",
+          "price": 65900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/7690182981.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7690182981",
+          "affiliate_url": "https://link.coupang.com/a/jThCnO0zS0"
+        },
+        {
+          "productId": 9196345662,
+          "name": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p",
+          "price": 32970,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9196345662.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9196345662",
+          "affiliate_url": "https://link.coupang.com/a/jThCrBjylU"
+        },
+        {
+          "productId": 9184068664,
+          "name": "누아트 충전식 양면발열 휴대용 커플 캠핑 듀얼 마그네틱 C타입 양손 손난로 6000mAh",
+          "price": 15000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9184068664.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9184068664",
+          "affiliate_url": "https://link.coupang.com/a/jThCu7A5nw"
+        },
+        {
+          "productId": 9794204231,
+          "name": "누아트 LED 충전식 손난로 양면발열 손난로 보조배터리 5000mAh C타입",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9794204231.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9794204231",
+          "affiliate_url": "https://link.coupang.com/a/jThCBGzubA"
+        },
+        {
+          "productId": 9219627299,
+          "name": "CCAGU 충전식 손난로 보조배터리 10000mAh  겨울 캠핑 후레쉬 3in1 USB 마그네틱 전자 핫팩",
+          "price": 18720,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9219627299.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9219627299",
+          "affiliate_url": "https://link.coupang.com/a/jThCIlLBhA"
+        }
+      ]
+    },
+    "휴대용 발열 방석": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9830087622,
+          "name": "한경희 실리콘 양면 발열 USB 온열 방석 HP-400R, 400x400x20mm, 그레이",
+          "price": 34900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9830087622.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9830087622",
+          "affiliate_url": "https://link.coupang.com/a/jThCZXdAgm"
+        },
+        {
+          "productId": 9160525641,
+          "name": "디누스 밤하늘고래 1인용 USB 양면 전기방석 UH-100, 네이비, 40 x 40 cm",
+          "price": 16900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9160525641.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9160525641",
+          "affiliate_url": "https://link.coupang.com/a/jThC8MPkB2"
+        },
+        {
+          "productId": 9096429819,
+          "name": "비타그램 USB온열방석 그레이, 그레이, 45X45cm",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9096429819.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9096429819",
+          "affiliate_url": "https://link.coupang.com/a/jThDiY9L7Q"
+        },
+        {
+          "productId": 8401698390,
+          "name": "아이리버 휴대용 엉뜨 USB 온열 전기방석 IHP-270U, 샌드베이지, 270 x 270 mm",
+          "price": 32900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8401698390.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8401698390",
+          "affiliate_url": "https://link.coupang.com/a/jThDmwskx2"
+        },
+        {
+          "productId": 6942637702,
+          "name": "정말싫다 추위 엉뜨 담요 핫팩 540g",
+          "price": 7800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/6942637702.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6942637702",
+          "affiliate_url": "https://link.coupang.com/a/jThDsKMozR"
+        },
+        {
+          "productId": 8206695207,
+          "name": "인라이프 국내 제조 방석형 프렌즈 핫팩 240g",
+          "price": 9500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8206695207.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8206695207",
+          "affiliate_url": "https://link.coupang.com/a/jThDyyDnNc"
+        },
+        {
+          "productId": 9761968573,
+          "name": "KC인증 1인용 USB 전기 온열방석 휴대용 극세사 캠핑 야외용, 사무실용,차량용 전기방석(배터리 별도)",
+          "price": 18900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9761968573.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9761968573",
+          "affiliate_url": "https://link.coupang.com/a/jThDL67DWe"
+        }
+      ]
+    },
+    "충전식 발열 깔창": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9827097459,
+          "name": "[최대 12시간 지속] 로시오 발열깔창 발 전체 후끈발열 겨울 핫팩 발난로 보온깔창 남성용, 30개",
+          "price": 36000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9827097459.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9827097459",
+          "affiliate_url": "https://link.coupang.com/a/jThD42hMwS"
+        },
+        {
+          "productId": 9826315042,
+          "name": "2026년 발열팡팡 60켤레 발열깔창 깔창형 신발핫팩 운동화 핫팩 발난로 군인 학교 혹한기 구두핫팩 온열깔창",
+          "price": 54800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9826315042.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9826315042",
+          "affiliate_url": "https://link.coupang.com/a/jThEfLlWh2"
+        },
+        {
+          "productId": 8239620223,
+          "name": "인라이프 국내 제조 깔창형 슈즈 프렌즈 핫팩 남성용 100g 2p, 10개",
+          "price": 6200,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8239620223.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8239620223",
+          "affiliate_url": "https://link.coupang.com/a/jThEmFANhs"
+        },
+        {
+          "productId": 8416041570,
+          "name": "10개세트 유니미스 남녀공용 겨울 발열 깔창 핫팩",
+          "price": 9800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/8416041570.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8416041570",
+          "affiliate_url": "https://link.coupang.com/a/jThEtDuT7Y"
+        },
+        {
+          "productId": 7660442983,
+          "name": "카토 발열깔창 발난로 발열패드 신발깔창 가열 전기 발 온난화 겨울신발 패드 겨울 야외 부츠 기능성 깔창 방한 보온 핫팩느낌 여성용 남성용",
+          "price": 15800.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/7660442983.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7660442983",
+          "affiliate_url": "https://link.coupang.com/a/jThEFiteqi"
+        },
+        {
+          "productId": 8423170718,
+          "name": "홈스타 스마트 무선 충전식 USB 발난로 발열 깔창 대형",
+          "price": 41120,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/8423170718.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8423170718",
+          "affiliate_url": "https://link.coupang.com/a/jThEQNNciq"
+        },
+        {
+          "productId": 8510773255,
+          "name": "홈스타 카본 온열깔창 USB 슬림 충전형 발난로 잘라쓰는 깔창 소형",
+          "price": 49800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8510773255.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8510773255",
+          "affiliate_url": "https://link.coupang.com/a/jThEWXviwK"
+        },
+        {
+          "productId": 9875014366,
+          "name": "usb 충전식 깔창 겨울용 보온 전기 온열 매트 발열 깔창 usb 충전식 발열깔창",
+          "price": 26200.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9875014366.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9875014366",
+          "affiliate_url": "https://link.coupang.com/a/jThE36FwhU"
+        }
+      ]
+    },
+    "디지털 카운팅 저금통": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 8580250283,
+          "name": "항아리 동전 저금통 돈 상자 보관함 카운터 전자 디지털 카운팅",
+          "price": 19990.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8580250283.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8580250283",
+          "affiliate_url": "https://link.coupang.com/a/jThFnZrqb6"
+        },
+        {
+          "productId": 9541567038,
+          "name": "X-대형 저금통 LCD 카운터가 있는 Vcertcpl 디지털 코인 카운팅 뱅크 2.4L 용량 총 금액 표시된 그레이트 카운터 머니 병 G 그레이",
+          "price": 40390.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/9541567038.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9541567038",
+          "affiliate_url": "https://link.coupang.com/a/jThFBnqwwK"
+        },
+        {
+          "productId": 8147479072,
+          "name": "대형 돼지 저금통 디지털 카운팅 머니 병 LCD 카운터가 있는 1.8L 용량 동전 카운터 기계 소년을 위한 절약용 잔 교체 모든 미국 동전을 디자인 녹색",
+          "price": 26180.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8147479072.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8147479072",
+          "affiliate_url": "https://link.coupang.com/a/jThFK4lkTk"
+        },
+        {
+          "productId": 8790848372,
+          "name": "남자 대형 저금통, LCD 카운터가 있는 Vcertcpl 디지털 코인 카운팅 뱅크, 1 8L 용량 뱅크 머니 병, 모든 코인을 위해 설계됨 파란색",
+          "price": 54500.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/8790848372.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8790848372",
+          "affiliate_url": "https://link.coupang.com/a/jThFRMAEHA"
+        },
+        {
+          "productId": 9533972504,
+          "name": "X-대형 저금통 LCD 카운터가 있는 Vcertcpl 디지털 코인 카운팅 뱅크 2.4L 용량 총 금액 표시된 그레이트 카운터 머니 병 G 그레이",
+          "price": 45780.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9533972504.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9533972504",
+          "affiliate_url": "https://link.coupang.com/a/jThF29cTPE"
+        },
+        {
+          "productId": 9601611404,
+          "name": "X-대형 저금통 LCD 카운터가 있는 Vcertcpl 디지털 코인 카운팅 뱅크 2.4L 용량 총 금액 표시된 훌륭한 카운터 머니 병 모든 미국 코인을 위한 은행",
+          "price": 45780.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9601611404.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9601611404",
+          "affiliate_url": "https://link.coupang.com/a/jThGedbwVE"
+        },
+        {
+          "productId": 8010184495,
+          "name": "남자 대형 저금통, LCD 카운터가 있는 Vcertcpl 디지털 코인 카운팅 뱅크, 1 8L 용량 뱅크 머니 병, 모든 코인을 위해 설계됨 파란색",
+          "price": 54500.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8010184495.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8010184495",
+          "affiliate_url": "https://link.coupang.com/a/jThGks5OCa"
+        },
+        {
+          "productId": 9034264202,
+          "name": "디지털 카운터 반지형 동전 계수기 저금통 카운터기 돈세는기계 계수 체크",
+          "price": 28900.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9034264202.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9034264202",
+          "affiliate_url": "https://link.coupang.com/a/jThGqFZSZE"
+        }
+      ]
+    },
+    "챌린지 저금통": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9581652758,
+          "name": "생활업글연구소 현금 비밀번호 다이어리바인더, 블랙, 1개",
+          "price": 7950,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9581652758.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9581652758",
+          "affiliate_url": "https://link.coupang.com/a/jThGHwG6MK"
+        },
+        {
+          "productId": 9498754333,
+          "name": "인디고 만년형 가계부 용돈기입장 간편 가계부 1년 다이어리",
+          "price": 6800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9498754333.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9498754333",
+          "affiliate_url": "https://link.coupang.com/a/jThGTFvDAy"
+        },
+        {
+          "productId": 9667514549,
+          "name": "아윤 한 권으로 2천만원 목돈 만들기 고퀄리티 대용량 현금 바인더",
+          "price": 14600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9667514549.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9667514549",
+          "affiliate_url": "https://link.coupang.com/a/jThG5bsj92"
+        },
+        {
+          "productId": 9380044308,
+          "name": "현금 지폐 보관함 케이스 돈 정리함 박스 지폐함 세트",
+          "price": 8900.0,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9380044308.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9380044308",
+          "affiliate_url": "https://link.coupang.com/a/jThHbV2OJg"
+        },
+        {
+          "productId": 9702186517,
+          "name": "리빙앤소품 칭찬 보틀 스티커판 참잘했어요 스티커 저금통 습관 루틴 목표달성 보상",
+          "price": 9800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9702186517.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9702186517",
+          "affiliate_url": "https://link.coupang.com/a/jThHoeVde0"
+        },
+        {
+          "productId": 9889231965,
+          "name": "여행 기금 및 저축 챌린지와 호환되는 분리형 투명 저금통",
+          "price": 14700.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/9889231965.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9889231965",
+          "affiliate_url": "https://link.coupang.com/a/jThHvDsLqS"
+        },
+        {
+          "productId": 9506982429,
+          "name": "1000/3000/5000/10000 유로 저금통 나무 돼지 재사용 가능한 돈 금고 저축 상자 챌린지 보관함 어린이용",
+          "price": 12400.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9506982429.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9506982429",
+          "affiliate_url": "https://link.coupang.com/a/jThHCwf5We"
+        }
+      ]
+    },
+    "가계부 2027": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9752428188,
+          "name": "2027년 가계부 부자되기 프로젝트, 핑크, 1개",
+          "price": 10800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9752428188.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9752428188",
+          "affiliate_url": "https://link.coupang.com/a/jThHYYqEM0"
+        },
+        {
+          "productId": 9785970219,
+          "name": "맘앤맘 2027년 가계부 부자되기프로젝트 캐시북 개별봉투포함",
+          "price": 7200,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9785970219.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9785970219",
+          "affiliate_url": "https://link.coupang.com/a/jThH6fSLLg"
+        },
+        {
+          "productId": 9736152023,
+          "name": "2027 편한 가계부 : 라일락 -PVC 커버, 소울하우스, 상세설명 참조",
+          "price": 8100,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9736152023.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9736152023",
+          "affiliate_url": "https://link.coupang.com/a/jThIdxHM7w"
+        },
+        {
+          "productId": 9743190814,
+          "name": "2027 가계부 매일매일 5분 투자로 내가 우리집 재무설계사, 봄봄스쿨, 아르고나인 스튜디오",
+          "price": 9100,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9743190814.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9743190814",
+          "affiliate_url": "https://link.coupang.com/a/jThIqDOaf6"
+        },
+        {
+          "productId": 9794167198,
+          "name": "2027 가계부 부자 레시피 양장",
+          "price": 10150,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9794167198.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9794167198",
+          "affiliate_url": "https://link.coupang.com/a/jThIyZKglU"
+        },
+        {
+          "productId": 6544948850,
+          "name": "핑크풋 10000보리 슬기로운소비 주방 가계부",
+          "price": 8320,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6544948850.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6544948850",
+          "affiliate_url": "https://link.coupang.com/a/jThIEyWOm5"
+        },
+        {
+          "productId": 9739986843,
+          "name": "2027 맘마미아 가계부",
+          "price": 10800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9739986843.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9739986843",
+          "affiliate_url": "https://link.coupang.com/a/jThIScgfJc"
+        },
+        {
+          "productId": 9739894962,
+          "name": "인디고 2027 기본 날짜형 1년 가계부",
+          "price": 9970,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9739894962.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9739894962",
+          "affiliate_url": "https://link.coupang.com/a/jThI5ZNfLE"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
