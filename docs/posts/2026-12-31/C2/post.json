@@ -34,7 +34,11 @@
     "04.jpg",
     "05.jpg"
   ],
-  "result": {},
+  "result": {
+    "media_id": "17893960413478639",
+    "published_at": "2026-12-31T19:02:15+09:00"
+  },
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": "published"
 }
