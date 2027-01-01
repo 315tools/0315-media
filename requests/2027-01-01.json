@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "C", "keyword": "유자차", "limit": 8},
+  {"key": "C", "keyword": "생강차", "limit": 8},
+  {"key": "C", "keyword": "대추차", "limit": 8},
+  {"key": "C", "keyword": "단백질바", "limit": 8},
+  {"key": "C", "keyword": "닭가슴살 스테이크", "limit": 8},
+  {"key": "C", "keyword": "그릭요거트", "limit": 8}
+ ]
+}
