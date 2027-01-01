@@ -1,0 +1,486 @@
+{
+  "searches": {
+    "유자차": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 96760,
+          "name": "담터 꿀유자차A",
+          "price": 11480,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/96760.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/96760",
+          "affiliate_url": "https://link.coupang.com/a/jWBBoTEEYm"
+        },
+        {
+          "productId": 2528304,
+          "name": "꽃샘 꿀유자차 S",
+          "price": 10700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/2528304.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/2528304",
+          "affiliate_url": "https://link.coupang.com/a/jWBBsKIXXU"
+        },
+        {
+          "productId": 9319259,
+          "name": "자연생각 유자차",
+          "price": 13310,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9319259.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9319259",
+          "affiliate_url": "https://link.coupang.com/a/jWBBwMTAvk"
+        },
+        {
+          "productId": 8288724436,
+          "name": "고흥 두원농협 갈아만든 고흥유자차",
+          "price": 25640,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8288724436.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8288724436",
+          "affiliate_url": "https://link.coupang.com/a/jWBBEZsKEm"
+        },
+        {
+          "productId": 9838381466,
+          "name": "고흥 유자로 만든 유자차 유자청",
+          "price": 13000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/9838381466.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9838381466",
+          "affiliate_url": "https://link.coupang.com/a/jWBBPslLZQ"
+        }
+      ]
+    },
+    "생강차": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9392103490,
+          "name": "[물 한방울 섞지않은] 국산 선비비책 진짜 생강청",
+          "price": 14500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9392103490.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9392103490",
+          "affiliate_url": "https://link.coupang.com/a/jWBB4HNyNw"
+        },
+        {
+          "productId": 8420786786,
+          "name": "청호담 안동 생강청 생강차 생강원액, 4개, 1개입, 600g",
+          "price": 76120,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8420786786.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8420786786",
+          "affiliate_url": "https://link.coupang.com/a/jWBCcMXDNc"
+        },
+        {
+          "productId": 9342535004,
+          "name": "레드진저 생강차 [공식판매처]",
+          "price": 20000,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9342535004.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9342535004",
+          "affiliate_url": "https://link.coupang.com/a/jWBCgAXPA4"
+        },
+        {
+          "productId": 5465978487,
+          "name": "다미즐 봉밀 생강차, 2kg, 1개입, 1개",
+          "price": 12800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/5465978487.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5465978487",
+          "affiliate_url": "https://link.coupang.com/a/jWBCtEO2Vh"
+        },
+        {
+          "productId": 9766455509,
+          "name": "평생비책 벌꿀 조청 담은 국산 생강청 생강차",
+          "price": 19900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9766455509.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9766455509",
+          "affiliate_url": "https://link.coupang.com/a/jWBCxvoxm8"
+        },
+        {
+          "productId": 9752390760,
+          "name": "한솔담온 국내산 생강청 진액",
+          "price": 14490,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9752390760.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9752390760",
+          "affiliate_url": "https://link.coupang.com/a/jWBCEBNx3A"
+        },
+        {
+          "productId": 9871562945,
+          "name": "[국산100%] 해온들 생강청",
+          "price": 9980,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9871562945.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9871562945",
+          "affiliate_url": "https://link.coupang.com/a/jWBCLRQcpw"
+        },
+        {
+          "productId": 9869127697,
+          "name": "설탕없는 생생한 생강, 무설탕, 무가당 생강진액, 생강원액, 생강엑기스, 생강추출액, 생강청, 생강차, 국내산100%",
+          "price": 13800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9869127697.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9869127697",
+          "affiliate_url": "https://link.coupang.com/a/jWBCUVHTxs"
+        }
+      ]
+    },
+    "대추차": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 5191057386,
+          "name": "청년농원 대추차 삼각티백, 1g, 50개입, 1개",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/5191057386.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5191057386",
+          "affiliate_url": "https://link.coupang.com/a/jWBC9uwnAq"
+        },
+        {
+          "productId": 8618804666,
+          "name": "새청달청 수제 배도라지대추청 카페 재료 대용량 납품 대추차 도라지차 베이스, 1개, 2개입, 2kg",
+          "price": 63460,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/8618804666.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8618804666",
+          "affiliate_url": "https://link.coupang.com/a/jWBDkRTzOK"
+        },
+        {
+          "productId": 7823742767,
+          "name": "순수한집 대추차 삼각티백, 1g, 50개입, 1개",
+          "price": 12800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7823742767.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7823742767",
+          "affiliate_url": "https://link.coupang.com/a/jWBDoAOCvA"
+        },
+        {
+          "productId": 14923230,
+          "name": "꽃샘 꿀대추차",
+          "price": 12400,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/14923230.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/14923230",
+          "affiliate_url": "https://link.coupang.com/a/jWBDsqriCG"
+        },
+        {
+          "productId": 7622843233,
+          "name": "걸쭉한 카페 수제대추차 무설탕 진한대추즙 970ml, 1kg",
+          "price": 30680,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/7622843233.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7622843233",
+          "affiliate_url": "https://link.coupang.com/a/jWBDwbioea"
+        },
+        {
+          "productId": 8522608451,
+          "name": "경산 대추밭 둘째딸 걸쭉한 수제 대추차 전통차 허밍테이블 진짜대추차 경산대추",
+          "price": 29740,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8522608451.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8522608451",
+          "affiliate_url": "https://link.coupang.com/a/jWBDzUU4mO"
+        },
+        {
+          "productId": 4400892594,
+          "name": "담터 꿀대추차",
+          "price": 8820,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/4400892594.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/4400892594",
+          "affiliate_url": "https://link.coupang.com/a/jWBDDI5kAu"
+        },
+        {
+          "productId": 1801469900,
+          "name": "오뚜기 대추차",
+          "price": 13000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/1801469900.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1801469900",
+          "affiliate_url": "https://link.coupang.com/a/jWBDQ5mP8K"
+        }
+      ]
+    },
+    "단백질바": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 6621824956,
+          "name": "오리온 닥터유PRO 단백질바 70g, 70g, 48개",
+          "price": 73900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/6621824956.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6621824956",
+          "affiliate_url": "https://link.coupang.com/a/jWBEcVboaG"
+        },
+        {
+          "productId": 8463348565,
+          "name": "호정가 하루 영양바 20p, 1개, 500g",
+          "price": 13900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8463348565.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8463348565",
+          "affiliate_url": "https://link.coupang.com/a/jWBEi5SIYS"
+        },
+        {
+          "productId": 332471584,
+          "name": "곰곰 단백질바",
+          "price": 21760,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/332471584.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/332471584",
+          "affiliate_url": "https://link.coupang.com/a/jWBEssmpYO"
+        },
+        {
+          "productId": 9788821835,
+          "name": "닥터유 프로단백질바 크런치 한입쏙 34p",
+          "price": 11590,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9788821835.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9788821835",
+          "affiliate_url": "https://link.coupang.com/a/jWBEzqBrBQ"
+        },
+        {
+          "productId": 9471926367,
+          "name": "곰곰 초코칩이 콕콕 프로틴바",
+          "price": 8610,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9471926367.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9471926367",
+          "affiliate_url": "https://link.coupang.com/a/jWBEGgyDdY"
+        }
+      ]
+    },
+    "닭가슴살 스테이크": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 8176622053,
+          "name": "더하닭 닭가슴살 스테이크 오리지널, 30개, 90g",
+          "price": 30630,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/8176622053.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8176622053",
+          "affiliate_url": "https://link.coupang.com/a/jWBE50htx6"
+        },
+        {
+          "productId": 8721477488,
+          "name": "[로켓프레시] 맛있닭 닭가슴살 스테이크 오리지널, 100g, 30개, 1개입",
+          "price": 59520,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8721477488.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8721477488",
+          "affiliate_url": "https://link.coupang.com/a/jWBFkQ6dvp"
+        },
+        {
+          "productId": 8464959012,
+          "name": "재미어트 썸탈꺼닭 소스 닭가슴살 스테이크 4종 혼합 구성 (냉동), 120g, 24개",
+          "price": 64550,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/8464959012.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8464959012",
+          "affiliate_url": "https://link.coupang.com/a/jWBFrYcRDE"
+        },
+        {
+          "productId": 9251379718,
+          "name": "더하닭 한입 닭가슴살 스테이크볼 오리지널, 100g, 30개",
+          "price": 49900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9251379718.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9251379718",
+          "affiliate_url": "https://link.coupang.com/a/jWBFzsN952"
+        },
+        {
+          "productId": 9533319769,
+          "name": "육식토끼 인기 소스 닭가슴살 스테이크 베스트맛 4종 혼합",
+          "price": 23900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9533319769.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9533319769",
+          "affiliate_url": "https://link.coupang.com/a/jWBFKKFr8S"
+        },
+        {
+          "productId": 8176661992,
+          "name": "더하닭 닭가슴살 스테이크 수제돈까스맛",
+          "price": 32020,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/8176661992.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8176661992",
+          "affiliate_url": "https://link.coupang.com/a/jWBFRnybiC"
+        },
+        {
+          "productId": 8263089489,
+          "name": "[햇살닭] 닭가슴살 스테이크 맛보기 10종",
+          "price": 27000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/8263089489.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8263089489",
+          "affiliate_url": "https://link.coupang.com/a/jWBFX6QWKy"
+        }
+      ]
+    },
+    "그릭요거트": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9846852711,
+          "name": "요밍 고소한 대용량 수제 그릭요거트 플레인, 1kg, 1개",
+          "price": 21800,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 1,
+          "image": "assets/products/9846852711.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9846852711",
+          "affiliate_url": "https://link.coupang.com/a/jWBGg3XQ0z"
+        },
+        {
+          "productId": 8527378949,
+          "name": "[로켓프레시] 셀렉더요그 그릭요거트 오리지널, 500g, 2개",
+          "price": 22000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/8527378949.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8527378949",
+          "affiliate_url": "https://link.coupang.com/a/jWBGsJdMqW"
+        },
+        {
+          "productId": 6277895309,
+          "name": "셀렉더요그 플레인 무가당 그릭요거트, 500g, 4개",
+          "price": 42000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/6277895309.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6277895309",
+          "affiliate_url": "https://link.coupang.com/a/jWBGzHFiIS"
+        },
+        {
+          "productId": 8115433203,
+          "name": "[로켓프레시] 팜프레쉬 무가당 그릭요거트, 1.2kg, 1개입, 1개",
+          "price": 13700,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8115433203.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8115433203",
+          "affiliate_url": "https://link.coupang.com/a/jWBGGu5BV6"
+        },
+        {
+          "productId": 7216495213,
+          "name": "[로켓프레시] 매일바이오 락토프리 그릭요거트 무가당 플레인",
+          "price": 7280,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/7216495213.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7216495213",
+          "affiliate_url": "https://link.coupang.com/a/jWBGKpMD9g"
+        },
+        {
+          "productId": 7663543620,
+          "name": "요빌 거품 싹 뺀 진짜 대용량 수제 그릭요거트 무가당 꾸덕",
+          "price": 19890,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/7663543620.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7663543620",
+          "affiliate_url": "https://link.coupang.com/a/jWBGRqj52W"
+        },
+        {
+          "productId": 9456469209,
+          "name": "(락앤락 포함) 그릭구트 그릭요거트, 1kg 대용량",
+          "price": 23940,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 7,
+          "image": "assets/products/9456469209.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9456469209",
+          "affiliate_url": "https://link.coupang.com/a/jWBGX5sTuu"
+        },
+        {
+          "productId": 331527359,
+          "name": "[로켓프레시] 요즘 플레인 그릭요거트",
+          "price": 18620,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/331527359.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/331527359",
+          "affiliate_url": "https://link.coupang.com/a/jWBG2ka0Ky"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
