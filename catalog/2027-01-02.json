@@ -1,0 +1,552 @@
+{
+  "searches": {
+    "붕어빵 메이커": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 7615116735,
+          "name": "대우어플라이언스 와플메이커 3 in 1 와플 샌드위치 붕어빵틀 분리형, DEW-D220",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7615116735.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615116735",
+          "affiliate_url": "https://link.coupang.com/a/jYgo4R9sI0"
+        },
+        {
+          "productId": 19320581,
+          "name": "위즈웰 간식 메이커 3종 세트 붕어빵 + 와플 + 샌드위치 WSW-6137, WSW-6137",
+          "price": 39900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/19320581.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/19320581",
+          "affiliate_url": "https://link.coupang.com/a/jYgpbKmwUe"
+        },
+        {
+          "productId": 9866492505,
+          "name": "붕어랩 붕어빵 기계 14구 잉어빵 전기 업소용 가정용 메이커, BLAB-14P",
+          "price": 207400,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9866492505.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9866492505",
+          "affiliate_url": "https://link.coupang.com/a/jYgpo0EPu0"
+        },
+        {
+          "productId": 9123038529,
+          "name": "강철베이크 붕어빵 기계 업소용 창업 전기 와플 메이커 미니 고출력 가정용 14구 겨울간식, Bungeobbang-14",
+          "price": 208000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/9123038529.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9123038529",
+          "affiliate_url": "https://link.coupang.com/a/jYgpvLGOXs"
+        },
+        {
+          "productId": 1944930237,
+          "name": "이지쿠커 붕어빵팬 4구",
+          "price": 25070,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/1944930237.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/1944930237",
+          "affiliate_url": "https://link.coupang.com/a/jYgpCutYQK"
+        },
+        {
+          "productId": 7835586226,
+          "name": "붕샤카라카 붕어빵 2구팬",
+          "price": 20510,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/7835586226.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7835586226",
+          "affiliate_url": "https://link.coupang.com/a/jYgpICbfWu"
+        },
+        {
+          "productId": 9112900394,
+          "name": "VESTRA 붕어빵 기계 6구 전기 붕어빵 잉어빵 메이커 업소용 가정용",
+          "price": 91200,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9112900394.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9112900394",
+          "affiliate_url": "https://link.coupang.com/a/jYgpP9T8PA"
+        },
+        {
+          "productId": 5357977059,
+          "name": "스벤 3in1 와플메이커 SVG-750WM 와플+샌드위치+붕어빵 메이커",
+          "price": 21900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/5357977059.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5357977059",
+          "affiliate_url": "https://link.coupang.com/a/jYgpWVsUi4"
+        }
+      ]
+    },
+    "와플메이커": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 7615116735,
+          "name": "대우어플라이언스 와플메이커 3 in 1 와플 샌드위치 붕어빵틀 분리형, DEW-D220",
+          "price": 24900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7615116735.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7615116735",
+          "affiliate_url": "https://link.coupang.com/a/jYgqbLbFZc"
+        },
+        {
+          "productId": 19320581,
+          "name": "위즈웰 간식 메이커 3종 세트 붕어빵 + 와플 + 샌드위치 WSW-6137, WSW-6137",
+          "price": 39900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/19320581.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/19320581",
+          "affiliate_url": "https://link.coupang.com/a/jYgqgCBfSC"
+        },
+        {
+          "productId": 173916220,
+          "name": "키친아트 CUTY 2구 와플메이커, PK-2368JT",
+          "price": 22800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/173916220.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/173916220",
+          "affiliate_url": "https://link.coupang.com/a/jYgqmuKYxg"
+        },
+        {
+          "productId": 8550379646,
+          "name": "에버튼하우스 와플메이커, NWJT-WM9366G(크림)",
+          "price": 12900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/8550379646.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8550379646",
+          "affiliate_url": "https://link.coupang.com/a/jYgqqhhHrM"
+        },
+        {
+          "productId": 66046395,
+          "name": "유파 와플메이커",
+          "price": 22000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/66046395.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/66046395",
+          "affiliate_url": "https://link.coupang.com/a/jYgqt2xUTA"
+        },
+        {
+          "productId": 6344452792,
+          "name": "쿠진아트 투웨이 와플메이커",
+          "price": 59370,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/6344452792.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6344452792",
+          "affiliate_url": "https://link.coupang.com/a/jYgqxPS0Xc"
+        },
+        {
+          "productId": 8551210282,
+          "name": "단미 와플 샌드위치 메이커",
+          "price": 31410,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8551210282.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8551210282",
+          "affiliate_url": "https://link.coupang.com/a/jYgqBrBlG9"
+        },
+        {
+          "productId": 8550540264,
+          "name": "도무스 브뤼셀 투게더 와플메이커",
+          "price": 35910,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/8550540264.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8550540264",
+          "affiliate_url": "https://link.coupang.com/a/jYgqEQSVpI"
+        }
+      ]
+    },
+    "군고구마 기계": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 7047925425,
+          "name": "군고구마기계 KES-10H 자동 전기식 고구마 굽는 기계 디지털",
+          "price": 915000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/7047925425.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7047925425",
+          "affiliate_url": "https://link.coupang.com/a/jYgq02yAsC"
+        },
+        {
+          "productId": 343345971,
+          "name": "한국기계MC 고정식 가스 군고구마기계 군고구마통, 고정식",
+          "price": 498000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 2,
+          "image": "assets/products/343345971.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/343345971",
+          "affiliate_url": "https://link.coupang.com/a/jYgre4ALmu"
+        },
+        {
+          "productId": 9803339847,
+          "name": "로스트웜 전기 군고구마기계 회전 군밤 군옥수수 온도조절 스테인리스 내부조명, RW-일반형",
+          "price": 389000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 3,
+          "image": "assets/products/9803339847.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9803339847",
+          "affiliate_url": "https://link.coupang.com/a/jYgrvGrTvE"
+        },
+        {
+          "productId": 6962138166,
+          "name": "X타사유사제품비교X LPG용 국내최초 녹슬지 않는 스테인레스서랍 5줄버너 가스식 군고구마통 고구마굽는기계 군고구마기계(+사은품증정)",
+          "price": 756000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 4,
+          "image": "assets/products/6962138166.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6962138166",
+          "affiliate_url": "https://link.coupang.com/a/jYgrCjGBvU"
+        },
+        {
+          "productId": 9885139204,
+          "name": "군고구마 기계 안전한 스텐 캠핑용 가정용 화로 난로 군고구마 군밤 군고구마기계 고구마통 국내제조",
+          "price": 150000.0,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 5,
+          "image": "assets/products/9885139204.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9885139204",
+          "affiliate_url": "https://link.coupang.com/a/jYgrM4kPlc"
+        },
+        {
+          "productId": 7897429125,
+          "name": "한돌리빙 맥반석 구운계란 멀티쿠커 3.5L, HDLV-A1",
+          "price": 29900,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 6,
+          "image": "assets/products/7897429125.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7897429125",
+          "affiliate_url": "https://link.coupang.com/a/jYgrT7kEsS"
+        },
+        {
+          "productId": 9050519237,
+          "name": "꾼구마 맥반석 군고구마기계 전기 회전 고구마 구이기 편의점 업소용 보온 군옥수수 굽는기계",
+          "price": 446790,
+          "isRocket": false,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9050519237.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9050519237",
+          "affiliate_url": "https://link.coupang.com/a/jYgrZ7IJTo"
+        },
+        {
+          "productId": 8550995181,
+          "name": "군고구마기계 군밤 굽는기계 노점 가정용 편의점 굽기 호떡 가스 가열",
+          "price": 44000,
+          "isRocket": false,
+          "isFreeShipping": true,
+          "rank": 8,
+          "image": "assets/products/8550995181.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8550995181",
+          "affiliate_url": "https://link.coupang.com/a/jYgr6oBb5M"
+        }
+      ]
+    },
+    "음이온 드라이기": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 8492645508,
+          "name": "RichMagic 초고속 음이온 무엽 드라이어 12가지 모드 BLDC 가정용 드라이기 1600W+자기흡입노즐, 단일상품, 아이언 블랙",
+          "price": 119900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/8492645508.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8492645508",
+          "affiliate_url": "https://link.coupang.com/a/jYgsn8OqfQ"
+        },
+        {
+          "productId": 7720455258,
+          "name": "SAMSEA 샘씨 파워풍량 전문가용 이온 헤어 드라이어 2100W, 흰색, SQD-03",
+          "price": 88800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/7720455258.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7720455258",
+          "affiliate_url": "https://link.coupang.com/a/jYgsuVmqjc"
+        },
+        {
+          "productId": 8642154764,
+          "name": "르엘라 BLDC 미용실 헤어 드라이기, A11HD, 핑크",
+          "price": 74000,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/8642154764.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8642154764",
+          "affiliate_url": "https://link.coupang.com/a/jYgsBCxyE0"
+        },
+        {
+          "productId": 8918210949,
+          "name": "Rotima 헤어 드라이기 초고속 BLDC 모터 110,000rpm 1500W 휴대용 미니 드라이어",
+          "price": 29900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8918210949.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8918210949",
+          "affiliate_url": "https://link.coupang.com/a/jYgsHX3BS0"
+        },
+        {
+          "productId": 9717914012,
+          "name": "벤하임 에어젯 퀵드라이 110,000RPM BLDC 항공모터 고속 저소음 헤어드라이어 1500W",
+          "price": 29800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9717914012.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9717914012",
+          "affiliate_url": "https://link.coupang.com/a/jYgsPth94L"
+        },
+        {
+          "productId": 8771310478,
+          "name": "MANSHU 초고속 음이온드라이기 BLDC 헤어드라이기 +자기흡입노즐1600W",
+          "price": 25840,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8771310478.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8771310478",
+          "affiliate_url": "https://link.coupang.com/a/jYgsXkQ0A0"
+        },
+        {
+          "productId": 9171495621,
+          "name": "신일 프리미엄 BLDC 초강력 헤어 드라이어 1500W",
+          "price": 54800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9171495621.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9171495621",
+          "affiliate_url": "https://link.coupang.com/a/jYgs4oP4iy"
+        }
+      ]
+    },
+    "보풀제거기": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 6961969830,
+          "name": "메이드조이 세탁소용 보풀제거기, MX-200, 화이트 + 로즈골드",
+          "price": 39900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/6961969830.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/6961969830",
+          "affiliate_url": "https://link.coupang.com/a/jYgtkuXIzY"
+        },
+        {
+          "productId": 9707267046,
+          "name": "이야온 보풀제거기, 베이지, FS-0326",
+          "price": 28360,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9707267046.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9707267046",
+          "affiliate_url": "https://link.coupang.com/a/jYgtsNaq5c"
+        },
+        {
+          "productId": 7712096941,
+          "name": "[12만대 돌파/백화점 입점]풀라스 강력 니트 세탁소 충전식 업소용 옷 보풀제거기 세탁소용 휴대용 가정용 부풀 보풀 보플 보푸라기 버플 털 제거기 lint remover 민트, 민트, FL-LR3000",
+          "price": 40990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/7712096941.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7712096941",
+          "affiliate_url": "https://link.coupang.com/a/jYgty3TJlc"
+        },
+        {
+          "productId": 7707382103,
+          "name": "시홈 모던라이트 보풀제거기, SH-WC01, 화이트",
+          "price": 22600,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/7707382103.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/7707382103",
+          "affiliate_url": "https://link.coupang.com/a/jYgtFV6Nwq"
+        },
+        {
+          "productId": 9796731562,
+          "name": "Aurya 일본 세탁소 업소용 무선 충전식 6중날 보풀제거기 3단계 조절 LED 디스플레이 가정용 휴대 보풀기 니트 옷 2in1 먼지 제거 브러쉬",
+          "price": 17800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/9796731562.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9796731562",
+          "affiliate_url": "https://link.coupang.com/a/jYgtMCRaNM"
+        },
+        {
+          "productId": 9796816725,
+          "name": "아우랴 일본 세탁소 업소용 니트 옷 보풀 제거기 1위 충전식 6중 날 3단계 조절 LED 디스플레이 무선 가정용 휴대 보풀기 2in1 먼지 제거 브러쉬",
+          "price": 17800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9796816725.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9796816725",
+          "affiliate_url": "https://link.coupang.com/a/jYgtWzlu4O"
+        },
+        {
+          "productId": 9871622480,
+          "name": "XUMJ 보플제거기 세탁소용 무선 충전식  6중날 니트 가디건 옷감손상방지 2in1 먼지 제거",
+          "price": 19800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/9871622480.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9871622480",
+          "affiliate_url": "https://link.coupang.com/a/jYgubcO5U4"
+        },
+        {
+          "productId": 9053329272,
+          "name": "LKOUY 보풀제거기 휴대용 충전식 6중날 대용량 세탁소용",
+          "price": 14900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/9053329272.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9053329272",
+          "affiliate_url": "https://link.coupang.com/a/jYgueJVM6K"
+        }
+      ]
+    },
+    "탁상용 가습기": {
+      "key": "C",
+      "items": [
+        {
+          "productId": 9156272560,
+          "name": "[백화점 입점] 풀라스 UV 살균 대용량 무선 미니 가습기 무소음 책상 사무실 탁상용 휴대용 여행용 차량용 가정용 원룸 소형 무드등 통세척 초음파 room humidifier, 민트, FL-HF1000",
+          "price": 45990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 1,
+          "image": "assets/products/9156272560.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9156272560",
+          "affiliate_url": "https://link.coupang.com/a/jYguuGTTvE"
+        },
+        {
+          "productId": 9754779968,
+          "name": "포른 UV 살균 올스텐 듀얼 미니 가습기 초음파 무선 사무실 탁상용 700ml, 크림화이트, SURH001",
+          "price": 47800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 2,
+          "image": "assets/products/9754779968.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9754779968",
+          "affiliate_url": "https://link.coupang.com/a/jYguyalreC"
+        },
+        {
+          "productId": 9172341319,
+          "name": "포른 올스텐 미니 가습기 무선 초음파 사무실 탁상용 400ml, 화이트, SMH001",
+          "price": 34800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 3,
+          "image": "assets/products/9172341319.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9172341319",
+          "affiliate_url": "https://link.coupang.com/a/jYguBLAAE0"
+        },
+        {
+          "productId": 9135398723,
+          "name": "포른 초음파 미니 가습기 듀얼 멀티 사무실 탁상용 무선 1.5L, 화이트, DMWH001",
+          "price": 19500,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 4,
+          "image": "assets/products/9135398723.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9135398723",
+          "affiliate_url": "https://link.coupang.com/a/jYguHN8Fau"
+        },
+        {
+          "productId": 8399098479,
+          "name": "오아 듀얼미스트 미니 휴대용 초음파 탁상용 무선가습기",
+          "price": 27800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 5,
+          "image": "assets/products/8399098479.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8399098479",
+          "affiliate_url": "https://link.coupang.com/a/jYguMZdpwy"
+        },
+        {
+          "productId": 9192441559,
+          "name": "PERFFIER 미니 무선 가습기 950ml 사무실 탁상용 초음파 휴대용 저소음 수면 무드등 겸용",
+          "price": 15900,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 6,
+          "image": "assets/products/9192441559.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/9192441559",
+          "affiliate_url": "https://link.coupang.com/a/jYguRLuzQG"
+        },
+        {
+          "productId": 8994002212,
+          "name": "SUNGOD 미니 가습기 듀얼미스트 500ml 무소음 무선 무드등 가정용 차량용 사무실 탁상용",
+          "price": 18800,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 7,
+          "image": "assets/products/8994002212.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/8994002212",
+          "affiliate_url": "https://link.coupang.com/a/jYguVd5kbs"
+        },
+        {
+          "productId": 5234137918,
+          "name": "홈플래닛 생수병 가습기",
+          "price": 19990,
+          "isRocket": true,
+          "isFreeShipping": false,
+          "rank": 8,
+          "image": "assets/products/5234137918.jpg",
+          "coupang_url": "https://www.coupang.com/vp/products/5234137918",
+          "affiliate_url": "https://link.coupang.com/a/jYgu5vuRB6"
+        }
+      ]
+    }
+  },
+  "urls": []
+}
