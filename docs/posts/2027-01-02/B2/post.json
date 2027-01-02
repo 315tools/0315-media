@@ -16,7 +16,11 @@
   "slides": [
     "01.jpg"
   ],
-  "result": {},
+  "result": {
+    "media_id": "17925646212555323",
+    "published_at": "2027-01-02T18:33:06+09:00"
+  },
   "video": "reel.mp4",
-  "cover": "cover.jpg"
+  "cover": "cover.jpg",
+  "status": "published"
 }
