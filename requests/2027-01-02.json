@@ -1,0 +1,10 @@
+{
+ "searches": [
+  {"key": "C", "keyword": "붕어빵 메이커", "limit": 8},
+  {"key": "C", "keyword": "와플메이커", "limit": 8},
+  {"key": "C", "keyword": "군고구마 기계", "limit": 8},
+  {"key": "C", "keyword": "음이온 드라이기", "limit": 8},
+  {"key": "C", "keyword": "보풀제거기", "limit": 8},
+  {"key": "C", "keyword": "탁상용 가습기", "limit": 8}
+ ]
+}
