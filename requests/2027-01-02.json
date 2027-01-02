@@ -1,10 +1,68 @@
 {
  "searches": [
-  {"key": "C", "keyword": "붕어빵 메이커", "limit": 8},
-  {"key": "C", "keyword": "와플메이커", "limit": 8},
-  {"key": "C", "keyword": "군고구마 기계", "limit": 8},
-  {"key": "C", "keyword": "음이온 드라이기", "limit": 8},
-  {"key": "C", "keyword": "보풀제거기", "limit": 8},
-  {"key": "C", "keyword": "탁상용 가습기", "limit": 8}
+  {
+   "key": "C",
+   "keyword": "붕어빵 메이커",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "와플메이커",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "군고구마 기계",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "음이온 드라이기",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "보풀제거기",
+   "limit": 8
+  },
+  {
+   "key": "C",
+   "keyword": "탁상용 가습기",
+   "limit": 8
+  }
+ ],
+ "urls": [
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/19320581"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/173916220"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/7897429125"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/9135398723"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/8771310478"
+  },
+  {
+   "key": "A",
+   "url": "https://www.coupang.com/vp/products/7707382103"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/19320581"
+  },
+  {
+   "key": "B",
+   "url": "https://www.coupang.com/vp/products/9135398723"
+  }
  ]
 }
